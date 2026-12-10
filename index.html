@@ -81,7 +81,8 @@
     </section>
 
     <section id="saved" class="wrap block" aria-labelledby="saved-title">
-      <div class="sec-head"><div><h2 id="saved-title">저장한 곳</h2><p>이 기기의 브라우저에만 저장됩니다</p></div></div>
+      <div class="sec-head"><div><h2 id="saved-title">저장한 곳</h2><p id="saved-note">이 기기의 브라우저에만 저장됩니다</p></div></div>
+      <div id="account" hidden></div>
       <div id="saved-cards"></div>
     </section>
   </main>
@@ -103,5 +104,6 @@
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="" defer></script>
   <script src="scenes.js" defer></script>
   <script src="app.js" defer></script>
+  <script src="account.js" type="module"></script>
 </body>
 </html>

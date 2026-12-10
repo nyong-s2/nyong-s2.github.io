@@ -1,12 +1,12 @@
 {
   "month": "2026-11",
   "label": "2026년 11월",
-  "collected_at": "2026-12-11T01:31:36+09:00",
+  "collected_at": "2026-12-11T06:01:52+09:00",
   "sources_collected_at": {
     "youtube": "2026-12-09T06:06:29+09:00",
-    "naver_datalab": "2026-12-11T01:31:36+09:00"
+    "naver_datalab": "2026-12-11T06:01:52+09:00"
   },
-  "built_at": "2026-12-11T04:24:45+09:00",
+  "built_at": "2026-12-11T06:01:52+09:00",
   "ranking_available": false,
   "ranking_note": "유튜브 수집이 아직 끝나지 않아 순위를 만들지 않았습니다. 수집기를 다시 실행하면 이어서 받습니다.",
   "compare_months": [

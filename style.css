@@ -32,6 +32,16 @@ select, .line-form input { min-height: 46px; border: 1px solid #C3CAC0; border-r
 .btn.primary { background: var(--forest); color: var(--ivory); white-space: nowrap; }
 .btn.primary:hover { background: #1b2d27; }
 
+/* 로그인 */
+#account { margin: 0 0 20px; }
+.acct-row { display: flex; flex-wrap: wrap; gap: 10px; }
+.acct-msg { font-size: 15px; font-weight: 600; margin: 8px 0; }
+.acct-msg:empty { display: none; }
+#account .small { font-size: 13px; margin-top: 8px; }
+.legal { max-width: 720px; }
+.legal h1 { font-size: 30px; margin: 16px 0; }
+.legal h2 { font-size: 19px; margin: 28px 0 6px; }
+
 /* 머리 */
 .site-head { position: sticky; top: 0; z-index: 1100; background: var(--ivory); border-bottom: 1px solid var(--mist); }
 .site-head .wrap { display: flex; align-items: center; justify-content: space-between; min-height: 60px; gap: 12px; }

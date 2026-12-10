@@ -54,7 +54,18 @@
     try { localStorage.setItem(KEY, JSON.stringify(saved)); } catch { /* 저장이 막힌 브라우저 */ }
     document.querySelectorAll(`[data-save="${id}"]`).forEach((b) => b.setAttribute("aria-pressed", String(saved.includes(id))));
     renderSaved();
+    document.dispatchEvent(new CustomEvent("wtn:saved", { detail: { id, on: saved.includes(id) } }));   // account.js가 계정에도 저장
   }
+  // 로그인한 계정의 하트 목록으로 바꿀 때 (account.js에서 씀)
+  window.WTN = {
+    getSaved: () => [...saved],
+    setSaved(list) {
+      saved = [...new Set(list.filter((x) => typeof x === "string"))];
+      try { localStorage.setItem(KEY, JSON.stringify(saved)); } catch { /* 저장이 막힌 브라우저 */ }
+      document.querySelectorAll("[data-save]").forEach((b) => b.setAttribute("aria-pressed", String(saved.includes(b.dataset.save))));
+      if (state.config) renderSaved();
+    },
+  };
   function renderSaved() {
     const cs = saved.map(cityById).filter(Boolean);
     const ps = saved.filter((s) => s.includes("/")).map((s) => {

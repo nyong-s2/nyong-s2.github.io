@@ -1,12 +1,12 @@
 {
   "month": "2026-07",
   "label": "2026년 7월",
-  "collected_at": "2026-12-11T01:31:36+09:00",
+  "collected_at": "2026-12-11T06:01:52+09:00",
   "sources_collected_at": {
     "youtube": null,
-    "naver_datalab": "2026-12-11T01:31:36+09:00"
+    "naver_datalab": "2026-12-11T06:01:52+09:00"
   },
-  "built_at": "2026-12-11T04:24:45+09:00",
+  "built_at": "2026-12-11T06:01:52+09:00",
   "ranking_available": false,
   "ranking_note": "비교할 이전 3개월 데이터가 없어 순위를 만들지 않았습니다(원래 숫자만 기록).",
   "compare_months": [
