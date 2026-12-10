@@ -230,6 +230,41 @@
     html: `<svg viewBox="0 0 26 33"><path d="M13 32S24.5 19.6 24.5 12.3a11.5 11.5 0 1 0-23 0C1.500 19.600 13 32 13 32Z" fill="${fill}" stroke="#fffefb" stroke-width="1.500"/><circle cx="13" cy="12.300" r="4" fill="#fffefb"/></svg>`,
   });
 
+  // 지도 배경: 영어 지명으로 나오는 OpenFreeMap. 안 열리면 OpenStreetMap 그림 지도로 대신함
+  const addTag = (tag, props) => new Promise((ok, no) => document.head.append(Object.assign(document.createElement(tag), props, { crossOrigin: "anonymous", onload: ok, onerror: no })));
+  async function baseMap() {
+    let layer, done = false;
+    const plain = () => {
+      if (done) return;
+      done = true;
+      if (layer) try { map.removeLayer(layer); } catch { /* 덜 열린 지도 */ }
+      L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+        maxZoom: 12, attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
+      }).addTo(map);
+    };
+    const wait = setTimeout(plain, 12000);
+    try {
+      const [style] = await Promise.all([
+        getJSON("https://tiles.openfreemap.org/styles/positron"),
+        addTag("link", { rel: "stylesheet", href: "https://unpkg.com/maplibre-gl@5.24.1/dist/maplibre-gl.css", integrity: "sha384-uTttxo/aOKbdE5RlD/SPzSDoDmNvGlUYPjONi2MN/b7c9HPSvW07OIuyP7uL6jxK" }),
+        addTag("script", { src: "https://unpkg.com/maplibre-gl@5.24.1/dist/maplibre-gl.js", integrity: "sha384-nXMl9YiLoSG5KBPTFgvxVuIqQQcqIvo0bFrvoEaGJC6r7IibIzF1S36Zbf/sKBtL" })
+          .then(() => addTag("script", { src: "https://unpkg.com/@maplibre/maplibre-gl-leaflet@0.1.4/leaflet-maplibre-gl.js", integrity: "sha384-tXYNKOHx4T02jMP7YYCtBxPIv1B5gaA5mcVPBzqMp6d7VzWzxJgI2aWF/nJLrQdS" })),
+      ]);
+      for (const l of style.layers) {
+        if (l.type === "symbol" && JSON.stringify((l.layout || {})["text-field"] || "").includes("name")) {
+          l.layout["text-field"] = ["coalesce", ["get", "name:en"], ["get", "name_en"], ["get", "name:latin"], ["get", "name"]];
+        }
+      }
+      if (done) return;
+      layer = L.maplibreGL({ style }).addTo(map);
+      layer.getMaplibreMap().once("load", () => { done = true; clearTimeout(wait); });
+    } catch (e) {
+      console.warn("영어 지도를 열지 못했습니다.", e);
+      clearTimeout(wait);
+      plain();
+    }
+  }
+
   function setupMap() {
     const { max_distance_km: km, max_hours: maxH } = state.config.nearby;
     $("#near-help").textContent = `${km}km 안에서 기차·버스·페리로 ${maxH}시간 안에 갈 수 있는 도시와 유로스타 직행 도시를 뜨는 순서로 보여 줍니다`;
@@ -239,9 +274,13 @@
     $("#city-select").addEventListener("change", (e) => setBase(e.target.value));
     if (!window.L) { $("#map-canvas").hidden = true; return; }   // 인터넷이 막혀 지도를 못 받으면 목록만
     map = L.map("map-canvas", { scrollWheelZoom: false, minZoom: 3 }).setView([50, 11], 4);
-    L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
-      maxZoom: 12, attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
-    }).addTo(map);
+    map.setMaxZoom(12);
+    const near = new IntersectionObserver((es) => {   // 지도가 화면에 가까워지면 배경을 받음
+      if (!es.some((x) => x.isIntersecting)) return;
+      near.disconnect();
+      baseMap();
+    }, { rootMargin: "600px" });
+    near.observe($("#map-canvas"));
     for (const c of state.config.cities) {
       markers[c.id] = L.marker([c.lat, c.lon], { icon: pin("#263D35"), title: plainName(c), alt: plainName(c) }).addTo(map).bindPopup(() =>
         `<b>${esc(plainName(c))}</b><br>${esc(trendText(state.rank[c.id]))}<button type="button" data-city="${c.id}">자세히 보기</button><button type="button" data-base="${c.id}">여기서 갈 곳 찾기</button>`);
