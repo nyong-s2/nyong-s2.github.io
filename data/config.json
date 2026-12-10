@@ -1,0 +1,1211 @@
+{
+  "cities": [
+    {
+      "id": "london",
+      "name_ko": "런던",
+      "name_en": "London",
+      "country": "영국",
+      "lat": 51.5074,
+      "lon": -0.1278
+    },
+    {
+      "id": "oxford",
+      "name_ko": "옥스퍼드",
+      "name_en": "Oxford",
+      "country": "영국",
+      "lat": 51.752,
+      "lon": -1.2577
+    },
+    {
+      "id": "bath",
+      "name_ko": "바스",
+      "name_en": "Bath",
+      "country": "영국",
+      "lat": 51.3811,
+      "lon": -2.359
+    },
+    {
+      "id": "liverpool",
+      "name_ko": "리버풀",
+      "name_en": "Liverpool",
+      "country": "영국",
+      "lat": 53.4084,
+      "lon": -2.9916
+    },
+    {
+      "id": "edinburgh",
+      "name_ko": "에든버러",
+      "name_en": "Edinburgh",
+      "country": "영국",
+      "lat": 55.9533,
+      "lon": -3.1883
+    },
+    {
+      "id": "dublin",
+      "name_ko": "더블린",
+      "name_en": "Dublin",
+      "country": "아일랜드",
+      "lat": 53.3498,
+      "lon": -6.2603
+    },
+    {
+      "id": "paris",
+      "name_ko": "파리",
+      "name_en": "Paris",
+      "country": "프랑스",
+      "lat": 48.8566,
+      "lon": 2.3522
+    },
+    {
+      "id": "lyon",
+      "name_ko": "리옹",
+      "name_en": "Lyon",
+      "country": "프랑스",
+      "lat": 45.764,
+      "lon": 4.8357
+    },
+    {
+      "id": "strasbourg",
+      "name_ko": "스트라스부르",
+      "name_en": "Strasbourg",
+      "country": "프랑스",
+      "lat": 48.5734,
+      "lon": 7.7521
+    },
+    {
+      "id": "nice",
+      "name_ko": "니스",
+      "name_en": "Nice",
+      "country": "프랑스",
+      "lat": 43.7102,
+      "lon": 7.262
+    },
+    {
+      "id": "brussels",
+      "name_ko": "브뤼셀",
+      "name_en": "Brussels",
+      "country": "벨기에",
+      "lat": 50.8503,
+      "lon": 4.3517
+    },
+    {
+      "id": "bruges",
+      "name_ko": "브뤼헤",
+      "name_en": "Bruges",
+      "country": "벨기에",
+      "lat": 51.2093,
+      "lon": 3.2247
+    },
+    {
+      "id": "amsterdam",
+      "name_ko": "암스테르담",
+      "name_en": "Amsterdam",
+      "country": "네덜란드",
+      "lat": 52.3676,
+      "lon": 4.9041
+    },
+    {
+      "id": "berlin",
+      "name_ko": "베를린",
+      "name_en": "Berlin",
+      "country": "독일",
+      "lat": 52.52,
+      "lon": 13.405
+    },
+    {
+      "id": "munich",
+      "name_ko": "뮌헨",
+      "name_en": "Munich",
+      "country": "독일",
+      "lat": 48.1351,
+      "lon": 11.582
+    },
+    {
+      "id": "heidelberg",
+      "name_ko": "하이델베르크",
+      "name_en": "Heidelberg",
+      "country": "독일",
+      "lat": 49.3988,
+      "lon": 8.6724
+    },
+    {
+      "id": "zurich",
+      "name_ko": "취리히",
+      "name_en": "Zurich",
+      "country": "스위스",
+      "lat": 47.3769,
+      "lon": 8.5417
+    },
+    {
+      "id": "lucerne",
+      "name_ko": "루체른",
+      "name_en": "Lucerne",
+      "country": "스위스",
+      "lat": 47.0502,
+      "lon": 8.3093
+    },
+    {
+      "id": "interlaken",
+      "name_ko": "인터라켄",
+      "name_en": "Interlaken",
+      "country": "스위스",
+      "lat": 46.6863,
+      "lon": 7.8632
+    },
+    {
+      "id": "vienna",
+      "name_ko": "빈(비엔나)",
+      "name_en": "Vienna",
+      "country": "오스트리아",
+      "lat": 48.2082,
+      "lon": 16.3738
+    },
+    {
+      "id": "salzburg",
+      "name_ko": "잘츠부르크",
+      "name_en": "Salzburg",
+      "country": "오스트리아",
+      "lat": 47.8095,
+      "lon": 13.055
+    },
+    {
+      "id": "hallstatt",
+      "name_ko": "할슈타트",
+      "name_en": "Hallstatt",
+      "country": "오스트리아",
+      "lat": 47.5622,
+      "lon": 13.6493
+    },
+    {
+      "id": "rome",
+      "name_ko": "로마",
+      "name_en": "Rome",
+      "country": "이탈리아",
+      "lat": 41.9028,
+      "lon": 12.4964
+    },
+    {
+      "id": "florence",
+      "name_ko": "피렌체",
+      "name_en": "Florence",
+      "country": "이탈리아",
+      "lat": 43.7696,
+      "lon": 11.2558
+    },
+    {
+      "id": "venice",
+      "name_ko": "베네치아",
+      "name_en": "Venice",
+      "country": "이탈리아",
+      "lat": 45.4408,
+      "lon": 12.3155
+    },
+    {
+      "id": "milan",
+      "name_ko": "밀라노",
+      "name_en": "Milan",
+      "country": "이탈리아",
+      "lat": 45.4642,
+      "lon": 9.19
+    },
+    {
+      "id": "cinque_terre",
+      "name_ko": "친퀘테레",
+      "name_en": "Cinque Terre",
+      "country": "이탈리아",
+      "lat": 44.128,
+      "lon": 9.718
+    },
+    {
+      "id": "naples",
+      "name_ko": "나폴리",
+      "name_en": "Naples",
+      "country": "이탈리아",
+      "lat": 40.8518,
+      "lon": 14.2681
+    },
+    {
+      "id": "malta",
+      "name_ko": "몰타(발레타)",
+      "name_en": "Malta (Valletta)",
+      "country": "몰타",
+      "lat": 35.8989,
+      "lon": 14.5146
+    },
+    {
+      "id": "barcelona",
+      "name_ko": "바르셀로나",
+      "name_en": "Barcelona",
+      "country": "스페인",
+      "lat": 41.3874,
+      "lon": 2.1686
+    },
+    {
+      "id": "madrid",
+      "name_ko": "마드리드",
+      "name_en": "Madrid",
+      "country": "스페인",
+      "lat": 40.4168,
+      "lon": -3.7038
+    },
+    {
+      "id": "seville",
+      "name_ko": "세비야",
+      "name_en": "Seville",
+      "country": "스페인",
+      "lat": 37.3891,
+      "lon": -5.9845
+    },
+    {
+      "id": "granada",
+      "name_ko": "그라나다",
+      "name_en": "Granada",
+      "country": "스페인",
+      "lat": 37.1773,
+      "lon": -3.5986
+    },
+    {
+      "id": "malaga",
+      "name_ko": "말라가",
+      "name_en": "Málaga",
+      "country": "스페인",
+      "lat": 36.7213,
+      "lon": -4.4214
+    },
+    {
+      "id": "lisbon",
+      "name_ko": "리스본",
+      "name_en": "Lisbon",
+      "country": "포르투갈",
+      "lat": 38.7223,
+      "lon": -9.1393
+    },
+    {
+      "id": "porto",
+      "name_ko": "포르투",
+      "name_en": "Porto",
+      "country": "포르투갈",
+      "lat": 41.1579,
+      "lon": -8.6291
+    },
+    {
+      "id": "prague",
+      "name_ko": "프라하",
+      "name_en": "Prague",
+      "country": "체코",
+      "lat": 50.0755,
+      "lon": 14.4378
+    },
+    {
+      "id": "cesky_krumlov",
+      "name_ko": "체스키크룸로프",
+      "name_en": "Český Krumlov",
+      "country": "체코",
+      "lat": 48.8127,
+      "lon": 14.3175
+    },
+    {
+      "id": "budapest",
+      "name_ko": "부다페스트",
+      "name_en": "Budapest",
+      "country": "헝가리",
+      "lat": 47.4979,
+      "lon": 19.0402
+    },
+    {
+      "id": "krakow",
+      "name_ko": "크라쿠프",
+      "name_en": "Kraków",
+      "country": "폴란드",
+      "lat": 50.0647,
+      "lon": 19.945
+    },
+    {
+      "id": "warsaw",
+      "name_ko": "바르샤바",
+      "name_en": "Warsaw",
+      "country": "폴란드",
+      "lat": 52.2297,
+      "lon": 21.0122
+    },
+    {
+      "id": "ljubljana",
+      "name_ko": "류블랴나",
+      "name_en": "Ljubljana",
+      "country": "슬로베니아",
+      "lat": 46.0569,
+      "lon": 14.5058
+    },
+    {
+      "id": "zagreb",
+      "name_ko": "자그레브",
+      "name_en": "Zagreb",
+      "country": "크로아티아",
+      "lat": 45.815,
+      "lon": 15.9819
+    },
+    {
+      "id": "split",
+      "name_ko": "스플리트",
+      "name_en": "Split",
+      "country": "크로아티아",
+      "lat": 43.5081,
+      "lon": 16.4402
+    },
+    {
+      "id": "dubrovnik",
+      "name_ko": "두브로브니크",
+      "name_en": "Dubrovnik",
+      "country": "크로아티아",
+      "lat": 42.6507,
+      "lon": 18.0944
+    },
+    {
+      "id": "sarajevo",
+      "name_ko": "사라예보",
+      "name_en": "Sarajevo",
+      "country": "보스니아 헤르체고비나",
+      "lat": 43.8563,
+      "lon": 18.4131
+    },
+    {
+      "id": "kotor",
+      "name_ko": "코토르",
+      "name_en": "Kotor",
+      "country": "몬테네그로",
+      "lat": 42.4247,
+      "lon": 18.7712
+    },
+    {
+      "id": "athens",
+      "name_ko": "아테네",
+      "name_en": "Athens",
+      "country": "그리스",
+      "lat": 37.9838,
+      "lon": 23.7275
+    },
+    {
+      "id": "santorini",
+      "name_ko": "산토리니",
+      "name_en": "Santorini",
+      "country": "그리스",
+      "lat": 36.3932,
+      "lon": 25.4615
+    },
+    {
+      "id": "istanbul",
+      "name_ko": "이스탄불",
+      "name_en": "Istanbul",
+      "country": "튀르키예",
+      "lat": 41.0082,
+      "lon": 28.9784
+    },
+    {
+      "id": "copenhagen",
+      "name_ko": "코펜하겐",
+      "name_en": "Copenhagen",
+      "country": "덴마크",
+      "lat": 55.6761,
+      "lon": 12.5683
+    },
+    {
+      "id": "stockholm",
+      "name_ko": "스톡홀름",
+      "name_en": "Stockholm",
+      "country": "스웨덴",
+      "lat": 59.3293,
+      "lon": 18.0686
+    },
+    {
+      "id": "oslo",
+      "name_ko": "오슬로",
+      "name_en": "Oslo",
+      "country": "노르웨이",
+      "lat": 59.9139,
+      "lon": 10.7522
+    },
+    {
+      "id": "bergen",
+      "name_ko": "베르겐",
+      "name_en": "Bergen",
+      "country": "노르웨이",
+      "lat": 60.3913,
+      "lon": 5.3221
+    },
+    {
+      "id": "tromso",
+      "name_ko": "트롬쇠",
+      "name_en": "Tromsø",
+      "country": "노르웨이",
+      "lat": 69.6492,
+      "lon": 18.9553
+    },
+    {
+      "id": "helsinki",
+      "name_ko": "헬싱키",
+      "name_en": "Helsinki",
+      "country": "핀란드",
+      "lat": 60.1699,
+      "lon": 24.9384
+    },
+    {
+      "id": "rovaniemi",
+      "name_ko": "로바니에미",
+      "name_en": "Rovaniemi",
+      "country": "핀란드",
+      "lat": 66.5039,
+      "lon": 25.7294
+    },
+    {
+      "id": "tallinn",
+      "name_ko": "탈린",
+      "name_en": "Tallinn",
+      "country": "에스토니아",
+      "lat": 59.437,
+      "lon": 24.7536
+    },
+    {
+      "id": "riga",
+      "name_ko": "리가",
+      "name_en": "Riga",
+      "country": "라트비아",
+      "lat": 56.9496,
+      "lon": 24.1052
+    },
+    {
+      "id": "iceland",
+      "name_ko": "아이슬란드",
+      "name_en": "Iceland",
+      "country": "아이슬란드",
+      "lat": 64.1466,
+      "lon": -21.9426
+    }
+  ],
+  "travel_times": [
+    {
+      "a": "london",
+      "b": "oxford",
+      "hours": 1.0,
+      "mode": "기차"
+    },
+    {
+      "a": "london",
+      "b": "bath",
+      "hours": 1.5,
+      "mode": "기차"
+    },
+    {
+      "a": "london",
+      "b": "liverpool",
+      "hours": 2.2,
+      "mode": "기차"
+    },
+    {
+      "a": "london",
+      "b": "paris",
+      "hours": 2.3,
+      "mode": "유로스타",
+      "eurostar": true
+    },
+    {
+      "a": "london",
+      "b": "brussels",
+      "hours": 2.0,
+      "mode": "유로스타",
+      "eurostar": true
+    },
+    {
+      "a": "london",
+      "b": "amsterdam",
+      "hours": 4.3,
+      "mode": "유로스타",
+      "eurostar": true
+    },
+    {
+      "a": "paris",
+      "b": "amsterdam",
+      "hours": 3.3,
+      "mode": "유로스타",
+      "eurostar": true
+    },
+    {
+      "a": "london",
+      "b": "bruges",
+      "hours": 3.3,
+      "mode": "기차",
+      "note": "브뤼셀 환승"
+    },
+    {
+      "a": "oxford",
+      "b": "bath",
+      "hours": 1.3,
+      "mode": "기차",
+      "note": "디드콧 환승"
+    },
+    {
+      "a": "oxford",
+      "b": "liverpool",
+      "hours": 3.0,
+      "mode": "기차",
+      "note": "버밍엄 환승"
+    },
+    {
+      "a": "oxford",
+      "b": "bruges",
+      "hours": 5.0,
+      "mode": "기차",
+      "note": "런던·브뤼셀 환승"
+    },
+    {
+      "a": "bath",
+      "b": "liverpool",
+      "hours": 3.5,
+      "mode": "기차"
+    },
+    {
+      "a": "bath",
+      "b": "dublin",
+      "hours": 9.0,
+      "mode": "기차+페리",
+      "note": "사실상 비행기가 현실적"
+    },
+    {
+      "a": "liverpool",
+      "b": "edinburgh",
+      "hours": 3.3,
+      "mode": "기차"
+    },
+    {
+      "a": "liverpool",
+      "b": "dublin",
+      "hours": 6.5,
+      "mode": "기차+페리",
+      "note": "홀리헤드 경유"
+    },
+    {
+      "a": "paris",
+      "b": "brussels",
+      "hours": 1.4,
+      "mode": "유로스타",
+      "eurostar": true
+    },
+    {
+      "a": "paris",
+      "b": "bruges",
+      "hours": 2.6,
+      "mode": "기차",
+      "note": "브뤼셀 환승"
+    },
+    {
+      "a": "lyon",
+      "b": "nice",
+      "hours": 4.5,
+      "mode": "기차"
+    },
+    {
+      "a": "lyon",
+      "b": "zurich",
+      "hours": 4.5,
+      "mode": "기차",
+      "note": "제네바 또는 바젤 환승"
+    },
+    {
+      "a": "lyon",
+      "b": "lucerne",
+      "hours": 5.0,
+      "mode": "기차"
+    },
+    {
+      "a": "lyon",
+      "b": "interlaken",
+      "hours": 4.5,
+      "mode": "기차",
+      "note": "제네바 환승"
+    },
+    {
+      "a": "lyon",
+      "b": "milan",
+      "hours": 5.0,
+      "mode": "기차"
+    },
+    {
+      "a": "strasbourg",
+      "b": "munich",
+      "hours": 4.0,
+      "mode": "기차"
+    },
+    {
+      "a": "strasbourg",
+      "b": "heidelberg",
+      "hours": 1.5,
+      "mode": "기차"
+    },
+    {
+      "a": "strasbourg",
+      "b": "zurich",
+      "hours": 2.0,
+      "mode": "기차",
+      "note": "바젤 환승"
+    },
+    {
+      "a": "strasbourg",
+      "b": "lucerne",
+      "hours": 2.5,
+      "mode": "기차",
+      "note": "바젤 환승"
+    },
+    {
+      "a": "strasbourg",
+      "b": "interlaken",
+      "hours": 3.0,
+      "mode": "기차",
+      "note": "바젤 환승"
+    },
+    {
+      "a": "nice",
+      "b": "interlaken",
+      "hours": 8.0,
+      "mode": "기차"
+    },
+    {
+      "a": "nice",
+      "b": "florence",
+      "hours": 6.5,
+      "mode": "기차"
+    },
+    {
+      "a": "nice",
+      "b": "milan",
+      "hours": 4.5,
+      "mode": "기차",
+      "note": "벤티미글리아 환승"
+    },
+    {
+      "a": "nice",
+      "b": "cinque_terre",
+      "hours": 5.0,
+      "mode": "기차",
+      "note": "제노바 환승"
+    },
+    {
+      "a": "brussels",
+      "b": "bruges",
+      "hours": 1.0,
+      "mode": "기차"
+    },
+    {
+      "a": "brussels",
+      "b": "amsterdam",
+      "hours": 1.9,
+      "mode": "유로스타",
+      "eurostar": true
+    },
+    {
+      "a": "brussels",
+      "b": "heidelberg",
+      "hours": 4.0,
+      "mode": "기차",
+      "note": "프랑크푸르트 환승"
+    },
+    {
+      "a": "bruges",
+      "b": "amsterdam",
+      "hours": 3.0,
+      "mode": "기차"
+    },
+    {
+      "a": "berlin",
+      "b": "prague",
+      "hours": 4.3,
+      "mode": "기차"
+    },
+    {
+      "a": "munich",
+      "b": "heidelberg",
+      "hours": 3.0,
+      "mode": "기차"
+    },
+    {
+      "a": "munich",
+      "b": "zurich",
+      "hours": 3.5,
+      "mode": "기차"
+    },
+    {
+      "a": "munich",
+      "b": "lucerne",
+      "hours": 4.5,
+      "mode": "기차"
+    },
+    {
+      "a": "munich",
+      "b": "interlaken",
+      "hours": 5.5,
+      "mode": "기차"
+    },
+    {
+      "a": "munich",
+      "b": "salzburg",
+      "hours": 1.5,
+      "mode": "기차"
+    },
+    {
+      "a": "munich",
+      "b": "hallstatt",
+      "hours": 3.5,
+      "mode": "기차",
+      "note": "잘츠부르크 또는 아트낭 환승"
+    },
+    {
+      "a": "munich",
+      "b": "venice",
+      "hours": 6.5,
+      "mode": "기차"
+    },
+    {
+      "a": "munich",
+      "b": "milan",
+      "hours": 7.0,
+      "mode": "기차"
+    },
+    {
+      "a": "munich",
+      "b": "prague",
+      "hours": 4.5,
+      "mode": "버스"
+    },
+    {
+      "a": "munich",
+      "b": "cesky_krumlov",
+      "hours": 4.5,
+      "mode": "기차+버스",
+      "note": "린츠 경유"
+    },
+    {
+      "a": "munich",
+      "b": "ljubljana",
+      "hours": 6.0,
+      "mode": "기차"
+    },
+    {
+      "a": "heidelberg",
+      "b": "zurich",
+      "hours": 3.5,
+      "mode": "기차"
+    },
+    {
+      "a": "heidelberg",
+      "b": "lucerne",
+      "hours": 4.0,
+      "mode": "기차"
+    },
+    {
+      "a": "heidelberg",
+      "b": "interlaken",
+      "hours": 4.5,
+      "mode": "기차"
+    },
+    {
+      "a": "zurich",
+      "b": "lucerne",
+      "hours": 0.8,
+      "mode": "기차"
+    },
+    {
+      "a": "zurich",
+      "b": "interlaken",
+      "hours": 2.0,
+      "mode": "기차"
+    },
+    {
+      "a": "zurich",
+      "b": "salzburg",
+      "hours": 5.5,
+      "mode": "기차"
+    },
+    {
+      "a": "zurich",
+      "b": "milan",
+      "hours": 3.3,
+      "mode": "기차"
+    },
+    {
+      "a": "lucerne",
+      "b": "interlaken",
+      "hours": 1.8,
+      "mode": "기차",
+      "note": "골든패스 노선"
+    },
+    {
+      "a": "lucerne",
+      "b": "milan",
+      "hours": 3.0,
+      "mode": "기차"
+    },
+    {
+      "a": "lucerne",
+      "b": "cinque_terre",
+      "hours": 6.0,
+      "mode": "기차"
+    },
+    {
+      "a": "interlaken",
+      "b": "milan",
+      "hours": 3.0,
+      "mode": "기차",
+      "note": "슈피츠·브리그 환승"
+    },
+    {
+      "a": "interlaken",
+      "b": "cinque_terre",
+      "hours": 6.0,
+      "mode": "기차"
+    },
+    {
+      "a": "vienna",
+      "b": "salzburg",
+      "hours": 2.5,
+      "mode": "기차"
+    },
+    {
+      "a": "vienna",
+      "b": "hallstatt",
+      "hours": 3.5,
+      "mode": "기차",
+      "note": "아트낭 환승"
+    },
+    {
+      "a": "vienna",
+      "b": "prague",
+      "hours": 4.0,
+      "mode": "기차"
+    },
+    {
+      "a": "vienna",
+      "b": "cesky_krumlov",
+      "hours": 3.5,
+      "mode": "버스",
+      "note": "셔틀"
+    },
+    {
+      "a": "vienna",
+      "b": "budapest",
+      "hours": 2.7,
+      "mode": "기차"
+    },
+    {
+      "a": "vienna",
+      "b": "krakow",
+      "hours": 6.5,
+      "mode": "기차"
+    },
+    {
+      "a": "vienna",
+      "b": "ljubljana",
+      "hours": 6.0,
+      "mode": "기차"
+    },
+    {
+      "a": "vienna",
+      "b": "zagreb",
+      "hours": 5.0,
+      "mode": "버스"
+    },
+    {
+      "a": "salzburg",
+      "b": "hallstatt",
+      "hours": 2.5,
+      "mode": "버스"
+    },
+    {
+      "a": "salzburg",
+      "b": "venice",
+      "hours": 5.5,
+      "mode": "버스"
+    },
+    {
+      "a": "salzburg",
+      "b": "prague",
+      "hours": 5.5,
+      "mode": "버스"
+    },
+    {
+      "a": "salzburg",
+      "b": "cesky_krumlov",
+      "hours": 3.0,
+      "mode": "버스",
+      "note": "셔틀"
+    },
+    {
+      "a": "salzburg",
+      "b": "ljubljana",
+      "hours": 4.5,
+      "mode": "기차",
+      "note": "필라흐 환승"
+    },
+    {
+      "a": "salzburg",
+      "b": "zagreb",
+      "hours": 7.0,
+      "mode": "기차"
+    },
+    {
+      "a": "hallstatt",
+      "b": "venice",
+      "hours": 7.0,
+      "mode": "기차+버스"
+    },
+    {
+      "a": "hallstatt",
+      "b": "prague",
+      "hours": 6.0,
+      "mode": "기차+버스"
+    },
+    {
+      "a": "hallstatt",
+      "b": "cesky_krumlov",
+      "hours": 3.5,
+      "mode": "버스",
+      "note": "셔틀"
+    },
+    {
+      "a": "hallstatt",
+      "b": "ljubljana",
+      "hours": 5.5,
+      "mode": "기차+버스"
+    },
+    {
+      "a": "hallstatt",
+      "b": "zagreb",
+      "hours": 7.0,
+      "mode": "기차+버스"
+    },
+    {
+      "a": "rome",
+      "b": "florence",
+      "hours": 1.6,
+      "mode": "기차"
+    },
+    {
+      "a": "rome",
+      "b": "cinque_terre",
+      "hours": 4.0,
+      "mode": "기차",
+      "note": "피사 또는 라스페치아 환승"
+    },
+    {
+      "a": "rome",
+      "b": "naples",
+      "hours": 1.2,
+      "mode": "기차"
+    },
+    {
+      "a": "florence",
+      "b": "venice",
+      "hours": 2.1,
+      "mode": "기차"
+    },
+    {
+      "a": "florence",
+      "b": "milan",
+      "hours": 1.9,
+      "mode": "기차"
+    },
+    {
+      "a": "florence",
+      "b": "cinque_terre",
+      "hours": 2.5,
+      "mode": "기차",
+      "note": "피사 또는 라스페치아 환승"
+    },
+    {
+      "a": "venice",
+      "b": "milan",
+      "hours": 2.4,
+      "mode": "기차"
+    },
+    {
+      "a": "venice",
+      "b": "cinque_terre",
+      "hours": 5.0,
+      "mode": "기차"
+    },
+    {
+      "a": "venice",
+      "b": "ljubljana",
+      "hours": 3.5,
+      "mode": "버스"
+    },
+    {
+      "a": "venice",
+      "b": "zagreb",
+      "hours": 5.5,
+      "mode": "버스"
+    },
+    {
+      "a": "milan",
+      "b": "cinque_terre",
+      "hours": 3.0,
+      "mode": "기차"
+    },
+    {
+      "a": "naples",
+      "b": "split",
+      "hours": 15.0,
+      "mode": "기차+페리",
+      "note": "안코나 경유, 사실상 비행기가 현실적"
+    },
+    {
+      "a": "seville",
+      "b": "granada",
+      "hours": 2.6,
+      "mode": "기차"
+    },
+    {
+      "a": "seville",
+      "b": "malaga",
+      "hours": 2.0,
+      "mode": "기차"
+    },
+    {
+      "a": "seville",
+      "b": "lisbon",
+      "hours": 7.0,
+      "mode": "버스"
+    },
+    {
+      "a": "granada",
+      "b": "malaga",
+      "hours": 1.5,
+      "mode": "버스"
+    },
+    {
+      "a": "lisbon",
+      "b": "porto",
+      "hours": 2.8,
+      "mode": "기차"
+    },
+    {
+      "a": "prague",
+      "b": "cesky_krumlov",
+      "hours": 3.0,
+      "mode": "버스"
+    },
+    {
+      "a": "cesky_krumlov",
+      "b": "ljubljana",
+      "hours": 7.0,
+      "mode": "버스",
+      "note": "셔틀"
+    },
+    {
+      "a": "budapest",
+      "b": "krakow",
+      "hours": 7.0,
+      "mode": "버스"
+    },
+    {
+      "a": "budapest",
+      "b": "zagreb",
+      "hours": 6.0,
+      "mode": "기차"
+    },
+    {
+      "a": "krakow",
+      "b": "warsaw",
+      "hours": 2.3,
+      "mode": "기차"
+    },
+    {
+      "a": "ljubljana",
+      "b": "zagreb",
+      "hours": 2.3,
+      "mode": "기차"
+    },
+    {
+      "a": "ljubljana",
+      "b": "split",
+      "hours": 7.0,
+      "mode": "버스"
+    },
+    {
+      "a": "zagreb",
+      "b": "split",
+      "hours": 5.0,
+      "mode": "버스"
+    },
+    {
+      "a": "zagreb",
+      "b": "sarajevo",
+      "hours": 8.0,
+      "mode": "버스"
+    },
+    {
+      "a": "split",
+      "b": "dubrovnik",
+      "hours": 4.5,
+      "mode": "버스"
+    },
+    {
+      "a": "split",
+      "b": "sarajevo",
+      "hours": 6.5,
+      "mode": "버스"
+    },
+    {
+      "a": "split",
+      "b": "kotor",
+      "hours": 7.0,
+      "mode": "버스"
+    },
+    {
+      "a": "dubrovnik",
+      "b": "sarajevo",
+      "hours": 5.0,
+      "mode": "버스"
+    },
+    {
+      "a": "dubrovnik",
+      "b": "kotor",
+      "hours": 2.5,
+      "mode": "버스",
+      "note": "국경 대기 시간에 따라 늘어남"
+    },
+    {
+      "a": "sarajevo",
+      "b": "kotor",
+      "hours": 7.0,
+      "mode": "버스"
+    },
+    {
+      "a": "athens",
+      "b": "santorini",
+      "hours": 5.0,
+      "mode": "페리",
+      "note": "고속 페리 기준"
+    },
+    {
+      "a": "oslo",
+      "b": "bergen",
+      "hours": 7.0,
+      "mode": "기차",
+      "note": "베르겐선"
+    },
+    {
+      "a": "helsinki",
+      "b": "tallinn",
+      "hours": 2.0,
+      "mode": "페리"
+    },
+    {
+      "a": "tallinn",
+      "b": "riga",
+      "hours": 4.5,
+      "mode": "버스"
+    }
+  ],
+  "nearby": {
+    "max_distance_km": 350,
+    "max_hours": 4
+  }
+}

@@ -1,0 +1,6658 @@
+{
+  "generated_at": "2026-12-11T04:24:46+09:00",
+  "blogs_fetched_at": "2026-12-11T01:28:27+09:00",
+  "months": [
+    "2026-09",
+    "2026-10",
+    "2026-11"
+  ],
+  "totals": {
+    "london": {
+      "youtube": 262,
+      "blog": 130
+    },
+    "oxford": {
+      "youtube": 10,
+      "blog": 181
+    },
+    "bath": {
+      "youtube": 4,
+      "blog": 177
+    },
+    "liverpool": {
+      "youtube": 8,
+      "blog": 189
+    },
+    "edinburgh": {
+      "youtube": 41,
+      "blog": 134
+    },
+    "dublin": {
+      "youtube": 15,
+      "blog": 142
+    },
+    "paris": {
+      "youtube": 285,
+      "blog": 130
+    },
+    "lyon": {
+      "youtube": 11,
+      "blog": 151
+    },
+    "strasbourg": {
+      "youtube": 24,
+      "blog": 139
+    },
+    "nice": {
+      "youtube": 110,
+      "blog": 133
+    },
+    "brussels": {
+      "youtube": 40,
+      "blog": 140
+    },
+    "bruges": {
+      "youtube": 2,
+      "blog": 163
+    },
+    "amsterdam": {
+      "youtube": 99,
+      "blog": 130
+    },
+    "berlin": {
+      "youtube": 129,
+      "blog": 134
+    },
+    "munich": {
+      "youtube": 92,
+      "blog": 132
+    },
+    "heidelberg": {
+      "youtube": 26,
+      "blog": 141
+    },
+    "zurich": {
+      "youtube": 45,
+      "blog": 135
+    },
+    "lucerne": {
+      "youtube": 39,
+      "blog": 130
+    },
+    "interlaken": {
+      "youtube": 33,
+      "blog": 136
+    },
+    "vienna": {
+      "youtube": 224,
+      "blog": 130
+    },
+    "salzburg": {
+      "youtube": 79,
+      "blog": 130
+    },
+    "hallstatt": {
+      "youtube": 45,
+      "blog": 130
+    },
+    "rome": {
+      "youtube": 251,
+      "blog": 130
+    },
+    "florence": {
+      "youtube": 236,
+      "blog": 130
+    },
+    "venice": {
+      "youtube": 212,
+      "blog": 130
+    },
+    "milan": {
+      "youtube": 208,
+      "blog": 130
+    },
+    "cinque_terre": {
+      "youtube": 17,
+      "blog": 133
+    },
+    "naples": {
+      "youtube": 87,
+      "blog": 133
+    },
+    "malta": {
+      "youtube": 109,
+      "blog": 138
+    },
+    "barcelona": {
+      "youtube": 254,
+      "blog": 130
+    },
+    "madrid": {
+      "youtube": 156,
+      "blog": 130
+    },
+    "seville": {
+      "youtube": 123,
+      "blog": 130
+    },
+    "granada": {
+      "youtube": 61,
+      "blog": 130
+    },
+    "malaga": {
+      "youtube": 21,
+      "blog": 148
+    },
+    "lisbon": {
+      "youtube": 256,
+      "blog": 130
+    },
+    "porto": {
+      "youtube": 264,
+      "blog": 130
+    },
+    "prague": {
+      "youtube": 260,
+      "blog": 130
+    },
+    "cesky_krumlov": {
+      "youtube": 8,
+      "blog": 130
+    },
+    "budapest": {
+      "youtube": 250,
+      "blog": 130
+    },
+    "krakow": {
+      "youtube": 24,
+      "blog": 143
+    },
+    "warsaw": {
+      "youtube": 41,
+      "blog": 142
+    },
+    "ljubljana": {
+      "youtube": 8,
+      "blog": 142
+    },
+    "zagreb": {
+      "youtube": 20,
+      "blog": 140
+    },
+    "split": {
+      "youtube": 14,
+      "blog": 151
+    },
+    "dubrovnik": {
+      "youtube": 31,
+      "blog": 137
+    },
+    "sarajevo": {
+      "youtube": 8,
+      "blog": 200
+    },
+    "kotor": {
+      "youtube": 18,
+      "blog": 172
+    },
+    "athens": {
+      "youtube": 83,
+      "blog": 132
+    },
+    "santorini": {
+      "youtube": 96,
+      "blog": 131
+    },
+    "istanbul": {
+      "youtube": 226,
+      "blog": 131
+    },
+    "copenhagen": {
+      "youtube": 131,
+      "blog": 130
+    },
+    "stockholm": {
+      "youtube": 27,
+      "blog": 139
+    },
+    "oslo": {
+      "youtube": 23,
+      "blog": 149
+    },
+    "bergen": {
+      "youtube": 16,
+      "blog": 164
+    },
+    "tromso": {
+      "youtube": 9,
+      "blog": 135
+    },
+    "helsinki": {
+      "youtube": 40,
+      "blog": 139
+    },
+    "rovaniemi": {
+      "youtube": 4,
+      "blog": 133
+    },
+    "tallinn": {
+      "youtube": 11,
+      "blog": 165
+    },
+    "riga": {
+      "youtube": 9,
+      "blog": 141
+    },
+    "iceland": {
+      "youtube": 276,
+      "blog": 130
+    }
+  },
+  "tags": [
+    {
+      "id": "aurora",
+      "label": "오로라",
+      "words": [
+        "오로라",
+        "북극광",
+        "노던라이트"
+      ],
+      "not": [],
+      "fit": [
+        "tromso",
+        "rovaniemi",
+        "iceland"
+      ],
+      "counts": {
+        "london": {
+          "youtube": 2,
+          "blog": 0
+        },
+        "amsterdam": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "stockholm": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "oslo": {
+          "youtube": 0,
+          "blog": 4
+        },
+        "bergen": {
+          "youtube": 0,
+          "blog": 3
+        },
+        "tromso": {
+          "youtube": 4,
+          "blog": 67
+        },
+        "helsinki": {
+          "youtube": 0,
+          "blog": 8
+        },
+        "rovaniemi": {
+          "youtube": 1,
+          "blog": 68
+        },
+        "tallinn": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "iceland": {
+          "youtube": 38,
+          "blog": 50
+        }
+      }
+    },
+    {
+      "id": "xmas",
+      "label": "크리스마스 마켓",
+      "words": [
+        "크리스마스",
+        "성탄",
+        "산타"
+      ],
+      "not": [
+        "산타마리아",
+        "산타루치아",
+        "산타크루즈"
+      ],
+      "fit": [
+        "strasbourg",
+        "vienna",
+        "prague",
+        "munich",
+        "budapest",
+        "salzburg",
+        "tallinn",
+        "rovaniemi"
+      ],
+      "counts": {
+        "london": {
+          "youtube": 13,
+          "blog": 7
+        },
+        "oxford": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "bath": {
+          "youtube": 0,
+          "blog": 6
+        },
+        "edinburgh": {
+          "youtube": 0,
+          "blog": 4
+        },
+        "paris": {
+          "youtube": 5,
+          "blog": 6
+        },
+        "strasbourg": {
+          "youtube": 8,
+          "blog": 38
+        },
+        "brussels": {
+          "youtube": 0,
+          "blog": 8
+        },
+        "bruges": {
+          "youtube": 1,
+          "blog": 5
+        },
+        "amsterdam": {
+          "youtube": 1,
+          "blog": 1
+        },
+        "berlin": {
+          "youtube": 5,
+          "blog": 6
+        },
+        "munich": {
+          "youtube": 2,
+          "blog": 8
+        },
+        "heidelberg": {
+          "youtube": 0,
+          "blog": 6
+        },
+        "zurich": {
+          "youtube": 0,
+          "blog": 3
+        },
+        "interlaken": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "vienna": {
+          "youtube": 17,
+          "blog": 10
+        },
+        "salzburg": {
+          "youtube": 1,
+          "blog": 5
+        },
+        "hallstatt": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "rome": {
+          "youtube": 1,
+          "blog": 3
+        },
+        "florence": {
+          "youtube": 2,
+          "blog": 3
+        },
+        "venice": {
+          "youtube": 1,
+          "blog": 0
+        },
+        "milan": {
+          "youtube": 1,
+          "blog": 1
+        },
+        "cinque_terre": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "naples": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "malta": {
+          "youtube": 0,
+          "blog": 3
+        },
+        "barcelona": {
+          "youtube": 6,
+          "blog": 1
+        },
+        "madrid": {
+          "youtube": 0,
+          "blog": 5
+        },
+        "seville": {
+          "youtube": 0,
+          "blog": 6
+        },
+        "malaga": {
+          "youtube": 0,
+          "blog": 3
+        },
+        "lisbon": {
+          "youtube": 10,
+          "blog": 6
+        },
+        "porto": {
+          "youtube": 5,
+          "blog": 1
+        },
+        "prague": {
+          "youtube": 10,
+          "blog": 7
+        },
+        "cesky_krumlov": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "budapest": {
+          "youtube": 10,
+          "blog": 6
+        },
+        "krakow": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "warsaw": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "ljubljana": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "zagreb": {
+          "youtube": 1,
+          "blog": 2
+        },
+        "kotor": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "copenhagen": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "stockholm": {
+          "youtube": 2,
+          "blog": 1
+        },
+        "oslo": {
+          "youtube": 0,
+          "blog": 3
+        },
+        "bergen": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "tromso": {
+          "youtube": 0,
+          "blog": 4
+        },
+        "helsinki": {
+          "youtube": 0,
+          "blog": 9
+        },
+        "rovaniemi": {
+          "youtube": 3,
+          "blog": 74
+        },
+        "tallinn": {
+          "youtube": 0,
+          "blog": 10
+        },
+        "riga": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "iceland": {
+          "youtube": 1,
+          "blog": 0
+        }
+      }
+    },
+    {
+      "id": "snow",
+      "label": "스키·눈 체험",
+      "words": [
+        "스키",
+        "스노보드",
+        "스노우보드",
+        "눈썰매",
+        "겨울스포츠",
+        "설원"
+      ],
+      "not": [
+        "위스키",
+        "체스키"
+      ],
+      "fit": [
+        "interlaken",
+        "rovaniemi",
+        "tromso",
+        "salzburg",
+        "lucerne"
+      ],
+      "counts": {
+        "dublin": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "brussels": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "amsterdam": {
+          "youtube": 1,
+          "blog": 5
+        },
+        "munich": {
+          "youtube": 1,
+          "blog": 0
+        },
+        "lucerne": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "interlaken": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "vienna": {
+          "youtube": 1,
+          "blog": 0
+        },
+        "florence": {
+          "youtube": 1,
+          "blog": 2
+        },
+        "naples": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "malta": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "malaga": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "cesky_krumlov": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "krakow": {
+          "youtube": 0,
+          "blog": 4
+        },
+        "warsaw": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "sarajevo": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "athens": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "oslo": {
+          "youtube": 1,
+          "blog": 3
+        },
+        "bergen": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "tromso": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "helsinki": {
+          "youtube": 0,
+          "blog": 4
+        },
+        "rovaniemi": {
+          "youtube": 0,
+          "blog": 15
+        },
+        "tallinn": {
+          "youtube": 1,
+          "blog": 9
+        },
+        "riga": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "iceland": {
+          "youtube": 1,
+          "blog": 2
+        }
+      }
+    },
+    {
+      "id": "hiking",
+      "label": "하이킹·트레킹",
+      "words": [
+        "하이킹",
+        "트레킹",
+        "트래킹",
+        "등산"
+      ],
+      "not": [],
+      "fit": [
+        "interlaken",
+        "lucerne",
+        "cinque_terre",
+        "iceland",
+        "bergen",
+        "kotor",
+        "edinburgh"
+      ],
+      "counts": {
+        "edinburgh": {
+          "youtube": 1,
+          "blog": 1
+        },
+        "dublin": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "lyon": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "lucerne": {
+          "youtube": 1,
+          "blog": 2
+        },
+        "interlaken": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "salzburg": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "milan": {
+          "youtube": 2,
+          "blog": 0
+        },
+        "cinque_terre": {
+          "youtube": 0,
+          "blog": 4
+        },
+        "naples": {
+          "youtube": 1,
+          "blog": 0
+        },
+        "malta": {
+          "youtube": 1,
+          "blog": 0
+        },
+        "malaga": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "prague": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "warsaw": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "ljubljana": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "zagreb": {
+          "youtube": 1,
+          "blog": 0
+        },
+        "kotor": {
+          "youtube": 1,
+          "blog": 10
+        },
+        "santorini": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "oslo": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "bergen": {
+          "youtube": 0,
+          "blog": 7
+        },
+        "tromso": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "rovaniemi": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "iceland": {
+          "youtube": 6,
+          "blog": 3
+        }
+      }
+    },
+    {
+      "id": "nature",
+      "label": "대자연·풍경",
+      "words": [
+        "자연",
+        "풍경",
+        "절경",
+        "빙하",
+        "폭포",
+        "피오르",
+        "피요르",
+        "호수",
+        "알프스",
+        "융프라우"
+      ],
+      "not": [
+        "자연스럽",
+        "자연사"
+      ],
+      "fit": [
+        "iceland",
+        "interlaken",
+        "lucerne",
+        "bergen",
+        "hallstatt",
+        "tromso",
+        "kotor"
+      ],
+      "counts": {
+        "london": {
+          "youtube": 1,
+          "blog": 0
+        },
+        "bath": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "liverpool": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "paris": {
+          "youtube": 2,
+          "blog": 0
+        },
+        "lyon": {
+          "youtube": 0,
+          "blog": 6
+        },
+        "strasbourg": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "nice": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "bruges": {
+          "youtube": 0,
+          "blog": 4
+        },
+        "munich": {
+          "youtube": 7,
+          "blog": 3
+        },
+        "heidelberg": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "zurich": {
+          "youtube": 10,
+          "blog": 29
+        },
+        "lucerne": {
+          "youtube": 11,
+          "blog": 42
+        },
+        "interlaken": {
+          "youtube": 13,
+          "blog": 80
+        },
+        "vienna": {
+          "youtube": 3,
+          "blog": 2
+        },
+        "salzburg": {
+          "youtube": 9,
+          "blog": 9
+        },
+        "hallstatt": {
+          "youtube": 14,
+          "blog": 51
+        },
+        "rome": {
+          "youtube": 5,
+          "blog": 0
+        },
+        "florence": {
+          "youtube": 1,
+          "blog": 0
+        },
+        "venice": {
+          "youtube": 3,
+          "blog": 3
+        },
+        "milan": {
+          "youtube": 17,
+          "blog": 5
+        },
+        "cinque_terre": {
+          "youtube": 0,
+          "blog": 6
+        },
+        "barcelona": {
+          "youtube": 1,
+          "blog": 0
+        },
+        "prague": {
+          "youtube": 2,
+          "blog": 0
+        },
+        "cesky_krumlov": {
+          "youtube": 1,
+          "blog": 8
+        },
+        "krakow": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "warsaw": {
+          "youtube": 2,
+          "blog": 1
+        },
+        "ljubljana": {
+          "youtube": 2,
+          "blog": 29
+        },
+        "zagreb": {
+          "youtube": 2,
+          "blog": 5
+        },
+        "split": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "dubrovnik": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "sarajevo": {
+          "youtube": 0,
+          "blog": 3
+        },
+        "kotor": {
+          "youtube": 1,
+          "blog": 9
+        },
+        "santorini": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "copenhagen": {
+          "youtube": 2,
+          "blog": 0
+        },
+        "stockholm": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "oslo": {
+          "youtube": 2,
+          "blog": 23
+        },
+        "bergen": {
+          "youtube": 2,
+          "blog": 55
+        },
+        "tromso": {
+          "youtube": 0,
+          "blog": 18
+        },
+        "helsinki": {
+          "youtube": 2,
+          "blog": 1
+        },
+        "rovaniemi": {
+          "youtube": 0,
+          "blog": 3
+        },
+        "tallinn": {
+          "youtube": 0,
+          "blog": 3
+        },
+        "riga": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "iceland": {
+          "youtube": 49,
+          "blog": 30
+        }
+      }
+    },
+    {
+      "id": "beach",
+      "label": "바다·휴양",
+      "words": [
+        "바다",
+        "해변",
+        "비치",
+        "휴양",
+        "해수욕",
+        "지중해",
+        "수영",
+        "물놀이"
+      ],
+      "not": [],
+      "fit": [
+        "nice",
+        "santorini",
+        "split",
+        "dubrovnik",
+        "malta",
+        "malaga",
+        "barcelona",
+        "cinque_terre"
+      ],
+      "counts": {
+        "london": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "bath": {
+          "youtube": 0,
+          "blog": 6
+        },
+        "liverpool": {
+          "youtube": 0,
+          "blog": 4
+        },
+        "edinburgh": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "dublin": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "lyon": {
+          "youtube": 0,
+          "blog": 3
+        },
+        "nice": {
+          "youtube": 17,
+          "blog": 40
+        },
+        "bruges": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "zurich": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "interlaken": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "hallstatt": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "rome": {
+          "youtube": 2,
+          "blog": 1
+        },
+        "florence": {
+          "youtube": 1,
+          "blog": 0
+        },
+        "venice": {
+          "youtube": 7,
+          "blog": 3
+        },
+        "milan": {
+          "youtube": 1,
+          "blog": 1
+        },
+        "cinque_terre": {
+          "youtube": 2,
+          "blog": 23
+        },
+        "naples": {
+          "youtube": 6,
+          "blog": 14
+        },
+        "malta": {
+          "youtube": 15,
+          "blog": 47
+        },
+        "barcelona": {
+          "youtube": 10,
+          "blog": 11
+        },
+        "madrid": {
+          "youtube": 1,
+          "blog": 2
+        },
+        "seville": {
+          "youtube": 1,
+          "blog": 2
+        },
+        "granada": {
+          "youtube": 1,
+          "blog": 2
+        },
+        "malaga": {
+          "youtube": 4,
+          "blog": 34
+        },
+        "lisbon": {
+          "youtube": 3,
+          "blog": 3
+        },
+        "porto": {
+          "youtube": 4,
+          "blog": 3
+        },
+        "prague": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "cesky_krumlov": {
+          "youtube": 0,
+          "blog": 3
+        },
+        "budapest": {
+          "youtube": 1,
+          "blog": 0
+        },
+        "krakow": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "warsaw": {
+          "youtube": 0,
+          "blog": 4
+        },
+        "ljubljana": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "zagreb": {
+          "youtube": 0,
+          "blog": 6
+        },
+        "split": {
+          "youtube": 2,
+          "blog": 34
+        },
+        "dubrovnik": {
+          "youtube": 3,
+          "blog": 18
+        },
+        "sarajevo": {
+          "youtube": 0,
+          "blog": 5
+        },
+        "kotor": {
+          "youtube": 0,
+          "blog": 30
+        },
+        "athens": {
+          "youtube": 5,
+          "blog": 8
+        },
+        "santorini": {
+          "youtube": 8,
+          "blog": 26
+        },
+        "istanbul": {
+          "youtube": 5,
+          "blog": 8
+        },
+        "copenhagen": {
+          "youtube": 1,
+          "blog": 2
+        },
+        "stockholm": {
+          "youtube": 2,
+          "blog": 8
+        },
+        "oslo": {
+          "youtube": 0,
+          "blog": 6
+        },
+        "bergen": {
+          "youtube": 2,
+          "blog": 3
+        },
+        "tromso": {
+          "youtube": 0,
+          "blog": 6
+        },
+        "helsinki": {
+          "youtube": 0,
+          "blog": 16
+        },
+        "tallinn": {
+          "youtube": 0,
+          "blog": 5
+        },
+        "riga": {
+          "youtube": 1,
+          "blog": 10
+        },
+        "iceland": {
+          "youtube": 11,
+          "blog": 9
+        }
+      }
+    },
+    {
+      "id": "extreme",
+      "label": "짜릿한 액티비티",
+      "words": [
+        "패러글라이딩",
+        "스카이다이빙",
+        "번지",
+        "래프팅",
+        "짚라인",
+        "집라인",
+        "익스트림",
+        "액티비티",
+        "스릴"
+      ],
+      "not": [],
+      "fit": [
+        "interlaken",
+        "iceland",
+        "prague"
+      ],
+      "counts": {
+        "oxford": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "zurich": {
+          "youtube": 1,
+          "blog": 0
+        },
+        "lucerne": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "interlaken": {
+          "youtube": 3,
+          "blog": 19
+        },
+        "florence": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "venice": {
+          "youtube": 1,
+          "blog": 0
+        },
+        "zagreb": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "sarajevo": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "kotor": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "santorini": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "copenhagen": {
+          "youtube": 1,
+          "blog": 0
+        },
+        "oslo": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "tromso": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "helsinki": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "rovaniemi": {
+          "youtube": 0,
+          "blog": 4
+        },
+        "iceland": {
+          "youtube": 0,
+          "blog": 1
+        }
+      }
+    },
+    {
+      "id": "diving",
+      "label": "다이빙·스노클링",
+      "words": [
+        "다이빙",
+        "스노클링",
+        "스쿠버"
+      ],
+      "not": [
+        "스카이다이빙"
+      ],
+      "fit": [
+        "malta",
+        "split",
+        "iceland"
+      ],
+      "counts": {
+        "malta": {
+          "youtube": 2,
+          "blog": 0
+        },
+        "split": {
+          "youtube": 1,
+          "blog": 0
+        },
+        "athens": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "santorini": {
+          "youtube": 0,
+          "blog": 1
+        }
+      }
+    },
+    {
+      "id": "wildlife",
+      "label": "고래·동물",
+      "words": [
+        "고래",
+        "퍼핀",
+        "순록",
+        "허스키",
+        "개썰매",
+        "동물",
+        "펭귄"
+      ],
+      "not": [],
+      "fit": [
+        "tromso",
+        "iceland",
+        "rovaniemi"
+      ],
+      "counts": {
+        "stockholm": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "bergen": {
+          "youtube": 0,
+          "blog": 4
+        },
+        "tromso": {
+          "youtube": 1,
+          "blog": 11
+        },
+        "helsinki": {
+          "youtube": 1,
+          "blog": 2
+        },
+        "rovaniemi": {
+          "youtube": 0,
+          "blog": 18
+        },
+        "iceland": {
+          "youtube": 3,
+          "blog": 0
+        }
+      }
+    },
+    {
+      "id": "spa",
+      "label": "온천·사우나",
+      "words": [
+        "온천",
+        "사우나",
+        "스파",
+        "노천탕"
+      ],
+      "not": [
+        "스파게티",
+        "스파이",
+        "스파르타",
+        "스파클링"
+      ],
+      "fit": [
+        "budapest",
+        "iceland",
+        "helsinki",
+        "bath",
+        "tallinn"
+      ],
+      "counts": {
+        "oxford": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "bath": {
+          "youtube": 1,
+          "blog": 24
+        },
+        "munich": {
+          "youtube": 1,
+          "blog": 0
+        },
+        "lucerne": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "vienna": {
+          "youtube": 1,
+          "blog": 0
+        },
+        "hallstatt": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "rome": {
+          "youtube": 1,
+          "blog": 0
+        },
+        "budapest": {
+          "youtube": 17,
+          "blog": 25
+        },
+        "krakow": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "warsaw": {
+          "youtube": 1,
+          "blog": 0
+        },
+        "zagreb": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "kotor": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "santorini": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "copenhagen": {
+          "youtube": 1,
+          "blog": 2
+        },
+        "stockholm": {
+          "youtube": 1,
+          "blog": 1
+        },
+        "oslo": {
+          "youtube": 1,
+          "blog": 1
+        },
+        "bergen": {
+          "youtube": 0,
+          "blog": 5
+        },
+        "tromso": {
+          "youtube": 0,
+          "blog": 3
+        },
+        "helsinki": {
+          "youtube": 1,
+          "blog": 15
+        },
+        "rovaniemi": {
+          "youtube": 0,
+          "blog": 8
+        },
+        "tallinn": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "iceland": {
+          "youtube": 9,
+          "blog": 10
+        }
+      }
+    },
+    {
+      "id": "football",
+      "label": "축구 직관",
+      "words": [
+        "축구",
+        "직관",
+        "EPL",
+        "프리미어리그",
+        "라리가",
+        "분데스리가",
+        "챔피언스리그",
+        "챔스"
+      ],
+      "not": [
+        "직관적"
+      ],
+      "fit": [
+        "london",
+        "liverpool",
+        "barcelona",
+        "madrid",
+        "munich",
+        "milan"
+      ],
+      "counts": {
+        "london": {
+          "youtube": 1,
+          "blog": 3
+        },
+        "oxford": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "liverpool": {
+          "youtube": 1,
+          "blog": 42
+        },
+        "dublin": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "paris": {
+          "youtube": 1,
+          "blog": 0
+        },
+        "strasbourg": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "brussels": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "bruges": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "amsterdam": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "munich": {
+          "youtube": 4,
+          "blog": 0
+        },
+        "zurich": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "vienna": {
+          "youtube": 1,
+          "blog": 0
+        },
+        "barcelona": {
+          "youtube": 4,
+          "blog": 0
+        },
+        "madrid": {
+          "youtube": 10,
+          "blog": 1
+        },
+        "lisbon": {
+          "youtube": 2,
+          "blog": 0
+        },
+        "porto": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "prague": {
+          "youtube": 2,
+          "blog": 0
+        },
+        "istanbul": {
+          "youtube": 1,
+          "blog": 0
+        },
+        "stockholm": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "oslo": {
+          "youtube": 1,
+          "blog": 0
+        },
+        "helsinki": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "riga": {
+          "youtube": 0,
+          "blog": 2
+        }
+      }
+    },
+    {
+      "id": "art",
+      "label": "미술관·박물관",
+      "words": [
+        "미술",
+        "박물관",
+        "갤러리",
+        "예술",
+        "그림",
+        "전시",
+        "고흐",
+        "루브르",
+        "오르세"
+      ],
+      "not": [],
+      "fit": [
+        "paris",
+        "florence",
+        "madrid",
+        "amsterdam",
+        "vienna",
+        "london",
+        "rome"
+      ],
+      "counts": {
+        "london": {
+          "youtube": 11,
+          "blog": 24
+        },
+        "oxford": {
+          "youtube": 1,
+          "blog": 19
+        },
+        "bath": {
+          "youtube": 0,
+          "blog": 13
+        },
+        "liverpool": {
+          "youtube": 1,
+          "blog": 9
+        },
+        "edinburgh": {
+          "youtube": 0,
+          "blog": 5
+        },
+        "dublin": {
+          "youtube": 1,
+          "blog": 6
+        },
+        "paris": {
+          "youtube": 22,
+          "blog": 32
+        },
+        "lyon": {
+          "youtube": 1,
+          "blog": 9
+        },
+        "strasbourg": {
+          "youtube": 0,
+          "blog": 6
+        },
+        "nice": {
+          "youtube": 6,
+          "blog": 5
+        },
+        "brussels": {
+          "youtube": 4,
+          "blog": 19
+        },
+        "bruges": {
+          "youtube": 1,
+          "blog": 8
+        },
+        "amsterdam": {
+          "youtube": 10,
+          "blog": 36
+        },
+        "berlin": {
+          "youtube": 10,
+          "blog": 15
+        },
+        "munich": {
+          "youtube": 4,
+          "blog": 10
+        },
+        "heidelberg": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "zurich": {
+          "youtube": 3,
+          "blog": 6
+        },
+        "lucerne": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "vienna": {
+          "youtube": 10,
+          "blog": 17
+        },
+        "salzburg": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "hallstatt": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "rome": {
+          "youtube": 8,
+          "blog": 12
+        },
+        "florence": {
+          "youtube": 12,
+          "blog": 33
+        },
+        "venice": {
+          "youtube": 0,
+          "blog": 3
+        },
+        "milan": {
+          "youtube": 15,
+          "blog": 13
+        },
+        "cinque_terre": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "naples": {
+          "youtube": 1,
+          "blog": 6
+        },
+        "malta": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "barcelona": {
+          "youtube": 7,
+          "blog": 2
+        },
+        "madrid": {
+          "youtube": 8,
+          "blog": 27
+        },
+        "seville": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "granada": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "malaga": {
+          "youtube": 0,
+          "blog": 12
+        },
+        "lisbon": {
+          "youtube": 2,
+          "blog": 5
+        },
+        "porto": {
+          "youtube": 2,
+          "blog": 1
+        },
+        "prague": {
+          "youtube": 3,
+          "blog": 2
+        },
+        "cesky_krumlov": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "budapest": {
+          "youtube": 2,
+          "blog": 2
+        },
+        "krakow": {
+          "youtube": 0,
+          "blog": 8
+        },
+        "warsaw": {
+          "youtube": 0,
+          "blog": 19
+        },
+        "ljubljana": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "zagreb": {
+          "youtube": 0,
+          "blog": 4
+        },
+        "split": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "dubrovnik": {
+          "youtube": 0,
+          "blog": 3
+        },
+        "sarajevo": {
+          "youtube": 0,
+          "blog": 7
+        },
+        "kotor": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "athens": {
+          "youtube": 4,
+          "blog": 11
+        },
+        "santorini": {
+          "youtube": 1,
+          "blog": 0
+        },
+        "istanbul": {
+          "youtube": 8,
+          "blog": 2
+        },
+        "copenhagen": {
+          "youtube": 9,
+          "blog": 12
+        },
+        "stockholm": {
+          "youtube": 7,
+          "blog": 19
+        },
+        "oslo": {
+          "youtube": 2,
+          "blog": 29
+        },
+        "bergen": {
+          "youtube": 0,
+          "blog": 4
+        },
+        "tromso": {
+          "youtube": 0,
+          "blog": 3
+        },
+        "helsinki": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "tallinn": {
+          "youtube": 0,
+          "blog": 4
+        },
+        "riga": {
+          "youtube": 0,
+          "blog": 7
+        }
+      }
+    },
+    {
+      "id": "music",
+      "label": "공연·음악",
+      "words": [
+        "뮤지컬",
+        "오페라",
+        "공연",
+        "클래식",
+        "음악",
+        "콘서트",
+        "플라멩코",
+        "파두",
+        "재즈"
+      ],
+      "not": [
+        "오페라역"
+      ],
+      "fit": [
+        "vienna",
+        "london",
+        "salzburg",
+        "seville",
+        "lisbon",
+        "prague",
+        "milan"
+      ],
+      "counts": {
+        "london": {
+          "youtube": 10,
+          "blog": 5
+        },
+        "oxford": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "bath": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "liverpool": {
+          "youtube": 0,
+          "blog": 15
+        },
+        "edinburgh": {
+          "youtube": 2,
+          "blog": 4
+        },
+        "dublin": {
+          "youtube": 0,
+          "blog": 6
+        },
+        "paris": {
+          "youtube": 8,
+          "blog": 3
+        },
+        "lyon": {
+          "youtube": 0,
+          "blog": 5
+        },
+        "nice": {
+          "youtube": 2,
+          "blog": 0
+        },
+        "brussels": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "bruges": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "amsterdam": {
+          "youtube": 2,
+          "blog": 1
+        },
+        "berlin": {
+          "youtube": 3,
+          "blog": 2
+        },
+        "munich": {
+          "youtube": 2,
+          "blog": 3
+        },
+        "zurich": {
+          "youtube": 4,
+          "blog": 4
+        },
+        "lucerne": {
+          "youtube": 4,
+          "blog": 0
+        },
+        "vienna": {
+          "youtube": 15,
+          "blog": 14
+        },
+        "salzburg": {
+          "youtube": 7,
+          "blog": 5
+        },
+        "hallstatt": {
+          "youtube": 3,
+          "blog": 4
+        },
+        "rome": {
+          "youtube": 1,
+          "blog": 1
+        },
+        "florence": {
+          "youtube": 5,
+          "blog": 1
+        },
+        "venice": {
+          "youtube": 3,
+          "blog": 0
+        },
+        "milan": {
+          "youtube": 3,
+          "blog": 1
+        },
+        "cinque_terre": {
+          "youtube": 1,
+          "blog": 1
+        },
+        "naples": {
+          "youtube": 2,
+          "blog": 0
+        },
+        "malta": {
+          "youtube": 3,
+          "blog": 0
+        },
+        "barcelona": {
+          "youtube": 5,
+          "blog": 0
+        },
+        "madrid": {
+          "youtube": 1,
+          "blog": 3
+        },
+        "seville": {
+          "youtube": 8,
+          "blog": 13
+        },
+        "granada": {
+          "youtube": 1,
+          "blog": 3
+        },
+        "lisbon": {
+          "youtube": 5,
+          "blog": 3
+        },
+        "porto": {
+          "youtube": 2,
+          "blog": 2
+        },
+        "prague": {
+          "youtube": 5,
+          "blog": 0
+        },
+        "budapest": {
+          "youtube": 5,
+          "blog": 2
+        },
+        "krakow": {
+          "youtube": 2,
+          "blog": 1
+        },
+        "warsaw": {
+          "youtube": 1,
+          "blog": 9
+        },
+        "ljubljana": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "zagreb": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "dubrovnik": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "kotor": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "athens": {
+          "youtube": 1,
+          "blog": 4
+        },
+        "santorini": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "copenhagen": {
+          "youtube": 2,
+          "blog": 1
+        },
+        "stockholm": {
+          "youtube": 1,
+          "blog": 2
+        },
+        "oslo": {
+          "youtube": 1,
+          "blog": 8
+        },
+        "bergen": {
+          "youtube": 0,
+          "blog": 3
+        },
+        "helsinki": {
+          "youtube": 6,
+          "blog": 1
+        },
+        "tallinn": {
+          "youtube": 2,
+          "blog": 2
+        },
+        "riga": {
+          "youtube": 1,
+          "blog": 2
+        },
+        "iceland": {
+          "youtube": 2,
+          "blog": 0
+        }
+      }
+    },
+    {
+      "id": "history",
+      "label": "역사·유적",
+      "words": [
+        "역사",
+        "유적",
+        "고대",
+        "신전",
+        "문화유산"
+      ],
+      "not": [
+        "역사내"
+      ],
+      "fit": [
+        "rome",
+        "athens",
+        "istanbul",
+        "granada",
+        "naples",
+        "krakow",
+        "sarajevo",
+        "bath"
+      ],
+      "counts": {
+        "london": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "oxford": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "bath": {
+          "youtube": 1,
+          "blog": 20
+        },
+        "liverpool": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "edinburgh": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "lyon": {
+          "youtube": 0,
+          "blog": 6
+        },
+        "strasbourg": {
+          "youtube": 0,
+          "blog": 3
+        },
+        "brussels": {
+          "youtube": 1,
+          "blog": 1
+        },
+        "bruges": {
+          "youtube": 0,
+          "blog": 5
+        },
+        "berlin": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "munich": {
+          "youtube": 1,
+          "blog": 2
+        },
+        "heidelberg": {
+          "youtube": 1,
+          "blog": 1
+        },
+        "zurich": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "lucerne": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "vienna": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "hallstatt": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "rome": {
+          "youtube": 46,
+          "blog": 48
+        },
+        "florence": {
+          "youtube": 0,
+          "blog": 4
+        },
+        "venice": {
+          "youtube": 2,
+          "blog": 2
+        },
+        "milan": {
+          "youtube": 1,
+          "blog": 2
+        },
+        "cinque_terre": {
+          "youtube": 1,
+          "blog": 8
+        },
+        "naples": {
+          "youtube": 7,
+          "blog": 27
+        },
+        "malta": {
+          "youtube": 2,
+          "blog": 7
+        },
+        "barcelona": {
+          "youtube": 1,
+          "blog": 1
+        },
+        "madrid": {
+          "youtube": 3,
+          "blog": 0
+        },
+        "seville": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "granada": {
+          "youtube": 0,
+          "blog": 4
+        },
+        "malaga": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "lisbon": {
+          "youtube": 1,
+          "blog": 2
+        },
+        "porto": {
+          "youtube": 1,
+          "blog": 0
+        },
+        "cesky_krumlov": {
+          "youtube": 0,
+          "blog": 4
+        },
+        "krakow": {
+          "youtube": 0,
+          "blog": 3
+        },
+        "warsaw": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "split": {
+          "youtube": 0,
+          "blog": 11
+        },
+        "dubrovnik": {
+          "youtube": 0,
+          "blog": 5
+        },
+        "sarajevo": {
+          "youtube": 0,
+          "blog": 3
+        },
+        "kotor": {
+          "youtube": 0,
+          "blog": 6
+        },
+        "athens": {
+          "youtube": 10,
+          "blog": 31
+        },
+        "santorini": {
+          "youtube": 1,
+          "blog": 3
+        },
+        "istanbul": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "copenhagen": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "stockholm": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "oslo": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "bergen": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "tallinn": {
+          "youtube": 0,
+          "blog": 5
+        },
+        "riga": {
+          "youtube": 0,
+          "blog": 3
+        },
+        "iceland": {
+          "youtube": 0,
+          "blog": 1
+        }
+      }
+    },
+    {
+      "id": "fairytale",
+      "label": "동화 같은 소도시",
+      "words": [
+        "동화",
+        "소도시",
+        "중세",
+        "구시가지",
+        "올드타운",
+        "예쁜마을",
+        "아기자기"
+      ],
+      "not": [],
+      "fit": [
+        "cesky_krumlov",
+        "hallstatt",
+        "bruges",
+        "tallinn",
+        "strasbourg",
+        "heidelberg",
+        "ljubljana",
+        "riga"
+      ],
+      "counts": {
+        "london": {
+          "youtube": 2,
+          "blog": 2
+        },
+        "oxford": {
+          "youtube": 0,
+          "blog": 8
+        },
+        "bath": {
+          "youtube": 0,
+          "blog": 19
+        },
+        "liverpool": {
+          "youtube": 0,
+          "blog": 5
+        },
+        "edinburgh": {
+          "youtube": 1,
+          "blog": 22
+        },
+        "dublin": {
+          "youtube": 0,
+          "blog": 3
+        },
+        "paris": {
+          "youtube": 1,
+          "blog": 1
+        },
+        "lyon": {
+          "youtube": 0,
+          "blog": 28
+        },
+        "strasbourg": {
+          "youtube": 2,
+          "blog": 23
+        },
+        "nice": {
+          "youtube": 4,
+          "blog": 13
+        },
+        "brussels": {
+          "youtube": 1,
+          "blog": 6
+        },
+        "bruges": {
+          "youtube": 0,
+          "blog": 44
+        },
+        "amsterdam": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "berlin": {
+          "youtube": 1,
+          "blog": 1
+        },
+        "munich": {
+          "youtube": 1,
+          "blog": 8
+        },
+        "heidelberg": {
+          "youtube": 6,
+          "blog": 46
+        },
+        "zurich": {
+          "youtube": 3,
+          "blog": 21
+        },
+        "lucerne": {
+          "youtube": 0,
+          "blog": 23
+        },
+        "interlaken": {
+          "youtube": 1,
+          "blog": 3
+        },
+        "vienna": {
+          "youtube": 1,
+          "blog": 5
+        },
+        "salzburg": {
+          "youtube": 3,
+          "blog": 15
+        },
+        "hallstatt": {
+          "youtube": 6,
+          "blog": 19
+        },
+        "rome": {
+          "youtube": 1,
+          "blog": 5
+        },
+        "florence": {
+          "youtube": 2,
+          "blog": 3
+        },
+        "venice": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "milan": {
+          "youtube": 4,
+          "blog": 4
+        },
+        "cinque_terre": {
+          "youtube": 2,
+          "blog": 4
+        },
+        "naples": {
+          "youtube": 0,
+          "blog": 8
+        },
+        "malta": {
+          "youtube": 1,
+          "blog": 6
+        },
+        "barcelona": {
+          "youtube": 0,
+          "blog": 3
+        },
+        "madrid": {
+          "youtube": 2,
+          "blog": 6
+        },
+        "seville": {
+          "youtube": 3,
+          "blog": 6
+        },
+        "granada": {
+          "youtube": 0,
+          "blog": 5
+        },
+        "malaga": {
+          "youtube": 0,
+          "blog": 12
+        },
+        "lisbon": {
+          "youtube": 6,
+          "blog": 9
+        },
+        "porto": {
+          "youtube": 4,
+          "blog": 6
+        },
+        "prague": {
+          "youtube": 13,
+          "blog": 30
+        },
+        "cesky_krumlov": {
+          "youtube": 5,
+          "blog": 43
+        },
+        "budapest": {
+          "youtube": 1,
+          "blog": 6
+        },
+        "krakow": {
+          "youtube": 1,
+          "blog": 32
+        },
+        "warsaw": {
+          "youtube": 2,
+          "blog": 44
+        },
+        "ljubljana": {
+          "youtube": 3,
+          "blog": 24
+        },
+        "zagreb": {
+          "youtube": 0,
+          "blog": 23
+        },
+        "split": {
+          "youtube": 0,
+          "blog": 21
+        },
+        "dubrovnik": {
+          "youtube": 4,
+          "blog": 40
+        },
+        "sarajevo": {
+          "youtube": 0,
+          "blog": 30
+        },
+        "kotor": {
+          "youtube": 2,
+          "blog": 63
+        },
+        "athens": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "santorini": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "istanbul": {
+          "youtube": 2,
+          "blog": 15
+        },
+        "copenhagen": {
+          "youtube": 5,
+          "blog": 5
+        },
+        "stockholm": {
+          "youtube": 2,
+          "blog": 11
+        },
+        "oslo": {
+          "youtube": 1,
+          "blog": 0
+        },
+        "bergen": {
+          "youtube": 0,
+          "blog": 5
+        },
+        "tromso": {
+          "youtube": 0,
+          "blog": 4
+        },
+        "helsinki": {
+          "youtube": 0,
+          "blog": 6
+        },
+        "rovaniemi": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "tallinn": {
+          "youtube": 3,
+          "blog": 67
+        },
+        "riga": {
+          "youtube": 3,
+          "blog": 38
+        },
+        "iceland": {
+          "youtube": 1,
+          "blog": 0
+        }
+      }
+    },
+    {
+      "id": "architecture",
+      "label": "건축·성당·궁전",
+      "words": [
+        "건축",
+        "가우디",
+        "성당",
+        "궁전",
+        "모스크"
+      ],
+      "not": [],
+      "fit": [
+        "barcelona",
+        "florence",
+        "rome",
+        "vienna",
+        "istanbul",
+        "granada"
+      ],
+      "counts": {
+        "london": {
+          "youtube": 4,
+          "blog": 11
+        },
+        "oxford": {
+          "youtube": 0,
+          "blog": 11
+        },
+        "bath": {
+          "youtube": 2,
+          "blog": 17
+        },
+        "liverpool": {
+          "youtube": 0,
+          "blog": 11
+        },
+        "edinburgh": {
+          "youtube": 0,
+          "blog": 6
+        },
+        "dublin": {
+          "youtube": 0,
+          "blog": 10
+        },
+        "paris": {
+          "youtube": 6,
+          "blog": 8
+        },
+        "lyon": {
+          "youtube": 0,
+          "blog": 27
+        },
+        "strasbourg": {
+          "youtube": 3,
+          "blog": 37
+        },
+        "nice": {
+          "youtube": 1,
+          "blog": 2
+        },
+        "brussels": {
+          "youtube": 0,
+          "blog": 11
+        },
+        "bruges": {
+          "youtube": 0,
+          "blog": 15
+        },
+        "amsterdam": {
+          "youtube": 0,
+          "blog": 3
+        },
+        "berlin": {
+          "youtube": 3,
+          "blog": 10
+        },
+        "munich": {
+          "youtube": 7,
+          "blog": 12
+        },
+        "heidelberg": {
+          "youtube": 0,
+          "blog": 3
+        },
+        "zurich": {
+          "youtube": 0,
+          "blog": 5
+        },
+        "lucerne": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "vienna": {
+          "youtube": 33,
+          "blog": 47
+        },
+        "salzburg": {
+          "youtube": 4,
+          "blog": 16
+        },
+        "hallstatt": {
+          "youtube": 1,
+          "blog": 10
+        },
+        "rome": {
+          "youtube": 14,
+          "blog": 9
+        },
+        "florence": {
+          "youtube": 18,
+          "blog": 23
+        },
+        "venice": {
+          "youtube": 6,
+          "blog": 14
+        },
+        "milan": {
+          "youtube": 23,
+          "blog": 31
+        },
+        "cinque_terre": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "naples": {
+          "youtube": 6,
+          "blog": 14
+        },
+        "malta": {
+          "youtube": 2,
+          "blog": 11
+        },
+        "barcelona": {
+          "youtube": 61,
+          "blog": 62
+        },
+        "madrid": {
+          "youtube": 8,
+          "blog": 14
+        },
+        "seville": {
+          "youtube": 20,
+          "blog": 55
+        },
+        "granada": {
+          "youtube": 23,
+          "blog": 83
+        },
+        "malaga": {
+          "youtube": 1,
+          "blog": 17
+        },
+        "lisbon": {
+          "youtube": 9,
+          "blog": 12
+        },
+        "porto": {
+          "youtube": 11,
+          "blog": 15
+        },
+        "prague": {
+          "youtube": 7,
+          "blog": 10
+        },
+        "cesky_krumlov": {
+          "youtube": 0,
+          "blog": 9
+        },
+        "budapest": {
+          "youtube": 11,
+          "blog": 21
+        },
+        "krakow": {
+          "youtube": 1,
+          "blog": 16
+        },
+        "warsaw": {
+          "youtube": 6,
+          "blog": 20
+        },
+        "ljubljana": {
+          "youtube": 0,
+          "blog": 21
+        },
+        "zagreb": {
+          "youtube": 3,
+          "blog": 28
+        },
+        "split": {
+          "youtube": 4,
+          "blog": 41
+        },
+        "dubrovnik": {
+          "youtube": 0,
+          "blog": 6
+        },
+        "sarajevo": {
+          "youtube": 0,
+          "blog": 11
+        },
+        "kotor": {
+          "youtube": 0,
+          "blog": 10
+        },
+        "athens": {
+          "youtube": 1,
+          "blog": 2
+        },
+        "santorini": {
+          "youtube": 1,
+          "blog": 2
+        },
+        "istanbul": {
+          "youtube": 23,
+          "blog": 30
+        },
+        "copenhagen": {
+          "youtube": 4,
+          "blog": 10
+        },
+        "stockholm": {
+          "youtube": 2,
+          "blog": 10
+        },
+        "oslo": {
+          "youtube": 0,
+          "blog": 12
+        },
+        "bergen": {
+          "youtube": 0,
+          "blog": 3
+        },
+        "tromso": {
+          "youtube": 0,
+          "blog": 10
+        },
+        "helsinki": {
+          "youtube": 3,
+          "blog": 23
+        },
+        "tallinn": {
+          "youtube": 1,
+          "blog": 12
+        },
+        "riga": {
+          "youtube": 0,
+          "blog": 12
+        },
+        "iceland": {
+          "youtube": 1,
+          "blog": 0
+        }
+      }
+    },
+    {
+      "id": "nightview",
+      "label": "야경·노을",
+      "words": [
+        "야경",
+        "노을",
+        "일몰",
+        "선셋",
+        "전망대"
+      ],
+      "not": [],
+      "fit": [
+        "budapest",
+        "prague",
+        "porto",
+        "paris",
+        "santorini",
+        "lisbon"
+      ],
+      "counts": {
+        "london": {
+          "youtube": 7,
+          "blog": 3
+        },
+        "oxford": {
+          "youtube": 0,
+          "blog": 4
+        },
+        "bath": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "liverpool": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "edinburgh": {
+          "youtube": 0,
+          "blog": 5
+        },
+        "dublin": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "paris": {
+          "youtube": 7,
+          "blog": 8
+        },
+        "lyon": {
+          "youtube": 0,
+          "blog": 4
+        },
+        "strasbourg": {
+          "youtube": 2,
+          "blog": 4
+        },
+        "nice": {
+          "youtube": 4,
+          "blog": 9
+        },
+        "brussels": {
+          "youtube": 1,
+          "blog": 9
+        },
+        "bruges": {
+          "youtube": 0,
+          "blog": 5
+        },
+        "amsterdam": {
+          "youtube": 3,
+          "blog": 3
+        },
+        "berlin": {
+          "youtube": 1,
+          "blog": 0
+        },
+        "munich": {
+          "youtube": 5,
+          "blog": 3
+        },
+        "heidelberg": {
+          "youtube": 0,
+          "blog": 5
+        },
+        "zurich": {
+          "youtube": 3,
+          "blog": 6
+        },
+        "lucerne": {
+          "youtube": 0,
+          "blog": 3
+        },
+        "interlaken": {
+          "youtube": 3,
+          "blog": 6
+        },
+        "vienna": {
+          "youtube": 7,
+          "blog": 6
+        },
+        "salzburg": {
+          "youtube": 2,
+          "blog": 7
+        },
+        "hallstatt": {
+          "youtube": 3,
+          "blog": 14
+        },
+        "rome": {
+          "youtube": 4,
+          "blog": 6
+        },
+        "florence": {
+          "youtube": 16,
+          "blog": 17
+        },
+        "venice": {
+          "youtube": 3,
+          "blog": 5
+        },
+        "milan": {
+          "youtube": 3,
+          "blog": 4
+        },
+        "cinque_terre": {
+          "youtube": 0,
+          "blog": 5
+        },
+        "naples": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "malta": {
+          "youtube": 1,
+          "blog": 3
+        },
+        "barcelona": {
+          "youtube": 1,
+          "blog": 7
+        },
+        "madrid": {
+          "youtube": 4,
+          "blog": 3
+        },
+        "seville": {
+          "youtube": 1,
+          "blog": 3
+        },
+        "granada": {
+          "youtube": 7,
+          "blog": 22
+        },
+        "malaga": {
+          "youtube": 0,
+          "blog": 8
+        },
+        "lisbon": {
+          "youtube": 19,
+          "blog": 15
+        },
+        "porto": {
+          "youtube": 19,
+          "blog": 19
+        },
+        "prague": {
+          "youtube": 20,
+          "blog": 13
+        },
+        "cesky_krumlov": {
+          "youtube": 1,
+          "blog": 8
+        },
+        "budapest": {
+          "youtube": 64,
+          "blog": 48
+        },
+        "krakow": {
+          "youtube": 0,
+          "blog": 4
+        },
+        "warsaw": {
+          "youtube": 3,
+          "blog": 6
+        },
+        "ljubljana": {
+          "youtube": 0,
+          "blog": 4
+        },
+        "zagreb": {
+          "youtube": 0,
+          "blog": 4
+        },
+        "split": {
+          "youtube": 0,
+          "blog": 8
+        },
+        "dubrovnik": {
+          "youtube": 4,
+          "blog": 17
+        },
+        "sarajevo": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "kotor": {
+          "youtube": 0,
+          "blog": 9
+        },
+        "athens": {
+          "youtube": 3,
+          "blog": 7
+        },
+        "santorini": {
+          "youtube": 6,
+          "blog": 16
+        },
+        "istanbul": {
+          "youtube": 7,
+          "blog": 9
+        },
+        "copenhagen": {
+          "youtube": 0,
+          "blog": 4
+        },
+        "stockholm": {
+          "youtube": 1,
+          "blog": 6
+        },
+        "oslo": {
+          "youtube": 0,
+          "blog": 3
+        },
+        "bergen": {
+          "youtube": 2,
+          "blog": 26
+        },
+        "tromso": {
+          "youtube": 0,
+          "blog": 8
+        },
+        "helsinki": {
+          "youtube": 2,
+          "blog": 3
+        },
+        "rovaniemi": {
+          "youtube": 0,
+          "blog": 4
+        },
+        "tallinn": {
+          "youtube": 0,
+          "blog": 16
+        },
+        "riga": {
+          "youtube": 1,
+          "blog": 0
+        },
+        "iceland": {
+          "youtube": 1,
+          "blog": 2
+        }
+      }
+    },
+    {
+      "id": "food",
+      "label": "미식·맛집",
+      "words": [
+        "맛집",
+        "미식",
+        "음식",
+        "먹방",
+        "먹거리",
+        "먹고",
+        "미슐랭",
+        "타파스",
+        "피자",
+        "파스타"
+      ],
+      "not": [],
+      "fit": [
+        "naples",
+        "lyon",
+        "barcelona",
+        "rome",
+        "istanbul",
+        "seville",
+        "porto"
+      ],
+      "counts": {
+        "london": {
+          "youtube": 15,
+          "blog": 6
+        },
+        "oxford": {
+          "youtube": 0,
+          "blog": 8
+        },
+        "bath": {
+          "youtube": 0,
+          "blog": 9
+        },
+        "liverpool": {
+          "youtube": 0,
+          "blog": 4
+        },
+        "edinburgh": {
+          "youtube": 4,
+          "blog": 10
+        },
+        "dublin": {
+          "youtube": 0,
+          "blog": 10
+        },
+        "paris": {
+          "youtube": 18,
+          "blog": 4
+        },
+        "lyon": {
+          "youtube": 1,
+          "blog": 29
+        },
+        "strasbourg": {
+          "youtube": 1,
+          "blog": 7
+        },
+        "nice": {
+          "youtube": 6,
+          "blog": 9
+        },
+        "brussels": {
+          "youtube": 2,
+          "blog": 13
+        },
+        "bruges": {
+          "youtube": 0,
+          "blog": 10
+        },
+        "amsterdam": {
+          "youtube": 2,
+          "blog": 9
+        },
+        "berlin": {
+          "youtube": 8,
+          "blog": 7
+        },
+        "munich": {
+          "youtube": 6,
+          "blog": 10
+        },
+        "heidelberg": {
+          "youtube": 1,
+          "blog": 8
+        },
+        "zurich": {
+          "youtube": 2,
+          "blog": 10
+        },
+        "lucerne": {
+          "youtube": 0,
+          "blog": 4
+        },
+        "interlaken": {
+          "youtube": 1,
+          "blog": 7
+        },
+        "vienna": {
+          "youtube": 12,
+          "blog": 5
+        },
+        "salzburg": {
+          "youtube": 5,
+          "blog": 9
+        },
+        "hallstatt": {
+          "youtube": 1,
+          "blog": 8
+        },
+        "rome": {
+          "youtube": 23,
+          "blog": 7
+        },
+        "florence": {
+          "youtube": 19,
+          "blog": 23
+        },
+        "venice": {
+          "youtube": 8,
+          "blog": 9
+        },
+        "milan": {
+          "youtube": 19,
+          "blog": 7
+        },
+        "cinque_terre": {
+          "youtube": 0,
+          "blog": 6
+        },
+        "naples": {
+          "youtube": 8,
+          "blog": 21
+        },
+        "malta": {
+          "youtube": 2,
+          "blog": 13
+        },
+        "barcelona": {
+          "youtube": 35,
+          "blog": 4
+        },
+        "madrid": {
+          "youtube": 18,
+          "blog": 12
+        },
+        "seville": {
+          "youtube": 15,
+          "blog": 10
+        },
+        "granada": {
+          "youtube": 14,
+          "blog": 16
+        },
+        "malaga": {
+          "youtube": 4,
+          "blog": 19
+        },
+        "lisbon": {
+          "youtube": 22,
+          "blog": 15
+        },
+        "porto": {
+          "youtube": 30,
+          "blog": 14
+        },
+        "prague": {
+          "youtube": 20,
+          "blog": 4
+        },
+        "cesky_krumlov": {
+          "youtube": 0,
+          "blog": 14
+        },
+        "budapest": {
+          "youtube": 19,
+          "blog": 11
+        },
+        "krakow": {
+          "youtube": 2,
+          "blog": 13
+        },
+        "warsaw": {
+          "youtube": 1,
+          "blog": 10
+        },
+        "ljubljana": {
+          "youtube": 0,
+          "blog": 13
+        },
+        "zagreb": {
+          "youtube": 0,
+          "blog": 8
+        },
+        "split": {
+          "youtube": 0,
+          "blog": 15
+        },
+        "dubrovnik": {
+          "youtube": 0,
+          "blog": 8
+        },
+        "sarajevo": {
+          "youtube": 0,
+          "blog": 6
+        },
+        "kotor": {
+          "youtube": 0,
+          "blog": 8
+        },
+        "athens": {
+          "youtube": 4,
+          "blog": 5
+        },
+        "santorini": {
+          "youtube": 2,
+          "blog": 6
+        },
+        "istanbul": {
+          "youtube": 22,
+          "blog": 12
+        },
+        "copenhagen": {
+          "youtube": 10,
+          "blog": 10
+        },
+        "stockholm": {
+          "youtube": 1,
+          "blog": 11
+        },
+        "oslo": {
+          "youtube": 0,
+          "blog": 6
+        },
+        "bergen": {
+          "youtube": 0,
+          "blog": 7
+        },
+        "tromso": {
+          "youtube": 0,
+          "blog": 6
+        },
+        "helsinki": {
+          "youtube": 1,
+          "blog": 3
+        },
+        "rovaniemi": {
+          "youtube": 0,
+          "blog": 6
+        },
+        "tallinn": {
+          "youtube": 0,
+          "blog": 12
+        },
+        "riga": {
+          "youtube": 0,
+          "blog": 4
+        },
+        "iceland": {
+          "youtube": 2,
+          "blog": 0
+        }
+      }
+    },
+    {
+      "id": "wine",
+      "label": "와인",
+      "words": [
+        "와인",
+        "와이너리"
+      ],
+      "not": [],
+      "fit": [
+        "porto",
+        "florence",
+        "lyon",
+        "strasbourg",
+        "lisbon"
+      ],
+      "counts": {
+        "london": {
+          "youtube": 2,
+          "blog": 0
+        },
+        "paris": {
+          "youtube": 4,
+          "blog": 1
+        },
+        "lyon": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "strasbourg": {
+          "youtube": 0,
+          "blog": 6
+        },
+        "nice": {
+          "youtube": 1,
+          "blog": 2
+        },
+        "brussels": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "heidelberg": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "zurich": {
+          "youtube": 1,
+          "blog": 0
+        },
+        "lucerne": {
+          "youtube": 1,
+          "blog": 0
+        },
+        "interlaken": {
+          "youtube": 0,
+          "blog": 5
+        },
+        "vienna": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "salzburg": {
+          "youtube": 1,
+          "blog": 0
+        },
+        "hallstatt": {
+          "youtube": 1,
+          "blog": 0
+        },
+        "rome": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "florence": {
+          "youtube": 5,
+          "blog": 2
+        },
+        "venice": {
+          "youtube": 2,
+          "blog": 1
+        },
+        "milan": {
+          "youtube": 0,
+          "blog": 3
+        },
+        "cinque_terre": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "naples": {
+          "youtube": 2,
+          "blog": 1
+        },
+        "malta": {
+          "youtube": 1,
+          "blog": 0
+        },
+        "barcelona": {
+          "youtube": 2,
+          "blog": 0
+        },
+        "granada": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "malaga": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "lisbon": {
+          "youtube": 1,
+          "blog": 4
+        },
+        "porto": {
+          "youtube": 13,
+          "blog": 19
+        },
+        "prague": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "budapest": {
+          "youtube": 6,
+          "blog": 2
+        },
+        "krakow": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "warsaw": {
+          "youtube": 1,
+          "blog": 0
+        },
+        "zagreb": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "split": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "dubrovnik": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "kotor": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "santorini": {
+          "youtube": 2,
+          "blog": 4
+        },
+        "oslo": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "bergen": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "tallinn": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "iceland": {
+          "youtube": 1,
+          "blog": 0
+        }
+      }
+    },
+    {
+      "id": "beer",
+      "label": "맥주·펍",
+      "words": [
+        "맥주",
+        "펍",
+        "브루어리",
+        "양조장",
+        "옥토버페스트",
+        "기네스"
+      ],
+      "not": [],
+      "fit": [
+        "munich",
+        "prague",
+        "dublin",
+        "brussels",
+        "bruges"
+      ],
+      "counts": {
+        "london": {
+          "youtube": 5,
+          "blog": 0
+        },
+        "oxford": {
+          "youtube": 1,
+          "blog": 3
+        },
+        "liverpool": {
+          "youtube": 0,
+          "blog": 8
+        },
+        "edinburgh": {
+          "youtube": 1,
+          "blog": 3
+        },
+        "dublin": {
+          "youtube": 3,
+          "blog": 42
+        },
+        "nice": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "brussels": {
+          "youtube": 5,
+          "blog": 9
+        },
+        "bruges": {
+          "youtube": 0,
+          "blog": 14
+        },
+        "amsterdam": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "berlin": {
+          "youtube": 2,
+          "blog": 2
+        },
+        "munich": {
+          "youtube": 21,
+          "blog": 31
+        },
+        "heidelberg": {
+          "youtube": 0,
+          "blog": 5
+        },
+        "zurich": {
+          "youtube": 2,
+          "blog": 0
+        },
+        "vienna": {
+          "youtube": 1,
+          "blog": 0
+        },
+        "salzburg": {
+          "youtube": 2,
+          "blog": 5
+        },
+        "hallstatt": {
+          "youtube": 0,
+          "blog": 3
+        },
+        "florence": {
+          "youtube": 1,
+          "blog": 0
+        },
+        "milan": {
+          "youtube": 1,
+          "blog": 0
+        },
+        "malta": {
+          "youtube": 2,
+          "blog": 1
+        },
+        "madrid": {
+          "youtube": 1,
+          "blog": 0
+        },
+        "granada": {
+          "youtube": 1,
+          "blog": 3
+        },
+        "lisbon": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "porto": {
+          "youtube": 1,
+          "blog": 1
+        },
+        "prague": {
+          "youtube": 10,
+          "blog": 6
+        },
+        "cesky_krumlov": {
+          "youtube": 0,
+          "blog": 3
+        },
+        "budapest": {
+          "youtube": 2,
+          "blog": 1
+        },
+        "krakow": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "warsaw": {
+          "youtube": 1,
+          "blog": 0
+        },
+        "ljubljana": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "split": {
+          "youtube": 0,
+          "blog": 3
+        },
+        "dubrovnik": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "sarajevo": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "kotor": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "santorini": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "copenhagen": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "helsinki": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "rovaniemi": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "tallinn": {
+          "youtube": 0,
+          "blog": 4
+        },
+        "iceland": {
+          "youtube": 1,
+          "blog": 0
+        }
+      }
+    },
+    {
+      "id": "whisky",
+      "label": "위스키",
+      "words": [
+        "위스키",
+        "스카치",
+        "증류소"
+      ],
+      "not": [],
+      "fit": [
+        "edinburgh",
+        "dublin"
+      ],
+      "counts": {
+        "edinburgh": {
+          "youtube": 2,
+          "blog": 4
+        },
+        "dublin": {
+          "youtube": 1,
+          "blog": 4
+        },
+        "seville": {
+          "youtube": 1,
+          "blog": 0
+        }
+      }
+    },
+    {
+      "id": "cafe",
+      "label": "카페·디저트",
+      "words": [
+        "카페",
+        "디저트",
+        "빵",
+        "커피",
+        "베이커리",
+        "초콜릿",
+        "초콜렛",
+        "젤라또",
+        "에그타르트"
+      ],
+      "not": [],
+      "fit": [
+        "paris",
+        "vienna",
+        "lisbon",
+        "copenhagen",
+        "brussels",
+        "budapest"
+      ],
+      "counts": {
+        "london": {
+          "youtube": 8,
+          "blog": 4
+        },
+        "oxford": {
+          "youtube": 0,
+          "blog": 6
+        },
+        "bath": {
+          "youtube": 0,
+          "blog": 7
+        },
+        "liverpool": {
+          "youtube": 0,
+          "blog": 4
+        },
+        "edinburgh": {
+          "youtube": 1,
+          "blog": 6
+        },
+        "dublin": {
+          "youtube": 0,
+          "blog": 5
+        },
+        "paris": {
+          "youtube": 9,
+          "blog": 9
+        },
+        "lyon": {
+          "youtube": 0,
+          "blog": 3
+        },
+        "strasbourg": {
+          "youtube": 0,
+          "blog": 4
+        },
+        "nice": {
+          "youtube": 5,
+          "blog": 13
+        },
+        "brussels": {
+          "youtube": 1,
+          "blog": 19
+        },
+        "bruges": {
+          "youtube": 0,
+          "blog": 22
+        },
+        "amsterdam": {
+          "youtube": 3,
+          "blog": 3
+        },
+        "berlin": {
+          "youtube": 4,
+          "blog": 11
+        },
+        "munich": {
+          "youtube": 1,
+          "blog": 3
+        },
+        "heidelberg": {
+          "youtube": 0,
+          "blog": 4
+        },
+        "zurich": {
+          "youtube": 2,
+          "blog": 9
+        },
+        "lucerne": {
+          "youtube": 1,
+          "blog": 8
+        },
+        "interlaken": {
+          "youtube": 1,
+          "blog": 4
+        },
+        "vienna": {
+          "youtube": 21,
+          "blog": 14
+        },
+        "salzburg": {
+          "youtube": 5,
+          "blog": 10
+        },
+        "hallstatt": {
+          "youtube": 0,
+          "blog": 5
+        },
+        "rome": {
+          "youtube": 12,
+          "blog": 5
+        },
+        "florence": {
+          "youtube": 6,
+          "blog": 10
+        },
+        "venice": {
+          "youtube": 9,
+          "blog": 10
+        },
+        "milan": {
+          "youtube": 8,
+          "blog": 10
+        },
+        "cinque_terre": {
+          "youtube": 0,
+          "blog": 3
+        },
+        "naples": {
+          "youtube": 6,
+          "blog": 6
+        },
+        "malta": {
+          "youtube": 1,
+          "blog": 9
+        },
+        "barcelona": {
+          "youtube": 8,
+          "blog": 5
+        },
+        "madrid": {
+          "youtube": 6,
+          "blog": 3
+        },
+        "seville": {
+          "youtube": 3,
+          "blog": 4
+        },
+        "granada": {
+          "youtube": 0,
+          "blog": 5
+        },
+        "malaga": {
+          "youtube": 0,
+          "blog": 9
+        },
+        "lisbon": {
+          "youtube": 18,
+          "blog": 16
+        },
+        "porto": {
+          "youtube": 14,
+          "blog": 11
+        },
+        "prague": {
+          "youtube": 8,
+          "blog": 4
+        },
+        "cesky_krumlov": {
+          "youtube": 0,
+          "blog": 6
+        },
+        "budapest": {
+          "youtube": 17,
+          "blog": 9
+        },
+        "krakow": {
+          "youtube": 2,
+          "blog": 6
+        },
+        "warsaw": {
+          "youtube": 2,
+          "blog": 4
+        },
+        "ljubljana": {
+          "youtube": 0,
+          "blog": 10
+        },
+        "zagreb": {
+          "youtube": 0,
+          "blog": 7
+        },
+        "split": {
+          "youtube": 0,
+          "blog": 13
+        },
+        "dubrovnik": {
+          "youtube": 0,
+          "blog": 10
+        },
+        "sarajevo": {
+          "youtube": 1,
+          "blog": 17
+        },
+        "kotor": {
+          "youtube": 0,
+          "blog": 3
+        },
+        "athens": {
+          "youtube": 2,
+          "blog": 3
+        },
+        "santorini": {
+          "youtube": 4,
+          "blog": 4
+        },
+        "istanbul": {
+          "youtube": 8,
+          "blog": 4
+        },
+        "copenhagen": {
+          "youtube": 17,
+          "blog": 16
+        },
+        "stockholm": {
+          "youtube": 0,
+          "blog": 8
+        },
+        "oslo": {
+          "youtube": 0,
+          "blog": 6
+        },
+        "bergen": {
+          "youtube": 0,
+          "blog": 7
+        },
+        "tromso": {
+          "youtube": 1,
+          "blog": 2
+        },
+        "helsinki": {
+          "youtube": 2,
+          "blog": 10
+        },
+        "rovaniemi": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "tallinn": {
+          "youtube": 0,
+          "blog": 11
+        },
+        "riga": {
+          "youtube": 0,
+          "blog": 4
+        },
+        "iceland": {
+          "youtube": 0,
+          "blog": 2
+        }
+      }
+    },
+    {
+      "id": "shopping",
+      "label": "쇼핑",
+      "words": [
+        "쇼핑",
+        "아울렛",
+        "명품",
+        "백화점",
+        "빈티지",
+        "플리마켓",
+        "벼룩시장"
+      ],
+      "not": [],
+      "fit": [
+        "milan",
+        "paris",
+        "london",
+        "florence",
+        "istanbul"
+      ],
+      "counts": {
+        "london": {
+          "youtube": 11,
+          "blog": 5
+        },
+        "oxford": {
+          "youtube": 0,
+          "blog": 6
+        },
+        "bath": {
+          "youtube": 0,
+          "blog": 9
+        },
+        "liverpool": {
+          "youtube": 0,
+          "blog": 5
+        },
+        "edinburgh": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "dublin": {
+          "youtube": 0,
+          "blog": 4
+        },
+        "paris": {
+          "youtube": 18,
+          "blog": 12
+        },
+        "lyon": {
+          "youtube": 0,
+          "blog": 4
+        },
+        "strasbourg": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "nice": {
+          "youtube": 4,
+          "blog": 6
+        },
+        "brussels": {
+          "youtube": 2,
+          "blog": 5
+        },
+        "amsterdam": {
+          "youtube": 4,
+          "blog": 5
+        },
+        "berlin": {
+          "youtube": 2,
+          "blog": 8
+        },
+        "munich": {
+          "youtube": 1,
+          "blog": 7
+        },
+        "heidelberg": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "zurich": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "lucerne": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "interlaken": {
+          "youtube": 0,
+          "blog": 5
+        },
+        "vienna": {
+          "youtube": 1,
+          "blog": 4
+        },
+        "salzburg": {
+          "youtube": 1,
+          "blog": 2
+        },
+        "hallstatt": {
+          "youtube": 0,
+          "blog": 3
+        },
+        "rome": {
+          "youtube": 4,
+          "blog": 2
+        },
+        "florence": {
+          "youtube": 7,
+          "blog": 9
+        },
+        "venice": {
+          "youtube": 4,
+          "blog": 3
+        },
+        "milan": {
+          "youtube": 18,
+          "blog": 20
+        },
+        "cinque_terre": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "naples": {
+          "youtube": 0,
+          "blog": 4
+        },
+        "malta": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "barcelona": {
+          "youtube": 7,
+          "blog": 12
+        },
+        "madrid": {
+          "youtube": 2,
+          "blog": 11
+        },
+        "seville": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "granada": {
+          "youtube": 1,
+          "blog": 1
+        },
+        "malaga": {
+          "youtube": 0,
+          "blog": 3
+        },
+        "lisbon": {
+          "youtube": 2,
+          "blog": 7
+        },
+        "porto": {
+          "youtube": 9,
+          "blog": 6
+        },
+        "prague": {
+          "youtube": 2,
+          "blog": 5
+        },
+        "budapest": {
+          "youtube": 6,
+          "blog": 4
+        },
+        "krakow": {
+          "youtube": 0,
+          "blog": 4
+        },
+        "warsaw": {
+          "youtube": 0,
+          "blog": 6
+        },
+        "ljubljana": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "zagreb": {
+          "youtube": 2,
+          "blog": 5
+        },
+        "split": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "dubrovnik": {
+          "youtube": 0,
+          "blog": 3
+        },
+        "sarajevo": {
+          "youtube": 0,
+          "blog": 6
+        },
+        "kotor": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "athens": {
+          "youtube": 3,
+          "blog": 1
+        },
+        "santorini": {
+          "youtube": 0,
+          "blog": 4
+        },
+        "istanbul": {
+          "youtube": 2,
+          "blog": 8
+        },
+        "copenhagen": {
+          "youtube": 9,
+          "blog": 15
+        },
+        "stockholm": {
+          "youtube": 1,
+          "blog": 5
+        },
+        "oslo": {
+          "youtube": 2,
+          "blog": 3
+        },
+        "bergen": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "tromso": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "helsinki": {
+          "youtube": 1,
+          "blog": 9
+        },
+        "rovaniemi": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "tallinn": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "riga": {
+          "youtube": 0,
+          "blog": 6
+        },
+        "iceland": {
+          "youtube": 2,
+          "blog": 2
+        }
+      }
+    },
+    {
+      "id": "design",
+      "label": "디자인·인테리어",
+      "words": [
+        "디자인",
+        "인테리어",
+        "북유럽감성",
+        "소품샵"
+      ],
+      "not": [],
+      "fit": [
+        "copenhagen",
+        "helsinki",
+        "stockholm",
+        "milan"
+      ],
+      "counts": {
+        "oxford": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "liverpool": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "edinburgh": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "paris": {
+          "youtube": 1,
+          "blog": 0
+        },
+        "brussels": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "bruges": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "amsterdam": {
+          "youtube": 1,
+          "blog": 0
+        },
+        "berlin": {
+          "youtube": 1,
+          "blog": 0
+        },
+        "heidelberg": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "zurich": {
+          "youtube": 1,
+          "blog": 3
+        },
+        "milan": {
+          "youtube": 2,
+          "blog": 3
+        },
+        "naples": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "barcelona": {
+          "youtube": 1,
+          "blog": 0
+        },
+        "seville": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "porto": {
+          "youtube": 2,
+          "blog": 1
+        },
+        "cesky_krumlov": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "zagreb": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "sarajevo": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "santorini": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "copenhagen": {
+          "youtube": 4,
+          "blog": 11
+        },
+        "stockholm": {
+          "youtube": 1,
+          "blog": 4
+        },
+        "oslo": {
+          "youtube": 0,
+          "blog": 4
+        },
+        "helsinki": {
+          "youtube": 0,
+          "blog": 11
+        },
+        "riga": {
+          "youtube": 0,
+          "blog": 1
+        }
+      }
+    },
+    {
+      "id": "party",
+      "label": "파티·축제",
+      "words": [
+        "파티",
+        "클럽",
+        "나이트라이프",
+        "페스티벌",
+        "축제"
+      ],
+      "not": [
+        "파티시에",
+        "아파티",
+        "클럽샌드위치"
+      ],
+      "fit": [
+        "berlin",
+        "barcelona",
+        "budapest",
+        "amsterdam",
+        "madrid"
+      ],
+      "counts": {
+        "london": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "bath": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "liverpool": {
+          "youtube": 0,
+          "blog": 15
+        },
+        "edinburgh": {
+          "youtube": 2,
+          "blog": 7
+        },
+        "dublin": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "paris": {
+          "youtube": 1,
+          "blog": 0
+        },
+        "lyon": {
+          "youtube": 1,
+          "blog": 2
+        },
+        "nice": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "brussels": {
+          "youtube": 2,
+          "blog": 4
+        },
+        "bruges": {
+          "youtube": 0,
+          "blog": 3
+        },
+        "amsterdam": {
+          "youtube": 1,
+          "blog": 2
+        },
+        "berlin": {
+          "youtube": 3,
+          "blog": 1
+        },
+        "munich": {
+          "youtube": 3,
+          "blog": 8
+        },
+        "heidelberg": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "lucerne": {
+          "youtube": 2,
+          "blog": 0
+        },
+        "vienna": {
+          "youtube": 3,
+          "blog": 1
+        },
+        "salzburg": {
+          "youtube": 1,
+          "blog": 1
+        },
+        "hallstatt": {
+          "youtube": 1,
+          "blog": 0
+        },
+        "rome": {
+          "youtube": 2,
+          "blog": 1
+        },
+        "venice": {
+          "youtube": 2,
+          "blog": 6
+        },
+        "milan": {
+          "youtube": 1,
+          "blog": 0
+        },
+        "naples": {
+          "youtube": 1,
+          "blog": 2
+        },
+        "malta": {
+          "youtube": 3,
+          "blog": 1
+        },
+        "barcelona": {
+          "youtube": 3,
+          "blog": 0
+        },
+        "madrid": {
+          "youtube": 4,
+          "blog": 0
+        },
+        "seville": {
+          "youtube": 2,
+          "blog": 0
+        },
+        "malaga": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "lisbon": {
+          "youtube": 3,
+          "blog": 5
+        },
+        "porto": {
+          "youtube": 2,
+          "blog": 1
+        },
+        "prague": {
+          "youtube": 2,
+          "blog": 0
+        },
+        "budapest": {
+          "youtube": 3,
+          "blog": 1
+        },
+        "zagreb": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "dubrovnik": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "sarajevo": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "kotor": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "athens": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "santorini": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "oslo": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "rovaniemi": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "riga": {
+          "youtube": 0,
+          "blog": 17
+        }
+      }
+    },
+    {
+      "id": "movie",
+      "label": "영화·드라마 촬영지",
+      "words": [
+        "영화",
+        "드라마",
+        "촬영지",
+        "해리포터",
+        "왕좌의게임",
+        "사운드오브뮤직",
+        "비포선라이즈"
+      ],
+      "not": [],
+      "fit": [
+        "oxford",
+        "edinburgh",
+        "london",
+        "dubrovnik",
+        "salzburg",
+        "vienna"
+      ],
+      "counts": {
+        "london": {
+          "youtube": 9,
+          "blog": 6
+        },
+        "oxford": {
+          "youtube": 3,
+          "blog": 30
+        },
+        "bath": {
+          "youtube": 0,
+          "blog": 5
+        },
+        "liverpool": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "edinburgh": {
+          "youtube": 6,
+          "blog": 21
+        },
+        "dublin": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "amsterdam": {
+          "youtube": 1,
+          "blog": 4
+        },
+        "berlin": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "munich": {
+          "youtube": 2,
+          "blog": 0
+        },
+        "zurich": {
+          "youtube": 1,
+          "blog": 1
+        },
+        "lucerne": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "interlaken": {
+          "youtube": 1,
+          "blog": 0
+        },
+        "vienna": {
+          "youtube": 3,
+          "blog": 0
+        },
+        "salzburg": {
+          "youtube": 6,
+          "blog": 9
+        },
+        "rome": {
+          "youtube": 1,
+          "blog": 0
+        },
+        "florence": {
+          "youtube": 1,
+          "blog": 0
+        },
+        "milan": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "naples": {
+          "youtube": 1,
+          "blog": 1
+        },
+        "malta": {
+          "youtube": 1,
+          "blog": 1
+        },
+        "malaga": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "porto": {
+          "youtube": 2,
+          "blog": 4
+        },
+        "prague": {
+          "youtube": 2,
+          "blog": 1
+        },
+        "cesky_krumlov": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "ljubljana": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "split": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "dubrovnik": {
+          "youtube": 1,
+          "blog": 8
+        },
+        "sarajevo": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "athens": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "stockholm": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "oslo": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "tallinn": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "riga": {
+          "youtube": 0,
+          "blog": 1
+        }
+      }
+    },
+    {
+      "id": "romantic",
+      "label": "신혼·커플",
+      "words": [
+        "신혼",
+        "허니문",
+        "커플",
+        "로맨틱",
+        "연인",
+        "남자친구",
+        "여자친구"
+      ],
+      "not": [],
+      "fit": [
+        "santorini",
+        "paris",
+        "venice",
+        "prague",
+        "interlaken",
+        "nice"
+      ],
+      "counts": {
+        "london": {
+          "youtube": 7,
+          "blog": 1
+        },
+        "oxford": {
+          "youtube": 0,
+          "blog": 4
+        },
+        "bath": {
+          "youtube": 0,
+          "blog": 3
+        },
+        "liverpool": {
+          "youtube": 0,
+          "blog": 26
+        },
+        "edinburgh": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "dublin": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "paris": {
+          "youtube": 16,
+          "blog": 5
+        },
+        "lyon": {
+          "youtube": 0,
+          "blog": 5
+        },
+        "strasbourg": {
+          "youtube": 2,
+          "blog": 4
+        },
+        "nice": {
+          "youtube": 10,
+          "blog": 25
+        },
+        "brussels": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "bruges": {
+          "youtube": 0,
+          "blog": 4
+        },
+        "amsterdam": {
+          "youtube": 0,
+          "blog": 5
+        },
+        "berlin": {
+          "youtube": 2,
+          "blog": 3
+        },
+        "munich": {
+          "youtube": 0,
+          "blog": 6
+        },
+        "heidelberg": {
+          "youtube": 1,
+          "blog": 7
+        },
+        "zurich": {
+          "youtube": 3,
+          "blog": 17
+        },
+        "lucerne": {
+          "youtube": 1,
+          "blog": 24
+        },
+        "interlaken": {
+          "youtube": 4,
+          "blog": 14
+        },
+        "vienna": {
+          "youtube": 4,
+          "blog": 11
+        },
+        "salzburg": {
+          "youtube": 0,
+          "blog": 15
+        },
+        "hallstatt": {
+          "youtube": 0,
+          "blog": 12
+        },
+        "rome": {
+          "youtube": 7,
+          "blog": 11
+        },
+        "florence": {
+          "youtube": 13,
+          "blog": 25
+        },
+        "venice": {
+          "youtube": 3,
+          "blog": 17
+        },
+        "milan": {
+          "youtube": 12,
+          "blog": 18
+        },
+        "cinque_terre": {
+          "youtube": 0,
+          "blog": 5
+        },
+        "naples": {
+          "youtube": 6,
+          "blog": 18
+        },
+        "malta": {
+          "youtube": 0,
+          "blog": 31
+        },
+        "barcelona": {
+          "youtube": 10,
+          "blog": 13
+        },
+        "madrid": {
+          "youtube": 5,
+          "blog": 17
+        },
+        "seville": {
+          "youtube": 10,
+          "blog": 18
+        },
+        "granada": {
+          "youtube": 4,
+          "blog": 16
+        },
+        "malaga": {
+          "youtube": 1,
+          "blog": 18
+        },
+        "lisbon": {
+          "youtube": 12,
+          "blog": 16
+        },
+        "porto": {
+          "youtube": 18,
+          "blog": 27
+        },
+        "prague": {
+          "youtube": 7,
+          "blog": 14
+        },
+        "cesky_krumlov": {
+          "youtube": 0,
+          "blog": 7
+        },
+        "budapest": {
+          "youtube": 5,
+          "blog": 9
+        },
+        "krakow": {
+          "youtube": 0,
+          "blog": 4
+        },
+        "warsaw": {
+          "youtube": 2,
+          "blog": 8
+        },
+        "ljubljana": {
+          "youtube": 0,
+          "blog": 3
+        },
+        "zagreb": {
+          "youtube": 0,
+          "blog": 8
+        },
+        "split": {
+          "youtube": 0,
+          "blog": 18
+        },
+        "dubrovnik": {
+          "youtube": 0,
+          "blog": 11
+        },
+        "sarajevo": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "kotor": {
+          "youtube": 0,
+          "blog": 4
+        },
+        "athens": {
+          "youtube": 2,
+          "blog": 19
+        },
+        "santorini": {
+          "youtube": 5,
+          "blog": 43
+        },
+        "istanbul": {
+          "youtube": 2,
+          "blog": 9
+        },
+        "copenhagen": {
+          "youtube": 3,
+          "blog": 1
+        },
+        "oslo": {
+          "youtube": 0,
+          "blog": 6
+        },
+        "bergen": {
+          "youtube": 1,
+          "blog": 12
+        },
+        "tromso": {
+          "youtube": 0,
+          "blog": 11
+        },
+        "helsinki": {
+          "youtube": 0,
+          "blog": 10
+        },
+        "rovaniemi": {
+          "youtube": 0,
+          "blog": 11
+        },
+        "tallinn": {
+          "youtube": 0,
+          "blog": 5
+        },
+        "riga": {
+          "youtube": 0,
+          "blog": 4
+        },
+        "iceland": {
+          "youtube": 5,
+          "blog": 11
+        }
+      }
+    },
+    {
+      "id": "solo",
+      "label": "혼자 여행",
+      "words": [
+        "혼자",
+        "혼행",
+        "나홀로",
+        "혼여"
+      ],
+      "not": [],
+      "fit": [
+        "london",
+        "lisbon",
+        "copenhagen",
+        "vienna",
+        "prague"
+      ],
+      "counts": {
+        "london": {
+          "youtube": 17,
+          "blog": 7
+        },
+        "oxford": {
+          "youtube": 0,
+          "blog": 11
+        },
+        "bath": {
+          "youtube": 0,
+          "blog": 8
+        },
+        "liverpool": {
+          "youtube": 0,
+          "blog": 31
+        },
+        "edinburgh": {
+          "youtube": 2,
+          "blog": 9
+        },
+        "dublin": {
+          "youtube": 0,
+          "blog": 10
+        },
+        "paris": {
+          "youtube": 18,
+          "blog": 9
+        },
+        "lyon": {
+          "youtube": 0,
+          "blog": 16
+        },
+        "strasbourg": {
+          "youtube": 2,
+          "blog": 9
+        },
+        "nice": {
+          "youtube": 11,
+          "blog": 31
+        },
+        "brussels": {
+          "youtube": 3,
+          "blog": 10
+        },
+        "bruges": {
+          "youtube": 0,
+          "blog": 5
+        },
+        "amsterdam": {
+          "youtube": 2,
+          "blog": 9
+        },
+        "berlin": {
+          "youtube": 2,
+          "blog": 13
+        },
+        "munich": {
+          "youtube": 0,
+          "blog": 9
+        },
+        "heidelberg": {
+          "youtube": 1,
+          "blog": 11
+        },
+        "zurich": {
+          "youtube": 4,
+          "blog": 21
+        },
+        "lucerne": {
+          "youtube": 1,
+          "blog": 23
+        },
+        "interlaken": {
+          "youtube": 4,
+          "blog": 19
+        },
+        "vienna": {
+          "youtube": 7,
+          "blog": 9
+        },
+        "salzburg": {
+          "youtube": 5,
+          "blog": 15
+        },
+        "hallstatt": {
+          "youtube": 3,
+          "blog": 17
+        },
+        "rome": {
+          "youtube": 7,
+          "blog": 12
+        },
+        "florence": {
+          "youtube": 14,
+          "blog": 27
+        },
+        "venice": {
+          "youtube": 2,
+          "blog": 19
+        },
+        "milan": {
+          "youtube": 16,
+          "blog": 21
+        },
+        "cinque_terre": {
+          "youtube": 1,
+          "blog": 5
+        },
+        "naples": {
+          "youtube": 5,
+          "blog": 19
+        },
+        "malta": {
+          "youtube": 3,
+          "blog": 31
+        },
+        "barcelona": {
+          "youtube": 18,
+          "blog": 16
+        },
+        "madrid": {
+          "youtube": 9,
+          "blog": 23
+        },
+        "seville": {
+          "youtube": 19,
+          "blog": 23
+        },
+        "granada": {
+          "youtube": 5,
+          "blog": 18
+        },
+        "malaga": {
+          "youtube": 2,
+          "blog": 30
+        },
+        "lisbon": {
+          "youtube": 16,
+          "blog": 23
+        },
+        "porto": {
+          "youtube": 30,
+          "blog": 33
+        },
+        "prague": {
+          "youtube": 15,
+          "blog": 18
+        },
+        "cesky_krumlov": {
+          "youtube": 0,
+          "blog": 15
+        },
+        "budapest": {
+          "youtube": 13,
+          "blog": 17
+        },
+        "krakow": {
+          "youtube": 0,
+          "blog": 12
+        },
+        "warsaw": {
+          "youtube": 0,
+          "blog": 14
+        },
+        "ljubljana": {
+          "youtube": 0,
+          "blog": 12
+        },
+        "zagreb": {
+          "youtube": 2,
+          "blog": 16
+        },
+        "split": {
+          "youtube": 0,
+          "blog": 23
+        },
+        "dubrovnik": {
+          "youtube": 1,
+          "blog": 14
+        },
+        "sarajevo": {
+          "youtube": 0,
+          "blog": 8
+        },
+        "kotor": {
+          "youtube": 0,
+          "blog": 5
+        },
+        "athens": {
+          "youtube": 2,
+          "blog": 19
+        },
+        "santorini": {
+          "youtube": 2,
+          "blog": 43
+        },
+        "istanbul": {
+          "youtube": 9,
+          "blog": 10
+        },
+        "copenhagen": {
+          "youtube": 4,
+          "blog": 14
+        },
+        "stockholm": {
+          "youtube": 0,
+          "blog": 5
+        },
+        "oslo": {
+          "youtube": 4,
+          "blog": 13
+        },
+        "bergen": {
+          "youtube": 1,
+          "blog": 16
+        },
+        "tromso": {
+          "youtube": 0,
+          "blog": 17
+        },
+        "helsinki": {
+          "youtube": 0,
+          "blog": 12
+        },
+        "rovaniemi": {
+          "youtube": 0,
+          "blog": 11
+        },
+        "tallinn": {
+          "youtube": 1,
+          "blog": 7
+        },
+        "riga": {
+          "youtube": 0,
+          "blog": 8
+        },
+        "iceland": {
+          "youtube": 8,
+          "blog": 16
+        }
+      }
+    },
+    {
+      "id": "family",
+      "label": "가족 여행",
+      "words": [
+        "가족",
+        "아이랑",
+        "아이와",
+        "부모님",
+        "엄마",
+        "아빠",
+        "효도"
+      ],
+      "not": [],
+      "fit": [
+        "london",
+        "vienna",
+        "copenhagen",
+        "interlaken",
+        "lucerne",
+        "rovaniemi"
+      ],
+      "counts": {
+        "london": {
+          "youtube": 13,
+          "blog": 10
+        },
+        "oxford": {
+          "youtube": 1,
+          "blog": 10
+        },
+        "bath": {
+          "youtube": 1,
+          "blog": 7
+        },
+        "liverpool": {
+          "youtube": 0,
+          "blog": 5
+        },
+        "edinburgh": {
+          "youtube": 1,
+          "blog": 5
+        },
+        "dublin": {
+          "youtube": 0,
+          "blog": 3
+        },
+        "paris": {
+          "youtube": 9,
+          "blog": 11
+        },
+        "lyon": {
+          "youtube": 2,
+          "blog": 3
+        },
+        "strasbourg": {
+          "youtube": 1,
+          "blog": 6
+        },
+        "nice": {
+          "youtube": 2,
+          "blog": 4
+        },
+        "brussels": {
+          "youtube": 2,
+          "blog": 7
+        },
+        "bruges": {
+          "youtube": 0,
+          "blog": 8
+        },
+        "amsterdam": {
+          "youtube": 0,
+          "blog": 7
+        },
+        "berlin": {
+          "youtube": 0,
+          "blog": 9
+        },
+        "munich": {
+          "youtube": 4,
+          "blog": 5
+        },
+        "heidelberg": {
+          "youtube": 0,
+          "blog": 7
+        },
+        "zurich": {
+          "youtube": 0,
+          "blog": 9
+        },
+        "lucerne": {
+          "youtube": 2,
+          "blog": 14
+        },
+        "interlaken": {
+          "youtube": 1,
+          "blog": 4
+        },
+        "vienna": {
+          "youtube": 3,
+          "blog": 9
+        },
+        "salzburg": {
+          "youtube": 2,
+          "blog": 12
+        },
+        "hallstatt": {
+          "youtube": 4,
+          "blog": 14
+        },
+        "rome": {
+          "youtube": 9,
+          "blog": 7
+        },
+        "florence": {
+          "youtube": 7,
+          "blog": 6
+        },
+        "venice": {
+          "youtube": 9,
+          "blog": 8
+        },
+        "milan": {
+          "youtube": 4,
+          "blog": 1
+        },
+        "cinque_terre": {
+          "youtube": 0,
+          "blog": 7
+        },
+        "naples": {
+          "youtube": 2,
+          "blog": 8
+        },
+        "malta": {
+          "youtube": 4,
+          "blog": 5
+        },
+        "barcelona": {
+          "youtube": 7,
+          "blog": 8
+        },
+        "madrid": {
+          "youtube": 1,
+          "blog": 1
+        },
+        "seville": {
+          "youtube": 1,
+          "blog": 2
+        },
+        "granada": {
+          "youtube": 1,
+          "blog": 4
+        },
+        "malaga": {
+          "youtube": 0,
+          "blog": 4
+        },
+        "lisbon": {
+          "youtube": 2,
+          "blog": 4
+        },
+        "porto": {
+          "youtube": 4,
+          "blog": 3
+        },
+        "prague": {
+          "youtube": 7,
+          "blog": 10
+        },
+        "cesky_krumlov": {
+          "youtube": 0,
+          "blog": 6
+        },
+        "budapest": {
+          "youtube": 5,
+          "blog": 6
+        },
+        "krakow": {
+          "youtube": 0,
+          "blog": 9
+        },
+        "warsaw": {
+          "youtube": 0,
+          "blog": 14
+        },
+        "ljubljana": {
+          "youtube": 1,
+          "blog": 3
+        },
+        "zagreb": {
+          "youtube": 0,
+          "blog": 3
+        },
+        "split": {
+          "youtube": 0,
+          "blog": 4
+        },
+        "dubrovnik": {
+          "youtube": 0,
+          "blog": 4
+        },
+        "sarajevo": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "kotor": {
+          "youtube": 0,
+          "blog": 6
+        },
+        "athens": {
+          "youtube": 2,
+          "blog": 6
+        },
+        "santorini": {
+          "youtube": 1,
+          "blog": 2
+        },
+        "istanbul": {
+          "youtube": 2,
+          "blog": 8
+        },
+        "copenhagen": {
+          "youtube": 2,
+          "blog": 8
+        },
+        "stockholm": {
+          "youtube": 0,
+          "blog": 6
+        },
+        "oslo": {
+          "youtube": 0,
+          "blog": 5
+        },
+        "bergen": {
+          "youtube": 0,
+          "blog": 8
+        },
+        "tromso": {
+          "youtube": 0,
+          "blog": 11
+        },
+        "helsinki": {
+          "youtube": 0,
+          "blog": 8
+        },
+        "rovaniemi": {
+          "youtube": 0,
+          "blog": 9
+        },
+        "tallinn": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "riga": {
+          "youtube": 0,
+          "blog": 16
+        },
+        "iceland": {
+          "youtube": 3,
+          "blog": 9
+        }
+      }
+    },
+    {
+      "id": "budget",
+      "label": "가성비",
+      "words": [
+        "가성비",
+        "저렴",
+        "싼",
+        "저예산",
+        "물가"
+      ],
+      "not": [],
+      "fit": [
+        "budapest",
+        "krakow",
+        "warsaw",
+        "sarajevo",
+        "porto",
+        "istanbul"
+      ],
+      "counts": {
+        "london": {
+          "youtube": 4,
+          "blog": 4
+        },
+        "oxford": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "bath": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "liverpool": {
+          "youtube": 0,
+          "blog": 6
+        },
+        "edinburgh": {
+          "youtube": 1,
+          "blog": 2
+        },
+        "dublin": {
+          "youtube": 0,
+          "blog": 3
+        },
+        "paris": {
+          "youtube": 1,
+          "blog": 6
+        },
+        "lyon": {
+          "youtube": 0,
+          "blog": 3
+        },
+        "strasbourg": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "nice": {
+          "youtube": 0,
+          "blog": 4
+        },
+        "brussels": {
+          "youtube": 1,
+          "blog": 6
+        },
+        "bruges": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "amsterdam": {
+          "youtube": 0,
+          "blog": 3
+        },
+        "berlin": {
+          "youtube": 1,
+          "blog": 1
+        },
+        "munich": {
+          "youtube": 0,
+          "blog": 5
+        },
+        "heidelberg": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "zurich": {
+          "youtube": 1,
+          "blog": 0
+        },
+        "lucerne": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "interlaken": {
+          "youtube": 0,
+          "blog": 3
+        },
+        "vienna": {
+          "youtube": 0,
+          "blog": 3
+        },
+        "salzburg": {
+          "youtube": 0,
+          "blog": 5
+        },
+        "hallstatt": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "rome": {
+          "youtube": 3,
+          "blog": 2
+        },
+        "florence": {
+          "youtube": 3,
+          "blog": 3
+        },
+        "venice": {
+          "youtube": 2,
+          "blog": 4
+        },
+        "milan": {
+          "youtube": 3,
+          "blog": 3
+        },
+        "cinque_terre": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "naples": {
+          "youtube": 0,
+          "blog": 4
+        },
+        "malta": {
+          "youtube": 0,
+          "blog": 6
+        },
+        "barcelona": {
+          "youtube": 2,
+          "blog": 4
+        },
+        "madrid": {
+          "youtube": 1,
+          "blog": 6
+        },
+        "seville": {
+          "youtube": 2,
+          "blog": 5
+        },
+        "granada": {
+          "youtube": 2,
+          "blog": 4
+        },
+        "malaga": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "lisbon": {
+          "youtube": 1,
+          "blog": 6
+        },
+        "porto": {
+          "youtube": 3,
+          "blog": 2
+        },
+        "prague": {
+          "youtube": 0,
+          "blog": 5
+        },
+        "cesky_krumlov": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "budapest": {
+          "youtube": 1,
+          "blog": 4
+        },
+        "krakow": {
+          "youtube": 1,
+          "blog": 2
+        },
+        "warsaw": {
+          "youtube": 1,
+          "blog": 5
+        },
+        "ljubljana": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "zagreb": {
+          "youtube": 0,
+          "blog": 4
+        },
+        "split": {
+          "youtube": 0,
+          "blog": 3
+        },
+        "dubrovnik": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "sarajevo": {
+          "youtube": 0,
+          "blog": 5
+        },
+        "kotor": {
+          "youtube": 0,
+          "blog": 3
+        },
+        "athens": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "santorini": {
+          "youtube": 1,
+          "blog": 3
+        },
+        "istanbul": {
+          "youtube": 2,
+          "blog": 6
+        },
+        "copenhagen": {
+          "youtube": 2,
+          "blog": 4
+        },
+        "stockholm": {
+          "youtube": 0,
+          "blog": 3
+        },
+        "oslo": {
+          "youtube": 1,
+          "blog": 3
+        },
+        "bergen": {
+          "youtube": 0,
+          "blog": 3
+        },
+        "tromso": {
+          "youtube": 0,
+          "blog": 5
+        },
+        "helsinki": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "rovaniemi": {
+          "youtube": 0,
+          "blog": 3
+        },
+        "tallinn": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "riga": {
+          "youtube": 0,
+          "blog": 5
+        },
+        "iceland": {
+          "youtube": 3,
+          "blog": 2
+        }
+      }
+    },
+    {
+      "id": "healing",
+      "label": "조용한 힐링",
+      "words": [
+        "힐링",
+        "여유",
+        "조용",
+        "한적",
+        "휴식",
+        "쉬고"
+      ],
+      "not": [],
+      "fit": [
+        "ljubljana",
+        "bruges",
+        "bergen",
+        "lucerne",
+        "cesky_krumlov",
+        "hallstatt"
+      ],
+      "counts": {
+        "london": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "oxford": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "bath": {
+          "youtube": 0,
+          "blog": 3
+        },
+        "liverpool": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "edinburgh": {
+          "youtube": 0,
+          "blog": 3
+        },
+        "dublin": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "paris": {
+          "youtube": 2,
+          "blog": 2
+        },
+        "lyon": {
+          "youtube": 0,
+          "blog": 7
+        },
+        "strasbourg": {
+          "youtube": 1,
+          "blog": 1
+        },
+        "nice": {
+          "youtube": 3,
+          "blog": 1
+        },
+        "brussels": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "bruges": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "amsterdam": {
+          "youtube": 3,
+          "blog": 1
+        },
+        "berlin": {
+          "youtube": 1,
+          "blog": 1
+        },
+        "munich": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "heidelberg": {
+          "youtube": 1,
+          "blog": 2
+        },
+        "zurich": {
+          "youtube": 1,
+          "blog": 1
+        },
+        "lucerne": {
+          "youtube": 1,
+          "blog": 4
+        },
+        "interlaken": {
+          "youtube": 0,
+          "blog": 3
+        },
+        "vienna": {
+          "youtube": 2,
+          "blog": 1
+        },
+        "salzburg": {
+          "youtube": 1,
+          "blog": 1
+        },
+        "hallstatt": {
+          "youtube": 0,
+          "blog": 3
+        },
+        "rome": {
+          "youtube": 2,
+          "blog": 0
+        },
+        "florence": {
+          "youtube": 2,
+          "blog": 3
+        },
+        "venice": {
+          "youtube": 4,
+          "blog": 1
+        },
+        "milan": {
+          "youtube": 5,
+          "blog": 0
+        },
+        "cinque_terre": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "malta": {
+          "youtube": 2,
+          "blog": 4
+        },
+        "barcelona": {
+          "youtube": 1,
+          "blog": 1
+        },
+        "seville": {
+          "youtube": 0,
+          "blog": 3
+        },
+        "granada": {
+          "youtube": 1,
+          "blog": 2
+        },
+        "malaga": {
+          "youtube": 0,
+          "blog": 3
+        },
+        "lisbon": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "porto": {
+          "youtube": 1,
+          "blog": 2
+        },
+        "prague": {
+          "youtube": 2,
+          "blog": 3
+        },
+        "cesky_krumlov": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "budapest": {
+          "youtube": 4,
+          "blog": 2
+        },
+        "krakow": {
+          "youtube": 1,
+          "blog": 2
+        },
+        "warsaw": {
+          "youtube": 2,
+          "blog": 1
+        },
+        "ljubljana": {
+          "youtube": 0,
+          "blog": 3
+        },
+        "zagreb": {
+          "youtube": 0,
+          "blog": 4
+        },
+        "split": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "dubrovnik": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "sarajevo": {
+          "youtube": 0,
+          "blog": 6
+        },
+        "kotor": {
+          "youtube": 0,
+          "blog": 6
+        },
+        "athens": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "santorini": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "istanbul": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "copenhagen": {
+          "youtube": 1,
+          "blog": 0
+        },
+        "stockholm": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "oslo": {
+          "youtube": 1,
+          "blog": 4
+        },
+        "bergen": {
+          "youtube": 0,
+          "blog": 3
+        },
+        "helsinki": {
+          "youtube": 1,
+          "blog": 2
+        },
+        "rovaniemi": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "tallinn": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "riga": {
+          "youtube": 0,
+          "blog": 5
+        },
+        "iceland": {
+          "youtube": 5,
+          "blog": 0
+        }
+      }
+    },
+    {
+      "id": "train",
+      "label": "기차 풍경 여행",
+      "words": [
+        "기차여행",
+        "기차",
+        "열차",
+        "파노라마"
+      ],
+      "not": [],
+      "fit": [
+        "interlaken",
+        "lucerne",
+        "zurich",
+        "bergen",
+        "oslo"
+      ],
+      "counts": {
+        "oxford": {
+          "youtube": 0,
+          "blog": 5
+        },
+        "bath": {
+          "youtube": 0,
+          "blog": 6
+        },
+        "liverpool": {
+          "youtube": 0,
+          "blog": 3
+        },
+        "edinburgh": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "lyon": {
+          "youtube": 0,
+          "blog": 3
+        },
+        "strasbourg": {
+          "youtube": 0,
+          "blog": 6
+        },
+        "nice": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "bruges": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "berlin": {
+          "youtube": 1,
+          "blog": 2
+        },
+        "munich": {
+          "youtube": 2,
+          "blog": 1
+        },
+        "heidelberg": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "zurich": {
+          "youtube": 1,
+          "blog": 1
+        },
+        "lucerne": {
+          "youtube": 1,
+          "blog": 19
+        },
+        "interlaken": {
+          "youtube": 0,
+          "blog": 5
+        },
+        "venice": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "milan": {
+          "youtube": 3,
+          "blog": 0
+        },
+        "cinque_terre": {
+          "youtube": 0,
+          "blog": 3
+        },
+        "naples": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "madrid": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "granada": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "lisbon": {
+          "youtube": 1,
+          "blog": 1
+        },
+        "porto": {
+          "youtube": 1,
+          "blog": 0
+        },
+        "prague": {
+          "youtube": 1,
+          "blog": 1
+        },
+        "budapest": {
+          "youtube": 1,
+          "blog": 0
+        },
+        "krakow": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "warsaw": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "ljubljana": {
+          "youtube": 2,
+          "blog": 1
+        },
+        "zagreb": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "split": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "dubrovnik": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "sarajevo": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "kotor": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "athens": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "istanbul": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "copenhagen": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "stockholm": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "oslo": {
+          "youtube": 0,
+          "blog": 4
+        },
+        "bergen": {
+          "youtube": 1,
+          "blog": 21
+        },
+        "tromso": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "tallinn": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "riga": {
+          "youtube": 0,
+          "blog": 1
+        }
+      }
+    },
+    {
+      "id": "boat",
+      "label": "운하·유람선",
+      "words": [
+        "운하",
+        "크루즈",
+        "유람선",
+        "곤돌라",
+        "보트"
+      ],
+      "not": [],
+      "fit": [
+        "venice",
+        "amsterdam",
+        "bruges",
+        "budapest",
+        "copenhagen",
+        "bergen"
+      ],
+      "counts": {
+        "london": {
+          "youtube": 5,
+          "blog": 2
+        },
+        "oxford": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "bath": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "liverpool": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "edinburgh": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "paris": {
+          "youtube": 3,
+          "blog": 3
+        },
+        "lyon": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "strasbourg": {
+          "youtube": 0,
+          "blog": 6
+        },
+        "nice": {
+          "youtube": 1,
+          "blog": 1
+        },
+        "brussels": {
+          "youtube": 0,
+          "blog": 4
+        },
+        "bruges": {
+          "youtube": 0,
+          "blog": 48
+        },
+        "amsterdam": {
+          "youtube": 8,
+          "blog": 26
+        },
+        "berlin": {
+          "youtube": 1,
+          "blog": 1
+        },
+        "heidelberg": {
+          "youtube": 0,
+          "blog": 3
+        },
+        "zurich": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "lucerne": {
+          "youtube": 4,
+          "blog": 18
+        },
+        "interlaken": {
+          "youtube": 1,
+          "blog": 12
+        },
+        "vienna": {
+          "youtube": 1,
+          "blog": 0
+        },
+        "salzburg": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "hallstatt": {
+          "youtube": 1,
+          "blog": 4
+        },
+        "rome": {
+          "youtube": 4,
+          "blog": 1
+        },
+        "florence": {
+          "youtube": 3,
+          "blog": 0
+        },
+        "venice": {
+          "youtube": 22,
+          "blog": 22
+        },
+        "milan": {
+          "youtube": 6,
+          "blog": 10
+        },
+        "cinque_terre": {
+          "youtube": 0,
+          "blog": 6
+        },
+        "naples": {
+          "youtube": 2,
+          "blog": 7
+        },
+        "malta": {
+          "youtube": 3,
+          "blog": 7
+        },
+        "barcelona": {
+          "youtube": 3,
+          "blog": 1
+        },
+        "seville": {
+          "youtube": 0,
+          "blog": 7
+        },
+        "malaga": {
+          "youtube": 0,
+          "blog": 3
+        },
+        "porto": {
+          "youtube": 1,
+          "blog": 3
+        },
+        "prague": {
+          "youtube": 1,
+          "blog": 1
+        },
+        "cesky_krumlov": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "budapest": {
+          "youtube": 14,
+          "blog": 11
+        },
+        "warsaw": {
+          "youtube": 1,
+          "blog": 1
+        },
+        "ljubljana": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "split": {
+          "youtube": 0,
+          "blog": 6
+        },
+        "dubrovnik": {
+          "youtube": 0,
+          "blog": 6
+        },
+        "sarajevo": {
+          "youtube": 0,
+          "blog": 3
+        },
+        "kotor": {
+          "youtube": 3,
+          "blog": 24
+        },
+        "athens": {
+          "youtube": 2,
+          "blog": 5
+        },
+        "santorini": {
+          "youtube": 3,
+          "blog": 7
+        },
+        "istanbul": {
+          "youtube": 3,
+          "blog": 6
+        },
+        "copenhagen": {
+          "youtube": 8,
+          "blog": 19
+        },
+        "stockholm": {
+          "youtube": 4,
+          "blog": 12
+        },
+        "oslo": {
+          "youtube": 2,
+          "blog": 8
+        },
+        "bergen": {
+          "youtube": 0,
+          "blog": 12
+        },
+        "tromso": {
+          "youtube": 0,
+          "blog": 4
+        },
+        "helsinki": {
+          "youtube": 2,
+          "blog": 7
+        },
+        "rovaniemi": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "tallinn": {
+          "youtube": 0,
+          "blog": 9
+        },
+        "riga": {
+          "youtube": 1,
+          "blog": 1
+        },
+        "iceland": {
+          "youtube": 0,
+          "blog": 7
+        }
+      }
+    },
+    {
+      "id": "photo",
+      "label": "인생샷",
+      "words": [
+        "인생샷",
+        "사진",
+        "스냅",
+        "인스타",
+        "포토스팟"
+      ],
+      "not": [],
+      "fit": [
+        "santorini",
+        "cinque_terre",
+        "hallstatt",
+        "paris",
+        "venice"
+      ],
+      "counts": {
+        "london": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "bath": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "liverpool": {
+          "youtube": 0,
+          "blog": 7
+        },
+        "edinburgh": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "paris": {
+          "youtube": 5,
+          "blog": 7
+        },
+        "strasbourg": {
+          "youtube": 0,
+          "blog": 3
+        },
+        "nice": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "bruges": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "munich": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "zurich": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "lucerne": {
+          "youtube": 1,
+          "blog": 2
+        },
+        "interlaken": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "salzburg": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "hallstatt": {
+          "youtube": 0,
+          "blog": 3
+        },
+        "rome": {
+          "youtube": 1,
+          "blog": 0
+        },
+        "florence": {
+          "youtube": 4,
+          "blog": 5
+        },
+        "venice": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "milan": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "cinque_terre": {
+          "youtube": 0,
+          "blog": 5
+        },
+        "malta": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "barcelona": {
+          "youtube": 3,
+          "blog": 2
+        },
+        "madrid": {
+          "youtube": 1,
+          "blog": 0
+        },
+        "seville": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "granada": {
+          "youtube": 1,
+          "blog": 0
+        },
+        "lisbon": {
+          "youtube": 1,
+          "blog": 2
+        },
+        "porto": {
+          "youtube": 9,
+          "blog": 5
+        },
+        "prague": {
+          "youtube": 1,
+          "blog": 5
+        },
+        "cesky_krumlov": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "budapest": {
+          "youtube": 4,
+          "blog": 5
+        },
+        "zagreb": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "dubrovnik": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "sarajevo": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "kotor": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "athens": {
+          "youtube": 1,
+          "blog": 0
+        },
+        "santorini": {
+          "youtube": 1,
+          "blog": 3
+        },
+        "istanbul": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "helsinki": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "tallinn": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "iceland": {
+          "youtube": 0,
+          "blog": 1
+        }
+      }
+    },
+    {
+      "id": "warm",
+      "label": "겨울에 따뜻한 곳",
+      "words": [
+        "따뜻",
+        "온화"
+      ],
+      "not": [],
+      "fit": [
+        "malaga",
+        "seville",
+        "malta",
+        "lisbon",
+        "granada"
+      ],
+      "counts": {}
+    },
+    {
+      "id": "bike",
+      "label": "자전거",
+      "words": [
+        "자전거",
+        "라이딩"
+      ],
+      "not": [],
+      "fit": [
+        "amsterdam",
+        "copenhagen",
+        "bruges"
+      ],
+      "counts": {
+        "lyon": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "bruges": {
+          "youtube": 0,
+          "blog": 3
+        },
+        "amsterdam": {
+          "youtube": 3,
+          "blog": 6
+        },
+        "berlin": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "munich": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "zurich": {
+          "youtube": 1,
+          "blog": 0
+        },
+        "lucerne": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "interlaken": {
+          "youtube": 3,
+          "blog": 21
+        },
+        "vienna": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "venice": {
+          "youtube": 1,
+          "blog": 1
+        },
+        "seville": {
+          "youtube": 0,
+          "blog": 3
+        },
+        "malaga": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "porto": {
+          "youtube": 2,
+          "blog": 1
+        },
+        "copenhagen": {
+          "youtube": 5,
+          "blog": 7
+        },
+        "helsinki": {
+          "youtube": 0,
+          "blog": 1
+        }
+      }
+    }
+  ]
+}

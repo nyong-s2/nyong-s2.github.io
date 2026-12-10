@@ -1,0 +1,393 @@
+{
+  "month": "2026-08",
+  "label": "2026년 8월",
+  "collected_at": "2026-12-11T01:31:50+09:00",
+  "sources_collected_at": {
+    "youtube": "2026-12-11T01:31:50+09:00",
+    "naver_datalab": "2026-12-11T01:31:36+09:00"
+  },
+  "built_at": "2026-12-11T04:24:45+09:00",
+  "ranking_available": false,
+  "ranking_note": "비교할 이전 3개월 데이터가 없어 순위를 만들지 않았습니다(원래 숫자만 기록).",
+  "compare_months": [
+    "2026-05",
+    "2026-06",
+    "2026-07"
+  ],
+  "weights": {
+    "youtube": 0.5,
+    "naver_datalab": 0.5
+  },
+  "min_prev_avg": {
+    "youtube": 20,
+    "naver_datalab": 2.0
+  },
+  "units": {
+    "youtube": "그 달에 올라온, 제목에 도시 이름이 들어간 한국어 여행 영상 수(많은 도시는 받은 기간으로 한 달 치를 추정)",
+    "naver_datalab": "'파리 여행' 2026-07 검색량 = 100 기준 상대값"
+  },
+  "ranking": [],
+  "excluded": [],
+  "raw": {
+    "london": {
+      "youtube_video_count": 206,
+      "youtube_count_method": "estimated",
+      "youtube_views_avg": 4715,
+      "naver_datalab": 82.7973
+    },
+    "oxford": {
+      "youtube_video_count": 2,
+      "youtube_count_method": "exact",
+      "youtube_views_avg": 202,
+      "naver_datalab": 0.4879
+    },
+    "bath": {
+      "youtube_video_count": 1,
+      "youtube_count_method": "exact",
+      "youtube_views_avg": 824,
+      "naver_datalab": 3.2887
+    },
+    "liverpool": {
+      "youtube_video_count": 2,
+      "youtube_count_method": "exact",
+      "youtube_views_avg": 898,
+      "naver_datalab": 3.8309
+    },
+    "edinburgh": {
+      "youtube_video_count": 15,
+      "youtube_count_method": "exact",
+      "youtube_views_avg": 1292,
+      "naver_datalab": 21.9371
+    },
+    "dublin": {
+      "youtube_video_count": 5,
+      "youtube_count_method": "exact",
+      "youtube_views_avg": 738,
+      "naver_datalab": 12.9743
+    },
+    "paris": {
+      "youtube_video_count": 207,
+      "youtube_count_method": "estimated",
+      "youtube_views_avg": 8722,
+      "naver_datalab": 93.2056
+    },
+    "lyon": {
+      "youtube_video_count": 8,
+      "youtube_count_method": "exact",
+      "youtube_views_avg": 584,
+      "naver_datalab": 8.4207
+    },
+    "strasbourg": {
+      "youtube_video_count": 4,
+      "youtube_count_method": "exact",
+      "youtube_views_avg": 345,
+      "naver_datalab": 6.9389
+    },
+    "nice": {
+      "youtube_video_count": 27,
+      "youtube_count_method": "exact",
+      "youtube_views_avg": 2785,
+      "naver_datalab": 68.4135
+    },
+    "brussels": {
+      "youtube_video_count": 10,
+      "youtube_count_method": "exact",
+      "youtube_views_avg": 26780,
+      "naver_datalab": 11.077
+    },
+    "bruges": {
+      "youtube_video_count": 3,
+      "youtube_count_method": "exact",
+      "youtube_views_avg": 163,
+      "naver_datalab": 1.8793
+    },
+    "amsterdam": {
+      "youtube_video_count": 23,
+      "youtube_count_method": "exact",
+      "youtube_views_avg": 198847,
+      "naver_datalab": 42.6997
+    },
+    "berlin": {
+      "youtube_video_count": 43,
+      "youtube_count_method": "exact",
+      "youtube_views_avg": 18546,
+      "naver_datalab": 29.5085
+    },
+    "munich": {
+      "youtube_video_count": 20,
+      "youtube_count_method": "exact",
+      "youtube_views_avg": 997,
+      "naver_datalab": 30.5566
+    },
+    "heidelberg": {
+      "youtube_video_count": 7,
+      "youtube_count_method": "exact",
+      "youtube_views_avg": 408,
+      "naver_datalab": 6.7763
+    },
+    "zurich": {
+      "youtube_video_count": 9,
+      "youtube_count_method": "exact",
+      "youtube_views_avg": 976,
+      "naver_datalab": 26.3824
+    },
+    "lucerne": {
+      "youtube_video_count": 22,
+      "youtube_count_method": "exact",
+      "youtube_views_avg": 5394,
+      "naver_datalab": 13.3538
+    },
+    "interlaken": {
+      "youtube_video_count": 18,
+      "youtube_count_method": "exact",
+      "youtube_views_avg": 582,
+      "naver_datalab": 10.3
+    },
+    "vienna": {
+      "youtube_video_count": 97,
+      "youtube_count_method": "estimated",
+      "youtube_views_avg": 2894,
+      "naver_datalab": 104.644
+    },
+    "salzburg": {
+      "youtube_video_count": 26,
+      "youtube_count_method": "exact",
+      "youtube_views_avg": 1665,
+      "naver_datalab": 23.8164
+    },
+    "hallstatt": {
+      "youtube_video_count": 22,
+      "youtube_count_method": "exact",
+      "youtube_views_avg": 1295,
+      "naver_datalab": 13.1731
+    },
+    "rome": {
+      "youtube_video_count": 168,
+      "youtube_count_method": "estimated",
+      "youtube_views_avg": 2490,
+      "naver_datalab": 80.5204
+    },
+    "florence": {
+      "youtube_video_count": 51,
+      "youtube_count_method": "exact",
+      "youtube_views_avg": 1243,
+      "naver_datalab": 64.5645
+    },
+    "venice": {
+      "youtube_video_count": 73,
+      "youtube_count_method": "exact",
+      "youtube_views_avg": 1620,
+      "naver_datalab": 37.1883
+    },
+    "milan": {
+      "youtube_video_count": 50,
+      "youtube_count_method": "exact",
+      "youtube_views_avg": 7676,
+      "naver_datalab": 69.7506
+    },
+    "cinque_terre": {
+      "youtube_video_count": 7,
+      "youtube_count_method": "exact",
+      "youtube_views_avg": 943,
+      "naver_datalab": 0.0903
+    },
+    "naples": {
+      "youtube_video_count": 39,
+      "youtube_count_method": "exact",
+      "youtube_views_avg": 4525,
+      "naver_datalab": 23.6718
+    },
+    "malta": {
+      "youtube_video_count": 37,
+      "youtube_count_method": "exact",
+      "youtube_views_avg": 7076,
+      "naver_datalab": 61.5829
+    },
+    "barcelona": {
+      "youtube_video_count": 103,
+      "youtube_count_method": "estimated",
+      "youtube_views_avg": 2480,
+      "naver_datalab": 94.85
+    },
+    "madrid": {
+      "youtube_video_count": 59,
+      "youtube_count_method": "exact",
+      "youtube_views_avg": 7930,
+      "naver_datalab": 62.0347
+    },
+    "seville": {
+      "youtube_video_count": 74,
+      "youtube_count_method": "exact",
+      "youtube_views_avg": 3513,
+      "naver_datalab": 32.2732
+    },
+    "granada": {
+      "youtube_video_count": 29,
+      "youtube_count_method": "exact",
+      "youtube_views_avg": 6811,
+      "naver_datalab": 24.5753
+    },
+    "malaga": {
+      "youtube_video_count": 5,
+      "youtube_count_method": "exact",
+      "youtube_views_avg": 4800,
+      "naver_datalab": 16.5341
+    },
+    "lisbon": {
+      "youtube_video_count": 120,
+      "youtube_count_method": "estimated",
+      "youtube_views_avg": 12434,
+      "naver_datalab": 80.3216
+    },
+    "porto": {
+      "youtube_video_count": 125,
+      "youtube_count_method": "estimated",
+      "youtube_views_avg": 15716,
+      "naver_datalab": 77.4846
+    },
+    "prague": {
+      "youtube_video_count": 189,
+      "youtube_count_method": "estimated",
+      "youtube_views_avg": 1916,
+      "naver_datalab": 137.6039
+    },
+    "cesky_krumlov": {
+      "youtube_video_count": 4,
+      "youtube_count_method": "exact",
+      "youtube_views_avg": 944,
+      "naver_datalab": 0.5602
+    },
+    "budapest": {
+      "youtube_video_count": 105,
+      "youtube_count_method": "estimated",
+      "youtube_views_avg": 1455,
+      "naver_datalab": 68.7026
+    },
+    "krakow": {
+      "youtube_video_count": null,
+      "youtube_count_method": null,
+      "youtube_views_avg": null,
+      "naver_datalab": 9.1073
+    },
+    "warsaw": {
+      "youtube_video_count": null,
+      "youtube_count_method": null,
+      "youtube_views_avg": null,
+      "naver_datalab": 17.528
+    },
+    "ljubljana": {
+      "youtube_video_count": null,
+      "youtube_count_method": null,
+      "youtube_views_avg": null,
+      "naver_datalab": 0.1988
+    },
+    "zagreb": {
+      "youtube_video_count": null,
+      "youtube_count_method": null,
+      "youtube_views_avg": null,
+      "naver_datalab": 15.9921
+    },
+    "split": {
+      "youtube_video_count": null,
+      "youtube_count_method": null,
+      "youtube_views_avg": null,
+      "naver_datalab": 7.987
+    },
+    "dubrovnik": {
+      "youtube_video_count": null,
+      "youtube_count_method": null,
+      "youtube_views_avg": null,
+      "naver_datalab": 7.8786
+    },
+    "sarajevo": {
+      "youtube_video_count": null,
+      "youtube_count_method": null,
+      "youtube_views_avg": null,
+      "naver_datalab": 2.331
+    },
+    "kotor": {
+      "youtube_video_count": null,
+      "youtube_count_method": null,
+      "youtube_views_avg": null,
+      "naver_datalab": 0.3975
+    },
+    "athens": {
+      "youtube_video_count": null,
+      "youtube_count_method": null,
+      "youtube_views_avg": null,
+      "naver_datalab": 29.0929
+    },
+    "santorini": {
+      "youtube_video_count": null,
+      "youtube_count_method": null,
+      "youtube_views_avg": null,
+      "naver_datalab": 16.4257
+    },
+    "istanbul": {
+      "youtube_video_count": null,
+      "youtube_count_method": null,
+      "youtube_views_avg": null,
+      "naver_datalab": 92.0672
+    },
+    "copenhagen": {
+      "youtube_video_count": null,
+      "youtube_count_method": null,
+      "youtube_views_avg": null,
+      "naver_datalab": 67.2931
+    },
+    "stockholm": {
+      "youtube_video_count": null,
+      "youtube_count_method": null,
+      "youtube_views_avg": null,
+      "naver_datalab": 23.202
+    },
+    "oslo": {
+      "youtube_video_count": null,
+      "youtube_count_method": null,
+      "youtube_views_avg": null,
+      "naver_datalab": 13.8236
+    },
+    "bergen": {
+      "youtube_video_count": null,
+      "youtube_count_method": null,
+      "youtube_views_avg": null,
+      "naver_datalab": 7.6617
+    },
+    "tromso": {
+      "youtube_video_count": null,
+      "youtube_count_method": null,
+      "youtube_views_avg": null,
+      "naver_datalab": 5.4933
+    },
+    "helsinki": {
+      "youtube_video_count": null,
+      "youtube_count_method": null,
+      "youtube_views_avg": null,
+      "naver_datalab": 20.9794
+    },
+    "rovaniemi": {
+      "youtube_video_count": null,
+      "youtube_count_method": null,
+      "youtube_views_avg": null,
+      "naver_datalab": 2.7286
+    },
+    "tallinn": {
+      "youtube_video_count": null,
+      "youtube_count_method": null,
+      "youtube_views_avg": null,
+      "naver_datalab": 7.8424
+    },
+    "riga": {
+      "youtube_video_count": null,
+      "youtube_count_method": null,
+      "youtube_views_avg": null,
+      "naver_datalab": 0.8854
+    },
+    "iceland": {
+      "youtube_video_count": null,
+      "youtube_count_method": null,
+      "youtube_views_avg": null,
+      "naver_datalab": 236.9896
+    }
+  }
+}

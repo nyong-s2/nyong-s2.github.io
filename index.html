@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Where to next? 다음 여행지 레이더</title>
+  <meta name="description" content="유튜브와 네이버의 여행 관심도로 찾는 유럽의 다음 여행지">
+  <meta name="theme-color" content="#F8F6F0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;1,500&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-head">
+    <div class="wrap">
+      <a class="logo" href="#top">Where to next?</a>
+      <nav aria-label="주요 메뉴">
+        <a href="#trend">뜨는 도시</a>
+        <a href="#taste" id="taste-link" hidden>취향</a>
+        <a href="#map">지도</a>
+        <a href="#saved">저장</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-label="소개와 검색">
+      <div class="hero-art" id="hero-art"></div>
+      <div class="wrap hero-text">
+        <h1>Where to next?</h1>
+        <p class="hero-sub">요즘 마음이 모이는 유럽에서, 다음 여행지를 찾아보세요</p>
+        <form id="hero-form" class="search" autocomplete="off">
+          <label class="sr-only" for="hero-input">도시나 하고 싶은 것</label>
+          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m16.5 16.5 4.5 4.5"/></svg>
+          <input id="hero-input" list="city-list" maxlength="100" placeholder="도시 또는 하고 싶은 것">
+          <button type="submit" aria-label="찾기"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></button>
+        </form>
+        <p class="hero-msg" id="hero-msg" role="status"></p>
+      </div>
+    </section>
+
+    <section id="trend" class="wrap block" aria-labelledby="trend-title">
+      <div class="sec-head">
+        <div><h2 id="trend-title">뜨는 도시</h2><p id="meta-line"></p></div>
+        <label><span class="sr-only">순위 기준 월</span><select id="month-select"></select></label>
+      </div>
+      <div id="trend-cards"><p class="note">불러오는 중…</p></div>
+      <div id="rank-more" hidden>
+        <button type="button" class="btn" id="rank-toggle" aria-expanded="false" aria-controls="rank-all">전체 순위 보기</button>
+        <div id="rank-all" hidden></div>
+      </div>
+    </section>
+
+    <section id="taste" class="band" aria-labelledby="taste-title" hidden>
+      <div class="wrap block">
+        <div class="sec-head"><div><h2 id="taste-title">무엇을 하고 싶으세요?</h2><p>하고 싶은 것을 고르면 어울리는 도시와 나라를 추천합니다</p></div></div>
+        <div id="taste-cards" class="rail small"></div>
+        <details class="more"><summary>다른 취향 더 보기</summary><div id="taste-chips" class="chips"></div></details>
+        <form id="taste-form" class="line-form" autocomplete="off">
+          <label class="sr-only" for="taste-input">하고 싶은 것</label>
+          <input id="taste-input" maxlength="100" placeholder="예: 오로라 보고 온천 하고 싶어">
+          <button type="submit" class="btn primary">추천받기</button>
+        </form>
+        <div id="taste-result" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section id="map" class="wrap block" aria-labelledby="map-title">
+      <div class="sec-head"><div><h2 id="map-title">같이 갈 만한 곳</h2><p id="near-help"></p></div></div>
+      <div class="map-grid">
+        <div class="map-side">
+          <label class="sr-only" for="city-select">기준 도시</label>
+          <select id="city-select"></select>
+          <div id="near-result" aria-live="polite"></div>
+        </div>
+        <div id="map-canvas" role="region" aria-label="유럽 도시 지도"></div>
+      </div>
+    </section>
+
+    <section id="saved" class="wrap block" aria-labelledby="saved-title">
+      <div class="sec-head"><div><h2 id="saved-title">저장한 곳</h2><p>이 기기의 브라우저에만 저장됩니다</p></div></div>
+      <div id="saved-cards"></div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="foot-art" id="foot-art"></div>
+    <div class="wrap foot-text">
+      <p class="logo">Where to next?</p>
+      <p><strong>언급량과 조회수는 관심의 방향을 보는 지표로, 실제 예약 수요와 다를 수 있습니다.</strong></p>
+      <p>데이터 출처: YouTube Data API(영상 수·조회수), 네이버 데이터랩 검색어 트렌드(NAVER API HUB), 네이버 블로그 검색(활동 키워드와 취향 추천 재료). 활동 키워드는 Claude(Anthropic)로 요약했습니다. 이동 시간은 대략적인 값이며 실제 시간표와 다를 수 있습니다.</p>
+      <p>사진: 위키미디어 공용 촬영자들 (<a href="credits.html">사진 출처와 라이선스</a>). 장소 사진이 없으면 도시 사진이 나오며, 취향 카드 사진은 분위기를 보여 주는 예시입니다.</p>
+      <p>YouTube는 Google LLC의 상표이며, 네이버는 NAVER Corp.의 등록상표입니다.</p>
+    </div>
+  </footer>
+
+  <dialog id="detail" aria-labelledby="detail-title"><div id="d-main"></div><aside id="d-side" aria-label="추천 코스와 근교"></aside></dialog>
+  <datalist id="city-list"></datalist>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="" defer></script>
+  <script src="scenes.js" defer></script>
+  <script src="app.js" defer></script>
+</body>
+</html>
