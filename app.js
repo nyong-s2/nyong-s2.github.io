@@ -20,7 +20,7 @@
   const icon = (d) => `<svg class="ico" viewBox="0 0 24 24" aria-hidden="true">${d}</svg>`;
   const HEART = icon('<path d="M12 20.5S3.5 15.4 3.5 9.3A4.8 4.8 0 0 1 12 6.6a4.8 4.8 0 0 1 8.5 2.7c0 6.1-8.5 11.2-8.5 11.2Z"/>');
 
-  const state = { index: null, config: null, styles: null, data: null, rank: {}, taste: "", base: "", detail: null, places: null, photos: new Set(), cat: "", course: 0, related: "" };
+  const state = { index: null, config: null, styles: null, data: null, rank: {}, taste: "", base: "", detail: null, places: null, photos: new Set(), cat: "", course: 0, related: "", found: null };   // found: 검색으로 찾은 근교 {city, name}
   const cityById = (id) => state.config.cities.find((c) => c.id === id);
 
   async function getJSON(path) {
@@ -304,7 +304,7 @@
     const { max_distance_km: km, max_hours: maxH } = state.config.nearby;
     $("#near-help").textContent = `${km}km 안에서 기차·버스·페리로 ${maxH}시간 안에 갈 수 있는 도시와 유로스타 직행 도시를 뜨는 순서로 보여 줍니다`;
     const cities = [...state.config.cities].sort((a, b) => a.name_ko.localeCompare(b.name_ko, "ko"));
-    $("#city-list").innerHTML = [...new Set([...cities.map(plainName), ...cities.map((c) => c.country)])].map((n) => `<option value="${esc(n)}"></option>`).join("");
+    $("#city-list").innerHTML = [...new Set([...cities.map(plainName), ...cities.map((c) => c.country), ...cities.flatMap((c) => dayTrips(c).map((p) => p.name))])].map((n) => `<option value="${esc(n)}"></option>`).join("");
     $("#city-select").innerHTML = `<option value="">어디를 먼저 가시나요?</option>` + cities.map((c) => `<option value="${c.id}">${esc(plainName(c))} (${esc(c.country)})</option>`).join("");
     $("#city-select").addEventListener("change", (e) => setBase(e.target.value));
     if (!window.L) { $("#map-canvas").hidden = true; return; }   // 인터넷이 막혀 지도를 못 받으면 목록만
@@ -459,8 +459,10 @@
   }
 
   function tripsHTML(c) {
-    const trips = dayTrips(c);
-    return trips.length ? `<section class="cat first"><div class="cat-head"><h3>${PIN}${esc(plainName(c))}에서 다녀오는 근교</h3></div><div class="places">${trips.map((p) => tripCard(c, p)).join("")}</div></section>` : "";
+    const trips = dayTrips(c), found = state.found && state.found.city === c.id ? trips.find((p) => p.name === state.found.name) : null;
+    if (found) trips.splice(0, 0, ...trips.splice(trips.indexOf(found), 1));   // 검색한 곳을 맨 앞에
+    const tip = found ? `<div class="found-tip" role="status"><b>${esc(found.name)}</b><span>${esc(plainName(c))}에서 다녀오기 좋은 곳입니다. 할 것과 추천 코스 같은 자세한 정보는 차차 추가될 예정입니다.</span></div>` : "";
+    return trips.length ? `<section class="cat first"><div class="cat-head"><h3>${PIN}${esc(plainName(c))}에서 다녀오는 근교</h3></div>${tip}<div class="places">${trips.map((p) => (p === found ? tripCard(c, p).replace('class="place"', 'class="place found"') : tripCard(c, p))).join("")}</div></section>` : "";
   }
 
   // 상세 화면의 '이어서 갈 만한 도시': 근교에 나온 도시는 빼고 보여 줌
@@ -567,6 +569,7 @@
     if (state.detail !== id) {
       state.cat = "";
       state.course = 0;
+      if (state.found && state.found.city !== id) state.found = null;
       $("#d-side").innerHTML = sideHTML(c);
       $("#d-side").scrollTop = 0;
     }
@@ -584,6 +587,7 @@
   function hideDetail() {
     const dlg = $("#detail");
     state.detail = null;
+    state.found = null;
     document.body.classList.remove("locked");
     if (dlg.open) dlg.close();
   }
@@ -593,7 +597,7 @@
   }
   function route() {
     const m = location.hash.match(/^#city=([a-z_]+)$/);
-    if (m) { if (state.detail !== m[1]) showDetail(m[1]); } else hideDetail();
+    if (m) { if (state.detail !== m[1]) showDetail(m[1], state.found && state.found.city === m[1] ? "near" : "acts"); } else hideDetail();
   }
   window.addEventListener("hashchange", route);
   $("#detail").addEventListener("cancel", (e) => { e.preventDefault(); closeDetail(); });
@@ -632,11 +636,36 @@
     const score = (c) => (state.rank[c.id] ? state.rank[c.id].score : -Infinity);
     const list = state.config.cities.filter((c) => c.country === name).sort((a, b) => (score(b) === score(a) ? 0 : score(b) - score(a)));   // 순위가 있으면 뜨는 순
     if (list.length === 1) { location.hash = `city=${list[0].id}`; return; }
-    $("#country-title").textContent = `${name}의 도시 ${list.length}곳`;
-    $("#country-cards").innerHTML = list.map((c) => cityCard(c, "", placesOf(c.id).slice(0, 2).map((p) => esc(p.name)).join(", "))).join("");
+    showList(`${name}의 도시 ${list.length}곳`, "도시를 누르면 할 것과 추천 코스를 볼 수 있습니다", list.map((c) => cityCard(c, "", placesOf(c.id).slice(0, 2).map((p) => esc(p.name)).join(", "))));
+  }
+  // 검색창 아래에 도시 카드 목록을 펼침
+  function showList(title, sub, cards) {
+    $("#country-title").textContent = title;
+    $("#country-sub").textContent = sub;
+    $("#country-cards").innerHTML = cards.join("");
     $("#country").hidden = false;
     $("#country").scrollIntoView({ block: "start" });
     $("#country-title").focus({ preventScroll: true });
+  }
+  // 근교 이름으로 찾기: 톨레도 → 마드리드의 근교
+  const tripNames = (p) => [p.name, ...p.name.split("·"), p.name.split(" ")[0]].map(squash).filter((n) => n.length > 1);
+  function findTrips(text, partial) {
+    const t = squash(text).replace(/(여행지|여행|근교|추천)+$/, "");
+    if (t.length < 2) return [];
+    const all = state.config.cities.flatMap((c) => dayTrips(c).filter((p) => !p.city).map((p) => ({ c, p })));
+    const full = all.filter((x) => squash(x.p.name) === t);
+    if (full.length) return full;
+    return all.filter((x) => (partial ? squash(x.p.name).includes(t) : tripNames(x.p).includes(t)));
+  }
+  function showTrips(list, text) {
+    if (list.length === 1) {
+      state.found = { city: list[0].c.id, name: list[0].p.name };
+      location.hash = `city=${list[0].c.id}`;
+      return;
+    }
+    const name = new Set(list.map((x) => x.p.name)).size === 1 ? list[0].p.name : text;
+    showList(`${name}에 다녀올 수 있는 도시 ${new Set(list.map((x) => x.c.id)).size}곳`, "출발할 도시를 골라 주세요. 자세한 정보는 차차 추가될 예정입니다",
+      list.map(({ c, p }) => cityCard(c, "", `${esc(p.name)}까지 ${esc(p.how)}`).replace("data-city=", `data-trip="${esc(p.name)}" data-city=`)));
   }
   $("#hero-form").addEventListener("submit", (e) => {
     e.preventDefault();
@@ -648,10 +677,12 @@
     const exact = findCity(text, false), land = findCountry(text);
     if (exact) location.hash = `city=${exact.id}`;
     else if (land) showCountry(land);
+    else if (findTrips(text, false).length) showTrips(findTrips(text, false), text);
     else if (matchTags(text).length) pickTaste(text);
     else {
       const c = findCity(text, true);
       if (c) location.hash = `city=${c.id}`;
+      else if (findTrips(text, true).length) showTrips(findTrips(text, true), text);
       else $("#hero-msg").textContent = "찾지 못했습니다. 도시나 나라 이름, 오로라나 바다 같은 활동을 적어 보세요.";
     }
   });
@@ -689,7 +720,10 @@
     else if ((b = el("related"))) toggleRelated(b.dataset.related);
     else if ((b = el("tag"))) pickTaste(b.dataset.tag);
     else if ((b = el("base"))) setBase(b.dataset.base);
-    else if ((b = el("city"))) location.hash = `city=${b.dataset.city}`;
+    else if ((b = el("city"))) {
+      state.found = b.dataset.trip ? { city: b.dataset.city, name: b.dataset.trip } : null;
+      location.hash = `city=${b.dataset.city}`;
+    }
   });
 
   // ---------- 시작 ----------
