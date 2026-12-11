@@ -20,7 +20,7 @@
   const icon = (d) => `<svg class="ico" viewBox="0 0 24 24" aria-hidden="true">${d}</svg>`;
   const HEART = icon('<path d="M12 20.5S3.5 15.4 3.5 9.3A4.8 4.8 0 0 1 12 6.6a4.8 4.8 0 0 1 8.5 2.7c0 6.1-8.5 11.2-8.5 11.2Z"/>');
 
-  const state = { index: null, config: null, styles: null, data: null, rank: {}, taste: "", base: "", detail: null, places: null, photos: new Set(), cat: "", course: 0 };
+  const state = { index: null, config: null, styles: null, data: null, rank: {}, taste: "", base: "", detail: null, places: null, photos: new Set(), cat: "", course: 0, related: "" };
   const cityById = (id) => state.config.cities.find((c) => c.id === id);
 
   async function getJSON(path) {
@@ -68,13 +68,43 @@
   };
   function renderSaved() {
     const cs = saved.map(cityById).filter(Boolean);
+    if (!saved.includes(state.related)) state.related = "";
     const ps = saved.filter((s) => s.includes("/")).map((s) => {
-      const [id, name] = s.split("/"), c = cityById(id), p = c && (placesOf(id).find((x) => x.name === name) || tripsOf(id).find((x) => x.name === name));
-      return p ? placeCard(c, p, "", true) : "";
+      const id = s.split("/")[0], name = s.slice(id.length + 1), c = cityById(id), p = c && (placesOf(id).find((x) => x.name === name) || tripsOf(id).find((x) => x.name === name));
+      return p ? savedCard(c, p) + (state.related === s ? relatedHTML(c, p) : "") : "";
     }).join("");
     $("#saved-cards").innerHTML = cs.length || ps
       ? (cs.length ? `<div class="grid">${cs.map((c) => cityCard(c, "", country(c))).join("")}</div>` : "") + (ps ? `<div class="places wide">${ps}</div>` : "")
       : `<p class="note">마음에 드는 도시나 장소의 하트를 누르면 여기에 모입니다.</p>`;
+  }
+
+  // 저장한 장소 카드: 누르면 바로 아래에 관련 도시가 펼쳐짐
+  function savedCard(c, p) {
+    const key = esc(`${c.id}/${p.name}`), open = state.related === `${c.id}/${p.name}`;
+    return `<article class="place"><div class="shot"><button type="button" class="pic" data-related="${key}" tabindex="-1" aria-hidden="true">${placeMedia(c.id, p)}</button>
+      <button type="button" class="heart" data-save="${key}" aria-pressed="true" aria-label="${esc(p.name)} 저장">${HEART}</button></div>
+      <div class="txt"><h4>${esc(p.name)}</h4><p>${esc(plainName(c))}, ${esc(p.desc)}</p>
+      <button type="button" class="btn rel-btn" data-related="${key}" aria-expanded="${open}" aria-label="${esc(p.name)} 관련 도시 ${open ? "접기" : "보기"}">${open ? "접기" : "관련 도시 보기"}</button>${outLinks(c, p)}</div></article>`;
+  }
+  // 관련 도시: 장소 이름에서 알 수 있는 활동(오로라 등)이 있으면 그 활동으로 유명한 도시, 없으면 근처와 같은 나라 도시
+  const NOT_TAG = /할그림스키르캬|텔리스키비|넵스키|스파카나폴리|피닉스 파크|시에라네바다|산타 주스타|갤러리 (라파예트|생튀베르)|갤러리아/;   // 이름에 '스키', '스파' 등이 우연히 들어간 곳
+  function relatedHTML(c, p) {
+    const tags = matchTags(p.name.replace(NOT_TAG, "")).filter((x) => !(x.label === "자전거" && p.name.includes("글라이딩")));
+    let list = tags.length ? topCities(tags).map((x) => ({ c: x, why: tags.map((t) => tagWhy(t, x.id)).filter(Boolean).join("<br>") })) : [];
+    list = list.filter((x) => x.c.id !== c.id);
+    const byTag = list.length > 0;
+    if (!byTag) list = nearby(c).ok.map((x) => ({ c: x.c, why: `${esc(plainName(c))}에서 ${esc(x.pair.mode)} ${hoursText(x.pair.hours)}` }));
+    if (!byTag) list.push(...state.config.cities.filter((x) => x.id !== c.id && x.country === c.country && !list.some((y) => y.c === x)).map((x) => ({ c: x, why: `같은 나라, ${esc(x.country)}` })));
+    const title = byTag ? `${tags.map((t) => esc(t.label)).join(", ")} 하면 떠오르는 도시` : list.length ? `${esc(plainName(c))}에서 이어 가기 좋은 도시` : `${esc(p.name)} 보러 갈 도시`;
+    return `<div class="related" role="region" aria-label="${esc(p.name)} 관련 도시"><h3>${title}</h3><div class="grid">${cityCard(c, "저장한 곳", esc(p.name))}${list.slice(0, 5).map((x) => cityCard(x.c, "", x.why)).join("")}</div></div>`;
+  }
+  function toggleRelated(key) {
+    state.related = state.related === key ? "" : key;
+    renderSaved();
+    const btn = [...document.querySelectorAll("#saved-cards .rel-btn")].find((x) => x.dataset.related === key);
+    if (btn) btn.focus({ preventScroll: true });
+    const box = $("#saved-cards .related");
+    if (box) box.scrollIntoView({ block: "nearest" });
   }
 
   // ---------- 카드 ----------
@@ -137,6 +167,15 @@
     return out;
   }
 
+  // 고른 활동에 어울리는 도시를 점수 순으로
+  function topCities(tags, wanted = []) {
+    const per = tags.map(scoreTag);
+    return state.config.cities
+      .filter((c) => !wanted.length || wanted.includes(c.country))
+      .map((c) => ({ c, hit: per.filter((s) => s[c.id]).length, score: per.reduce((a, s) => a + (s[c.id] || 0), 0) }))
+      .filter((x) => x.hit).sort((a, b) => b.hit - a.hit || b.score - a.score).map((x) => x.c);
+  }
+
   const hitsOf = (t, id) => (t.counts[id] ? t.counts[id].youtube + t.counts[id].blog : 0);
   const tagWhy = (t, id) => {
     const bits = [t.fit.includes(id) ? "대표 여행지" : "", hitsOf(t, id) ? `언급 ${hitsOf(t, id)}건` : ""].filter(Boolean);
@@ -153,11 +192,7 @@
       return;
     }
     const wanted = [...new Set(state.config.cities.map((c) => c.country))].filter((x) => q.includes(squash(x)));
-    const per = tags.map(scoreTag);
-    const top = state.config.cities
-      .filter((c) => !wanted.length || wanted.includes(c.country))
-      .map((c) => ({ c, hit: per.filter((s) => s[c.id]).length, score: per.reduce((a, s) => a + (s[c.id] || 0), 0) }))
-      .filter((x) => x.hit).sort((a, b) => b.hit - a.hit || b.score - a.score).slice(0, 8).map((x) => x.c);
+    const top = topCities(tags, wanted).slice(0, 8);
     const understood = `<p class="note">이렇게 이해했어요: ${tags.map((t) => esc(t.label)).concat(wanted.map(esc)).join(", ")}</p>`;
     if (!top.length) { out.innerHTML = understood + `<p class="lead">맞는 도시를 찾지 못했습니다</p>`; return; }
     const lands = [...new Set(top.map((c) => c.country))].slice(0, 3);
@@ -377,7 +412,7 @@
     const out = {};
     for (const s of saved) {
       if (!s.includes("/")) continue;
-      const [id, name] = s.split("/"), p = placesOf(id).find((x) => x.name === name);
+      const id = s.split("/")[0], name = s.slice(id.length + 1), p = placesOf(id).find((x) => x.name === name);
       if (p) p.cats.forEach((k) => { out[k] = (out[k] || 0) + 1; });
     }
     return out;
@@ -651,6 +686,7 @@
       const main = $("#d-main"), topY = $("#panel").offsetTop - 50;
       if (b.closest("#d-side") || main.scrollTop > topY) main.scrollTop = topY;
     }
+    else if ((b = el("related"))) toggleRelated(b.dataset.related);
     else if ((b = el("tag"))) pickTaste(b.dataset.tag);
     else if ((b = el("base"))) setBase(b.dataset.base);
     else if ((b = el("city"))) location.hash = `city=${b.dataset.city}`;
