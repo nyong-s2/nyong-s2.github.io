@@ -3,7 +3,7 @@
 import config from "./firebase-config.js";
 
 const SDK = "https://www.gstatic.com/firebasejs/13.5.0";
-const box = document.querySelector("#account"), note = document.querySelector("#saved-note");
+const box = document.querySelector("#account"), note = document.querySelector("#saved-note"), btn = document.querySelector("#acct-btn");
 const OWNER = "wheretonext.account";     // 이 기기의 하트가 어느 계정 것인지
 const PENDING = "wheretonext.pending";   // 아직 계정에 올리지 못한 변경 {장소: true(저장)/false(해제)}
 
@@ -15,14 +15,23 @@ const inApp = /KAKAOTALK|NAVER\(inapp|Instagram|FBAN|FBAV|FB_IAB|Line\/|DaumApps
 
 let fb, auth, db, user = null, busy = false, again = false, lastPull = 0, timer, message = "";
 
+// 오른쪽 위 버튼을 누르면 열리는 작은 창
+function open(on) {
+  box.hidden = !on;
+  btn.setAttribute("aria-expanded", String(on));
+}
 function draw() {
-  box.hidden = false;
+  const name = user ? "내 계정" : "로그인";
+  btn.classList.add("ready");
+  btn.classList.toggle("in", !!user);
+  btn.setAttribute("aria-label", name);
+  btn.querySelector("span").textContent = name;
   if (user) {
     note.textContent = "로그인한 모든 기기에서 볼 수 있습니다";
-    box.innerHTML = `<p class="acct-msg" role="status"></p><div class="acct-row"><button type="button" class="btn" data-acct="out">로그아웃</button></div>
+    box.innerHTML = `<p class="note small">구글 계정으로 로그인되어 있습니다.</p><p class="acct-msg" role="status"></p><div class="acct-row"><button type="button" class="btn" data-acct="out">로그아웃</button></div>
       <details class="more"><summary>계정 관리</summary><p class="note">저장한 곳과 로그인 정보를 모두 지웁니다.</p><button type="button" class="btn" data-acct="delete">내 기록 지우고 탈퇴</button></details>`;
   } else {
-    note.textContent = "지금은 이 브라우저에만 저장됩니다. 로그인하면 다른 기기에서도 볼 수 있습니다";
+    note.innerHTML = `지금은 이 브라우저에만 저장됩니다. <button type="button" class="link" data-acct-open>로그인</button>하면 다른 기기에서도 볼 수 있습니다`;
     box.innerHTML = `<div class="acct-row"><button type="button" class="btn primary" data-acct="in">구글로 로그인</button></div>
       <p class="acct-msg" role="status"></p><p class="note small">로그인하면 <a href="privacy.html">개인정보 처리방침</a>에 따라 저장한 곳이 계정에 보관됩니다. 만 14세 이상만 이용할 수 있습니다.</p>`;
   }
@@ -69,15 +78,18 @@ async function sync(withPull) {
     await push();
     if (withPull) await pull();
     say("");
+    if (user) note.textContent = "로그인한 모든 기기에서 볼 수 있습니다";
   } catch (e) {
     console.warn(e);
     say("지금은 계정에 연결하지 못했습니다. 이 기기에 저장해 두었다가 다음에 맞추겠습니다.");
+    note.textContent = message;
   }
   busy = false;
   if (again) { const next = again; again = false; sync(next === "pull"); }
 }
 
 function onUser(u) {
+  if (u && !user) open(false);
   user = u;
   if (u) {
     const owner = read(OWNER, null);
@@ -119,6 +131,8 @@ const actions = {
     await fb.signOut(auth);
     forget();
     draw();
+    open(false);
+    btn.focus();
   },
   async delete() {
     if (!confirm("저장한 곳이 모두 지워지고 되돌릴 수 없습니다. 탈퇴할까요?")) return;
@@ -131,6 +145,14 @@ const actions = {
     draw();
   },
 };
+btn.addEventListener("click", () => open(box.hidden));
+document.addEventListener("click", (e) => {
+  if (e.target.closest("[data-acct-open]")) { open(true); box.querySelector("button").focus(); }
+  else if (!box.hidden && e.target.isConnected && !e.target.closest("#account, #acct-btn")) open(false);
+});
+document.addEventListener("keydown", (e) => {
+  if (e.key === "Escape" && !box.hidden) { open(false); btn.focus(); }
+});
 box.addEventListener("click", async (e) => {
   const b = e.target.closest("[data-acct]");
   if (!b) return;
