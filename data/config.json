@@ -1202,6 +1202,198 @@
       "b": "riga",
       "hours": 4.5,
       "mode": "버스"
+    },
+    {
+      "a": "barcelona",
+      "b": "madrid",
+      "hours": 2.7,
+      "mode": "고속열차"
+    },
+    {
+      "a": "madrid",
+      "b": "seville",
+      "hours": 2.6,
+      "mode": "고속열차"
+    },
+    {
+      "a": "madrid",
+      "b": "malaga",
+      "hours": 2.8,
+      "mode": "고속열차"
+    },
+    {
+      "a": "madrid",
+      "b": "granada",
+      "hours": 3.5,
+      "mode": "고속열차"
+    },
+    {
+      "a": "barcelona",
+      "b": "seville",
+      "hours": 5.6,
+      "mode": "고속열차"
+    },
+    {
+      "a": "barcelona",
+      "b": "lyon",
+      "hours": 5.0,
+      "mode": "고속열차"
+    },
+    {
+      "a": "paris",
+      "b": "lyon",
+      "hours": 2.0,
+      "mode": "고속열차"
+    },
+    {
+      "a": "paris",
+      "b": "strasbourg",
+      "hours": 1.8,
+      "mode": "고속열차"
+    },
+    {
+      "a": "paris",
+      "b": "nice",
+      "hours": 5.8,
+      "mode": "고속열차"
+    },
+    {
+      "a": "paris",
+      "b": "zurich",
+      "hours": 4.1,
+      "mode": "고속열차"
+    },
+    {
+      "a": "paris",
+      "b": "heidelberg",
+      "hours": 3.2,
+      "mode": "고속열차"
+    },
+    {
+      "a": "london",
+      "b": "edinburgh",
+      "hours": 4.4,
+      "mode": "기차"
+    },
+    {
+      "a": "berlin",
+      "b": "munich",
+      "hours": 4.0,
+      "mode": "고속열차"
+    },
+    {
+      "a": "berlin",
+      "b": "heidelberg",
+      "hours": 4.7,
+      "mode": "고속열차"
+    },
+    {
+      "a": "berlin",
+      "b": "amsterdam",
+      "hours": 6.0,
+      "mode": "기차"
+    },
+    {
+      "a": "berlin",
+      "b": "warsaw",
+      "hours": 5.3,
+      "mode": "기차"
+    },
+    {
+      "a": "rome",
+      "b": "venice",
+      "hours": 4.0,
+      "mode": "고속열차"
+    },
+    {
+      "a": "rome",
+      "b": "milan",
+      "hours": 3.1,
+      "mode": "고속열차"
+    },
+    {
+      "a": "naples",
+      "b": "florence",
+      "hours": 2.9,
+      "mode": "고속열차"
+    },
+    {
+      "a": "naples",
+      "b": "milan",
+      "hours": 4.5,
+      "mode": "고속열차"
+    },
+    {
+      "a": "naples",
+      "b": "venice",
+      "hours": 5.3,
+      "mode": "고속열차"
+    },
+    {
+      "a": "vienna",
+      "b": "munich",
+      "hours": 4.0,
+      "mode": "기차"
+    },
+    {
+      "a": "vienna",
+      "b": "zurich",
+      "hours": 7.8,
+      "mode": "기차"
+    },
+    {
+      "a": "budapest",
+      "b": "prague",
+      "hours": 6.8,
+      "mode": "기차"
+    },
+    {
+      "a": "oslo",
+      "b": "stockholm",
+      "hours": 5.6,
+      "mode": "기차"
+    },
+    {
+      "a": "copenhagen",
+      "b": "stockholm",
+      "hours": 5.3,
+      "mode": "기차"
+    },
+    {
+      "a": "copenhagen",
+      "b": "berlin",
+      "hours": 7.2,
+      "mode": "기차"
+    },
+    {
+      "a": "amsterdam",
+      "b": "heidelberg",
+      "hours": 4.6,
+      "mode": "기차"
+    },
+    {
+      "a": "warsaw",
+      "b": "vienna",
+      "hours": 7.5,
+      "mode": "기차"
+    },
+    {
+      "a": "venice",
+      "b": "vienna",
+      "hours": 7.7,
+      "mode": "기차"
+    },
+    {
+      "a": "prague",
+      "b": "krakow",
+      "hours": 7.3,
+      "mode": "기차"
+    },
+    {
+      "a": "budapest",
+      "b": "ljubljana",
+      "hours": 7.5,
+      "mode": "버스"
     }
   ],
   "nearby": {

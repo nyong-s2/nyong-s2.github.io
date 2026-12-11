@@ -42,6 +42,38 @@ select, .line-form input { min-height: 46px; border: 1px solid #C3CAC0; border-r
 .legal h1 { font-size: 30px; margin: 16px 0; }
 .legal h2 { font-size: 19px; margin: 28px 0 6px; }
 
+/* 내 여행 루트 */
+#route { margin: 0 0 24px; }
+#route:empty { display: none; }
+.r-box { background: var(--paper); border: 1px solid var(--mist); border-radius: 20px; padding: 18px; }
+.r-top { display: flex; align-items: center; }
+#route .chip[aria-pressed="true"] { background: var(--forest); border-color: var(--forest); color: #fff; }
+.r-top h3 { font-size: 20px; }
+.r-label { font-size: 14px; font-weight: 600; margin: 8px 0 6px; }
+.r-box .small { font-size: 13px; margin-top: 8px; }
+.r-opts { display: flex; flex-wrap: wrap; gap: 14px; margin: 16px 0; }
+.r-opts label { display: grid; gap: 6px; font-size: 14px; font-weight: 600; flex: 1 1 140px; max-width: 260px; }
+.r-opts select { width: 100%; font-weight: 400; }
+.r-head { border-top: 1px solid var(--mist); padding-top: 16px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; }
+.r-verdict { background: #E6EAE1; border-radius: 16px; padding: 4px 14px; font-weight: 700; font-size: 15px; }
+.r-verdict[data-v="빠듯"] { background: #F3E9DA; }
+.r-verdict[data-v="일부"], .r-verdict[data-v="무리"] { background: #F4DEDA; }
+.r-drop { margin-top: 10px; font-size: 15px; }
+.r-list { list-style: none; margin: 16px 0; padding: 0; max-width: 620px; }
+.r-city { width: 100%; display: grid; grid-template-columns: 64px 1fr; gap: 14px; align-items: center; text-align: left; border: 0; background: none; padding: 4px 0; }
+.r-city .shot { width: 64px; height: 64px; aspect-ratio: auto; border-radius: 14px; }
+.r-city b { display: block; font-size: 17px; }
+.r-city small { color: var(--muted); font-size: 14px; display: block; line-height: 1.45; }
+.r-city:hover b { text-decoration: underline; text-underline-offset: 4px; }
+.r-leg { margin-left: 31px; border-left: 2px dashed #C3CAC0; padding: 6px 0 6px 46px; font-size: 14px; line-height: 1.55; }
+.r-leg p span, .r-leg small { color: var(--muted); display: block; font-size: 13px; }
+.r-leg a { display: inline-flex; align-items: center; min-height: 36px; font-weight: 600; text-underline-offset: 4px; }
+#route .r-list + .note { margin-bottom: 12px; }
+#route-legend { margin-top: 4px; font-size: 14px; }
+#route-legend .link { margin-left: 8px; }
+.r-tip { font: 600 13px/1.2 var(--body); color: var(--forest); padding: 4px 8px; border-radius: 10px; border: 0; }
+@media (max-width: 699px) { .r-box { padding: 16px 14px; } .r-leg { padding-left: 20px; } }
+
 /* 머리 */
 .site-head { position: sticky; top: 0; z-index: 1100; background: var(--ivory); border-bottom: 1px solid var(--mist); }
 .site-head .wrap { display: flex; align-items: center; justify-content: space-between; min-height: 60px; gap: 12px; }
