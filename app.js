@@ -67,6 +67,7 @@
     },
   };
   function renderSaved() {
+    paintPins();
     const cs = saved.map(cityById).filter(Boolean);
     if (!saved.includes(state.related)) state.related = "";
     const ps = saved.filter((s) => s.includes("/")).map((s) => {
@@ -260,9 +261,9 @@
 
   let map = null;
   const markers = {};
-  const pin = (fill, big) => L.divIcon({
+  const pin = (fill, big, fav) => L.divIcon({
     className: "pin", iconSize: big ? [38, 48] : [26, 33], iconAnchor: big ? [19, 47] : [13, 32], popupAnchor: [0, big ? -42 : -28],
-    html: `<svg viewBox="0 0 26 33"><path d="M13 32S24.5 19.6 24.5 12.3a11.5 11.5 0 1 0-23 0C1.500 19.600 13 32 13 32Z" fill="${fill}" stroke="#fffefb" stroke-width="1.500"/><circle cx="13" cy="12.300" r="4" fill="#fffefb"/></svg>`,
+    html: `<svg viewBox="0 0 26 33"><path d="M13 32S24.5 19.6 24.5 12.3a11.5 11.5 0 1 0-23 0C1.500 19.600 13 32 13 32Z" fill="${fill}" stroke="#fffefb" stroke-width="1.500"/>${fav ? '<path d="M13 18.600S7.200 15.200 7.200 11.200A3.200 3.200 0 0 1 13 9.300a3.200 3.200 0 0 1 5.800 1.900c0 4-5.800 7.400-5.800 7.400Z" fill="#fffefb"/>' : '<circle cx="13" cy="12.300" r="4" fill="#fffefb"/>'}</svg>`,
   });
 
   // 지도 배경: 영어 지명으로 나오는 OpenFreeMap. 안 열리면 OpenStreetMap 그림 지도로 대신함
@@ -322,6 +323,20 @@
     }
   }
 
+  // 핀 색: 고른 도시(갈색), 하트를 누른 도시(붉은색 하트), 나머지(초록)
+  function paintPins() {
+    if (!map) return;
+    const city = cityById(state.base), ok = city ? nearby(city).ok.map((x) => x.c) : [];
+    for (const c of state.config.cities) {
+      const isBase = c === city, isNear = ok.includes(c), fav = saved.includes(c.id);
+      markers[c.id].setIcon(pin(isBase ? "#B5793A" : fav ? "#B8443A" : "#263D35", isBase, fav)).setOpacity(!city || isBase || isNear ? 1 : 0.35)
+        .setZIndexOffset(isBase ? 1000 : isNear ? 500 : fav ? 300 : 0);
+      const el = markers[c.id].getElement();
+      if (el) el.setAttribute("aria-label", plainName(c) + (fav ? " (저장한 도시)" : ""));
+    }
+    $("#map-legend").hidden = !state.config.cities.some((c) => saved.includes(c.id));
+  }
+
   function setBase(id) {
     const city = cityById(id);
     state.base = city ? id : "";
@@ -330,10 +345,7 @@
     if (!map) return;
     map.closePopup();
     const ok = city ? nearby(city).ok.map((x) => x.c) : [];
-    for (const c of state.config.cities) {
-      const isBase = c.id === id, isNear = ok.includes(c);
-      markers[c.id].setIcon(pin(isBase ? "#B5793A" : "#263D35", isBase)).setOpacity(!city || isBase || isNear ? 1 : 0.35).setZIndexOffset(isBase ? 1000 : isNear ? 500 : 0);
-    }
+    paintPins();
     if (city && ok.length) map.fitBounds([city, ...ok].map((c) => [c.lat, c.lon]), { padding: [50, 50], maxZoom: 8 });
     else if (city) map.setView([city.lat, city.lon], 6);
     else map.setView([50, 11], 4);

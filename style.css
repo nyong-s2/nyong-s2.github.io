@@ -130,6 +130,9 @@ h1 { font: italic 500 clamp(44px, 9vw, 84px)/1.05 var(--title); letter-spacing: 
 /* 지도 */
 .map-grid { display: grid; gap: 18px; }
 .map-side select { width: 100%; }
+.map-main { min-width: 0; }
+#map-legend { display: flex; align-items: center; gap: 7px; margin-top: 8px; font-size: 14px; }
+#map-legend svg { width: 15px; height: 19px; }
 #map-canvas { height: 400px; border-radius: 20px; overflow: hidden; background: var(--mist); font-family: var(--body); z-index: 0; }
 #map-canvas .leaflet-tile-pane { filter: saturate(.55) sepia(.12); }
 .pin { background: none; border: 0; }

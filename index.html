@@ -11,7 +11,7 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;1,500&display=swap">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
-  <link rel="stylesheet" href="style.css?v=8dcd5706">
+  <link rel="stylesheet" href="style.css?v=d53a1bdd">
 </head>
 <body>
   <header class="site-head">
@@ -81,7 +81,10 @@
           <select id="city-select"></select>
           <div id="near-result" aria-live="polite"></div>
         </div>
-        <div id="map-canvas" role="region" aria-label="유럽 도시 지도"></div>
+        <div class="map-main">
+          <div id="map-canvas" role="region" aria-label="유럽 도시 지도"></div>
+          <p id="map-legend" class="note" hidden><svg viewBox="0 0 26 33" aria-hidden="true"><path d="M13 32S24.5 19.6 24.5 12.3a11.5 11.5 0 1 0-23 0C1.500 19.600 13 32 13 32Z" fill="#B8443A"/><path d="M13 18.600S7.200 15.200 7.200 11.200A3.200 3.200 0 0 1 13 9.300a3.200 3.200 0 0 1 5.800 1.900c0 4-5.800 7.400-5.800 7.400Z" fill="#fffefb"/></svg>하트로 저장한 도시</p>
+        </div>
       </div>
     </section>
 
@@ -107,8 +110,8 @@
   <datalist id="city-list"></datalist>
 
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="" defer></script>
-  <script src="scenes.js?v=8dcd5706" defer></script>
-  <script src="app.js?v=8dcd5706" defer></script>
-  <script src="account.js?v=8dcd5706" type="module"></script>
+  <script src="scenes.js?v=d53a1bdd" defer></script>
+  <script src="app.js?v=d53a1bdd" defer></script>
+  <script src="account.js?v=d53a1bdd" type="module"></script>
 </body>
 </html>
