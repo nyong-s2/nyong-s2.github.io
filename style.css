@@ -96,6 +96,11 @@ h1 { font: italic 500 clamp(44px, 9vw, 84px)/1.05 var(--title); letter-spacing: 
 .card .heart { position: absolute; top: 9px; right: 9px; z-index: 1; background: rgba(20, 34, 29, .5); }
 .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr)); gap: 16px; }
 .grid .card { aspect-ratio: 4 / 3; }
+#country { padding-bottom: 0; }
+#country-title { outline: 0; }
+@media (max-width: 699px) { #country .card { aspect-ratio: 1; } #country .sub { display: none; } #country .hit { padding: 14px; } }
+#country .grid { grid-template-columns: repeat(auto-fill, minmax(min(100%, 150px), 1fr)); }
+@media (min-width: 700px) { #country .grid { grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr)); } }
 
 /* 전체 순위 */
 #rank-more { margin-top: 14px; }

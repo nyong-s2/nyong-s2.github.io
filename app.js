@@ -269,7 +269,7 @@
     const { max_distance_km: km, max_hours: maxH } = state.config.nearby;
     $("#near-help").textContent = `${km}km 안에서 기차·버스·페리로 ${maxH}시간 안에 갈 수 있는 도시와 유로스타 직행 도시를 뜨는 순서로 보여 줍니다`;
     const cities = [...state.config.cities].sort((a, b) => a.name_ko.localeCompare(b.name_ko, "ko"));
-    $("#city-list").innerHTML = cities.map((c) => `<option value="${esc(plainName(c))}"></option>`).join("");
+    $("#city-list").innerHTML = [...new Set([...cities.map(plainName), ...cities.map((c) => c.country)])].map((n) => `<option value="${esc(n)}"></option>`).join("");
     $("#city-select").innerHTML = `<option value="">어디를 먼저 가시나요?</option>` + cities.map((c) => `<option value="${c.id}">${esc(plainName(c))} (${esc(c.country)})</option>`).join("");
     $("#city-select").addEventListener("change", (e) => setBase(e.target.value));
     if (!window.L) { $("#map-canvas").hidden = true; return; }   // 인터넷이 막혀 지도를 못 받으면 목록만
@@ -578,19 +578,46 @@
     return state.config.cities.find((c) => names(c).includes(t))
       || (partial && t.length > 1 && state.config.cities.find((c) => names(c).some((n) => n.includes(t)))) || null;
   }
+  // 나라 이름으로 찾기
+  const COUNTRY_ALIASES = {
+    "영국": "uk england britain greatbritain unitedkingdom 잉글랜드 스코틀랜드 유케이", "아일랜드": "ireland", "프랑스": "france 불란서", "벨기에": "belgium",
+    "네덜란드": "netherlands holland 홀란드 화란", "독일": "germany", "스위스": "switzerland swiss", "오스트리아": "austria", "이탈리아": "italy 이태리 이탈리",
+    "몰타": "malta", "스페인": "spain 에스파냐", "포르투갈": "portugal", "체코": "czech czechia 체코공화국", "헝가리": "hungary", "폴란드": "poland",
+    "슬로베니아": "slovenia", "크로아티아": "croatia", "보스니아 헤르체고비나": "bosnia 보스니아", "몬테네그로": "montenegro", "그리스": "greece 희랍",
+    "튀르키예": "turkey turkiye türkiye 터키", "덴마크": "denmark", "스웨덴": "sweden", "노르웨이": "norway", "핀란드": "finland", "에스토니아": "estonia",
+    "라트비아": "latvia", "아이슬란드": "iceland",
+  };
+  function findCountry(text) {
+    const t = squash(text).replace(/(여행지|여행|도시|나라|추천|목록|리스트)+$/, "");
+    if (!t) return null;
+    const all = [...new Set(state.config.cities.map((c) => c.country))];
+    return all.find((k) => squash(k) === t || (COUNTRY_ALIASES[k] || "").split(" ").includes(t)) || null;
+  }
+  function showCountry(name) {
+    const score = (c) => (state.rank[c.id] ? state.rank[c.id].score : -Infinity);
+    const list = state.config.cities.filter((c) => c.country === name).sort((a, b) => (score(b) === score(a) ? 0 : score(b) - score(a)));   // 순위가 있으면 뜨는 순
+    if (list.length === 1) { location.hash = `city=${list[0].id}`; return; }
+    $("#country-title").textContent = `${name}의 도시 ${list.length}곳`;
+    $("#country-cards").innerHTML = list.map((c) => cityCard(c, "", placesOf(c.id).slice(0, 2).map((p) => esc(p.name)).join(", "))).join("");
+    $("#country").hidden = false;
+    $("#country").scrollIntoView({ block: "start" });
+    $("#country-title").focus({ preventScroll: true });
+  }
   $("#hero-form").addEventListener("submit", (e) => {
     e.preventDefault();
     if (!state.config) return;
     const text = $("#hero-input").value.trim();
     if (!text) return;
     $("#hero-msg").textContent = "";
-    const exact = findCity(text, false);
+    $("#country").hidden = true;
+    const exact = findCity(text, false), land = findCountry(text);
     if (exact) location.hash = `city=${exact.id}`;
+    else if (land) showCountry(land);
     else if (matchTags(text).length) pickTaste(text);
     else {
       const c = findCity(text, true);
       if (c) location.hash = `city=${c.id}`;
-      else $("#hero-msg").textContent = "찾지 못했습니다. 도시 이름이나 오로라, 바다 같은 활동을 적어 보세요.";
+      else $("#hero-msg").textContent = "찾지 못했습니다. 도시나 나라 이름, 오로라나 바다 같은 활동을 적어 보세요.";
     }
   });
 
