@@ -81,12 +81,13 @@
   }
 
   // ---------- 내 여행 루트 ----------
-  const trip = { open: false, off: new Set(), on: new Set(), days: 8, start: "", plan: null, line: null };
-  // 고를 수 있는 도시: 저장한 도시(기본 선택)와 저장한 장소가 있는 도시
+  const trip = { open: false, off: new Set(), on: new Set(), added: [], adding: false, q: "", note: "", days: 8, start: "", plan: null, line: null };
+  // 고를 수 있는 도시: 저장한 도시(기본 선택), 저장한 장소가 있는 도시, 루트에만 추가한 도시
   function tripCities() {
     const ids = saved.filter((s) => cityById(s));
-    const extra = [...new Set(saved.filter((s) => s.includes("/")).map((s) => s.split("/")[0]))].filter((id) => cityById(id) && !ids.includes(id));
-    return { ids, extra, picked: [...ids.filter((id) => !trip.off.has(id)), ...extra.filter((id) => trip.on.has(id))] };
+    const extra = [...new Set(saved.filter((s) => s.includes("/")).map((s) => s.split("/")[0]))].filter((id) => cityById(id) && !ids.includes(id) && !trip.added.includes(id));
+    const added = trip.added.filter((id) => !ids.includes(id));
+    return { ids, extra, added, picked: [...ids.filter((id) => !trip.off.has(id)), ...extra.filter((id) => trip.on.has(id)), ...added] };
   }
   const gmapLeg = (a, b) => `https://www.google.com/maps/dir/?api=1&origin=${encodeURIComponent(`${plainName(a)}, ${a.country}`)}&destination=${encodeURIComponent(`${plainName(b)}, ${b.country}`)}&travelmode=transit`;
   function segText(s) {
@@ -108,34 +109,85 @@
       return `<li class="r-stop"><button type="button" class="r-city" data-city="${id}"><span class="shot">${cityMedia(id)}</span><span><b>${esc(plainName(c))}</b><small>${p.stay[id]}박${mine.length ? `, 저장한 곳: ${mine.join(", ")}` : ""}</small></span></button></li>` +
         (leg ? `<li class="r-leg"><p>${leg.segs.map(segText).join("<br>")}</p>${leg.hours >= 5 ? `<small>이동에 반나절쯤 씁니다</small>` : ""}<a href="${gmapLeg(c, cityById(p.order[i + 1]))}" target="_blank" rel="noopener">구글 지도에서 확인</a></li>` : "");
     }).join("");
+    const fresh = p.order.filter((id) => !saved.includes(id));
     const last = p.order[p.order.length - 1], far = p.order.length > 1;
     return `<div class="r-head"><span class="r-verdict" data-v="${p.verdict}">${VERDICT[p.verdict]}</span><p>${p.order.length}곳, ${trip.days - 1}박 ${trip.days}일${far ? `, 도시 사이 이동 모두 ${hoursText(p.hours)}` : ""}</p></div>
       ${p.dropped.length ? `<p class="r-drop"><b>${names(p.dropped)}</b> 없이 짰습니다. 모두 가려면 ${p.allDays}일 이상을 추천합니다.</p>` : p.verdict === "무리" ? `<p class="r-drop">${p.allDays}일 이상을 추천합니다.</p>` : ""}
       <ol class="r-list">${stops}</ol>
       ${far ? `<p class="note">${esc(plainName(cityById(p.order[0])))} 도착, ${esc(plainName(cityById(last)))} 출발인 다구간 항공권을 알아보면 되돌아가지 않아도 됩니다.</p>
-      <div class="acct-row"><button type="button" class="btn" data-route="map">지도에서 보기</button></div>` : ""}
+      <div class="acct-row"><button type="button" class="btn" data-route="map">지도에서 보기</button>${fresh.length ? `<button type="button" class="btn primary" data-route="save">이 루트의 도시 저장하기</button>` : ""}</div>
+      ${fresh.length ? `<p class="note small">루트가 마음에 들면 <b>${names(fresh)}</b>도 '저장한 곳'에 넣어 둘 수 있습니다.</p>` : ""}` : ""}
+      <p class="note small" id="route-note" role="status">${esc(trip.note)}</p>
       <p class="note small">이동 시간은 대략적인 값입니다. 비행기는 거리로 어림한 것이라 직항이 없거나 계절에만 다닐 수 있으니, 예약하기 전에 꼭 확인해 주세요. 한국에서 오가는 날은 빼고 계산했습니다.</p>`;
   }
   function renderRoute() {
-    const box = $("#route"), { ids, extra, picked } = tripCities();
-    if (!window.RoutePlan || ids.length + extra.length < 2) { box.innerHTML = ids.length + extra.length ? `<p class="note r-hint">도시를 하나 더 저장하면 여행 루트를 추천해 드립니다.</p>` : ""; trip.open = false; return; }
+    const box = $("#route"), { ids, extra, added, picked } = tripCities();
+    if (!window.RoutePlan) return;
     if (!trip.open) { box.innerHTML = `<button type="button" class="btn primary" data-route="open" aria-expanded="false">내 여행 루트 만들기</button>`; return; }
     const chip = (id) => `<button type="button" class="chip" data-route="pick" data-id="${id}" aria-pressed="${picked.includes(id)}">${esc(plainName(cityById(id)))}</button>`;
     box.innerHTML = `<div class="r-box"><div class="r-top"><h3>내 여행 루트</h3><button type="button" class="link" data-route="open" aria-expanded="true">접기</button></div>
-      <p class="r-label">갈 도시</p><div class="chips" role="group" aria-label="갈 도시">${[...ids, ...extra].map(chip).join("")}</div>
+      <p class="r-label">갈 도시</p><div class="chips" role="group" aria-label="갈 도시">${[...ids, ...extra].map(chip).join("")}${added.map((id) => `<button type="button" class="chip r-added" data-route="remove" data-id="${id}" aria-label="${esc(plainName(cityById(id)))} 빼기">${esc(plainName(cityById(id)))}<span aria-hidden="true">×</span></button>`).join("")}<button type="button" class="chip r-plus" data-route="adding" aria-expanded="${trip.adding}">+ 도시 추가</button></div>
+      ${trip.adding ? `<div class="r-add"><input id="route-q" type="text" value="${esc(trip.q)}" placeholder="도시나 나라 이름" aria-label="추가할 도시 검색" autocomplete="off"><div id="route-found" class="chips">${addList()}</div></div>` : ""}
       ${extra.length ? `<p class="note small">저장한 장소가 있는 도시(${extra.map((id) => esc(plainName(cityById(id)))).join(", ")})도 눌러서 넣을 수 있습니다.</p>` : ""}
       <div class="r-opts"><label>현지에서 보내는 날<select id="route-days">${Array.from({ length: 28 }, (_, i) => i + 3).map((d) => `<option value="${d}"${d === trip.days ? " selected" : ""}>${d}일</option>`).join("")}</select></label>
       <label>시작 도시<select id="route-start"><option value="">자동으로 추천</option>${picked.map((id) => `<option value="${id}"${id === trip.start ? " selected" : ""}>${esc(plainName(cityById(id)))}</option>`).join("")}</select></label></div>
       <div id="route-result" aria-live="polite">${routeResult()}</div></div>`;
   }
+  // 추가할 수 있는 도시: 이름, 나라로 찾기
+  function addable() {
+    const { ids, extra, added } = tripCities(), have = [...ids, ...extra, ...added], t = squash(trip.q), land = findCountry(trip.q);
+    return state.config.cities.filter((c) => !have.includes(c.id) && (!t || squash(plainName(c)).includes(t) || squash(c.country).includes(t) || c.country === land))
+      .sort((a, b) => plainName(a).localeCompare(plainName(b), "ko"));
+  }
+  const addList = () => addable().map((c) => `<button type="button" class="chip" data-route="add" data-id="${c.id}">${esc(plainName(c))}</button>`).join("") || `<p class="note small">추가할 수 있는 도시가 없습니다. 다른 이름으로 찾아 보세요.</p>`;
+  function addCity(id) {
+    trip.added.push(id);
+    trip.q = "";
+    const list = $("#route-found"), top = list ? list.scrollTop : 0;
+    renderRoute();
+    if ($("#route-found")) $("#route-found").scrollTop = top;
+  }
+  document.addEventListener("input", (e) => {
+    if (e.target.id !== "route-q") return;
+    trip.q = e.target.value;
+    $("#route-found").innerHTML = addList();
+  });
+  document.addEventListener("keydown", (e) => {
+    if (e.target.id !== "route-q" || e.key !== "Enter" || e.isComposing) return;
+    e.preventDefault();
+    const first = trip.q.trim() && addable()[0];
+    if (first) { addCity(first.id); $("#route-q").focus({ preventScroll: true }); }
+  });
   function routeAction(b) {
     const what = b.dataset.route;
-    if (what === "open") { trip.open = !trip.open; renderRoute(); const x = $("#route [data-route=open]"); if (x) x.focus({ preventScroll: true }); }
+    trip.note = "";
+    if (what === "open") { trip.open = !trip.open; trip.adding = trip.open && tripCities().picked.length < 2; trip.q = ""; renderRoute(); const x = $("#route [data-route=open]"); if (x) x.focus({ preventScroll: true }); }
     else if (what === "pick") {
       const id = b.dataset.id, { ids, picked } = tripCities(), was = picked.includes(id);
       if (ids.includes(id)) { if (was) trip.off.add(id); else trip.off.delete(id); } else if (was) trip.on.delete(id); else trip.on.add(id);
       renderRoute();
       const x = $(`#route [data-id="${id}"]`);
+      if (x) x.focus({ preventScroll: true });
+    } else if (what === "adding") {
+      trip.adding = !trip.adding;
+      trip.q = "";
+      renderRoute();
+      $("#route .r-plus").focus({ preventScroll: true });
+    } else if (what === "add") { addCity(b.dataset.id); $("#route .r-plus").focus({ preventScroll: true }); }
+    else if (what === "remove") {
+      trip.added = trip.added.filter((id) => id !== b.dataset.id);
+      renderRoute();
+      $("#route .r-plus").focus({ preventScroll: true });
+    } else if (what === "save") {
+      const fresh = trip.plan ? trip.plan.order.filter((id) => !saved.includes(id)) : [];
+      for (const id of fresh) {
+        trip.off.delete(id);
+        toggleSave(id);
+      }
+      trip.added = trip.added.filter((id) => !saved.includes(id));
+      trip.note = `${fresh.map((id) => plainName(cityById(id))).join(", ")} 저장했습니다. 아래 '저장한 곳'에서 볼 수 있습니다.`;
+      renderRoute();
+      const x = $("#route [data-route=map]");
       if (x) x.focus({ preventScroll: true });
     } else if (what === "map") drawRoute();
     else if (what === "clear") clearRoute();
