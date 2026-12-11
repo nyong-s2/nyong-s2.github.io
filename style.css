@@ -67,6 +67,19 @@ select, .line-form input { min-height: 46px; border: 1px solid #C3CAC0; border-r
 .r-verdict[data-v="일부"], .r-verdict[data-v="무리"] { background: #F4DEDA; }
 .r-drop { margin-top: 10px; font-size: 15px; }
 .r-list { list-style: none; margin: 16px 0; padding: 0; max-width: 620px; }
+.r-stop { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; align-items: center; gap: 4px; background: var(--paper); border-radius: 16px; }
+.r-move { display: grid; }
+.r-move button { width: 40px; height: 36px; border: 0; background: none; border-radius: 10px; font-size: 17px; line-height: 1; }
+.r-move button:hover:not(:disabled) { background: #E6EAE1; }
+.r-move button:disabled { opacity: .25; cursor: default; }
+.r-grip { width: 44px; height: 64px; cursor: grab; touch-action: none; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; background: linear-gradient(var(--muted), var(--muted)) center 24px / 20px 2px no-repeat, linear-gradient(var(--muted), var(--muted)) center 31px / 20px 2px no-repeat, linear-gradient(var(--muted), var(--muted)) center 38px / 20px 2px no-repeat; }
+.r-list.dragging { user-select: none; -webkit-user-select: none; }
+.r-list.dragging .r-leg { display: none; }
+.r-list.dragging .r-city { height: 80px; overflow: hidden; pointer-events: none; }
+.r-list.dragging .r-stop { transition: transform .15s; }
+.r-list.dragging .held { position: relative; z-index: 2; transition: none; box-shadow: 0 6px 20px rgba(38, 61, 53, .22); }
+.r-list.dragging .held .r-grip { cursor: grabbing; }
+@media (prefers-reduced-motion: reduce) { .r-list.dragging .r-stop { transition: none; } }
 .r-city { width: 100%; display: grid; grid-template-columns: 64px 1fr; gap: 14px; align-items: center; text-align: left; border: 0; background: none; padding: 4px 0; }
 .r-city .shot { width: 64px; height: 64px; aspect-ratio: auto; border-radius: 14px; }
 .r-city b { display: block; font-size: 17px; }

@@ -86,15 +86,15 @@
   }
 
   const nightsOf = (id) => NIGHTS[id] || [1, 2];
-  function measure(ids, legs, start) {
-    const r = bestOrder(ids, legs, start);
+  function measure(ids, legs, start, fixed) {
+    const r = fixed ? { order: fixed, hours: fixed.slice(1).reduce((s, id, i) => s + legs[`${fixed[i]}>${id}`].hours, 0) } : bestOrder(ids, legs, start);
     const travel = r.order.slice(1).reduce((s, id, i) => s + (legs[`${r.order[i]}>${id}`].hours >= LONG ? 0.5 : 0), 0);
     const sum = (k) => ids.reduce((s, id) => s + nightsOf(id)[k], 0);
     return { ...r, need: Math.ceil(sum(0) + travel), comfy: Math.ceil(sum(1) + travel) };
   }
 
-  // ids: 도시, days: 현지에서 보내는 날, start: 시작 도시(없으면 자동)
-  function plan(ids, days, start, config) {
+  // ids: 도시, days: 현지에서 보내는 날, start: 시작 도시(없으면 자동), mine: 직접 바꾼 순서(추천한 도시들과 같을 때만 씀)
+  function plan(ids, days, start, config, mine) {
     const legs = makeLegs(ids, config), nights = days - 1;
     const all = measure(ids, legs, start);
     let keep = [...ids], now = all;
@@ -110,6 +110,9 @@
       keep = keep.filter((x) => x !== pick.id);
       now = pick.m;
     }
+    const best = now;
+    const custom = !!mine && mine.length === best.order.length && mine.every((id) => best.order.includes(id)) && mine.some((id, i) => id !== best.order[i]);
+    if (custom) now = measure(mine, legs, "", mine);
     const stay = Object.fromEntries(now.order.map((id) => [id, nightsOf(id)[0]]));
     let left = nights - now.order.reduce((s, id) => s + stay[id], 0);
     for (const limit of [(id) => nightsOf(id)[1], () => Infinity]) {
@@ -121,8 +124,8 @@
       }
     }
     return {
-      order: now.order, stay, dropped, allDays: all.need + 1, hours: now.hours,
-      verdict: now.need > nights ? "무리" : dropped.length ? "일부" : nights >= all.comfy ? "여유" : "빠듯",
+      order: now.order, stay, dropped, allDays: Math.max(all.need, now.need) + 1, hours: now.hours, custom, extra: now.hours - best.hours,
+      verdict: now.need > nights ? "무리" : dropped.length ? "일부" : nights >= Math.max(all.comfy, now.comfy) ? "여유" : "빠듯",
       legs: now.order.slice(1).map((id, i) => legs[`${now.order[i]}>${id}`]),
     };
   }

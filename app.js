@@ -81,7 +81,7 @@
   }
 
   // ---------- 내 여행 루트 ----------
-  const trip = { open: false, off: new Set(), on: new Set(), added: [], adding: false, q: "", note: "", days: 8, start: "", plan: null, line: null };
+  const trip = { open: false, off: new Set(), on: new Set(), added: [], adding: false, q: "", note: "", days: 8, start: "", order: null, plan: null, line: null };
   // 고를 수 있는 도시: 저장한 도시(기본 선택), 저장한 장소가 있는 도시, 루트에만 추가한 도시
   function tripCities() {
     const ids = saved.filter((s) => cityById(s));
@@ -96,23 +96,26 @@
     return `${esc(from)} → ${esc(to)} ${esc(s.mode)} ${hoursText(s.hours)}`;
   }
   const VERDICT = { "여유": "여유 있어요", "빠듯": "빠듯하지만 갈 수 있어요", "일부": "모두 가기는 어려워요", "무리": "날이 너무 짧아요" };
+  const gap = (h) => Math.abs(h) < 1 / 12 ? "이동 시간은 추천 순서와 비슷합니다." : `추천 순서보다 이동이 ${hoursText(Math.abs(h))} ${h > 0 ? "더 걸립니다." : "짧습니다."}`;
   function routeResult() {
     const { picked } = tripCities();
     trip.plan = null;
     if (trip.line) clearRoute();
     if (picked.length < 2) return `<p class="note">도시를 2곳 이상 골라 주세요.</p>`;
     if (picked.length > RoutePlan.MAX) return `<p class="note">한 번에 ${RoutePlan.MAX}곳까지 계산할 수 있습니다. 몇 곳을 빼 주세요.</p>`;
-    const p = trip.plan = RoutePlan.plan(picked, trip.days, picked.includes(trip.start) ? trip.start : "", state.config);
+    const p = trip.plan = RoutePlan.plan(picked, trip.days, picked.includes(trip.start) ? trip.start : "", state.config, trip.order);
+    if (!p.custom) trip.order = null;   // 도시가 바뀌면 다시 추천 순서로
     const names = (ids) => ids.map((id) => esc(plainName(cityById(id)))).join(", ");
     const stops = p.order.map((id, i) => {
       const c = cityById(id), mine = saved.filter((s) => s.startsWith(`${id}/`)).map((s) => esc(s.slice(id.length + 1))), leg = p.legs[i];
-      return `<li class="r-stop"><button type="button" class="r-city" data-city="${id}"><span class="shot">${cityMedia(id)}</span><span><b>${esc(plainName(c))}</b><small>${p.stay[id]}박${mine.length ? `, 저장한 곳: ${mine.join(", ")}` : ""}</small></span></button></li>` +
+      return `<li class="r-stop" data-stop="${id}"><button type="button" class="r-city" data-city="${id}"><span class="shot">${cityMedia(id)}</span><span><b>${esc(plainName(c))}</b><small>${p.stay[id]}박${mine.length ? `, 저장한 곳: ${mine.join(", ")}` : ""}</small></span></button>${p.order.length > 1 ? `<span class="r-move"><button type="button" data-route="up" data-id="${id}" aria-label="${esc(plainName(c))} 앞으로 옮기기"${i ? "" : " disabled"}>↑</button><button type="button" data-route="down" data-id="${id}" aria-label="${esc(plainName(c))} 뒤로 옮기기"${leg ? "" : " disabled"}>↓</button></span><span class="r-grip" title="끌어서 순서 바꾸기" aria-hidden="true"></span>` : ""}</li>` +
         (leg ? `<li class="r-leg"><p>${leg.segs.map(segText).join("<br>")}</p>${leg.hours >= 5 ? `<small>이동에 반나절쯤 씁니다</small>` : ""}<a href="${gmapLeg(c, cityById(p.order[i + 1]))}" target="_blank" rel="noopener">구글 지도에서 확인</a></li>` : "");
     }).join("");
     const fresh = p.order.filter((id) => !saved.includes(id));
     const last = p.order[p.order.length - 1], far = p.order.length > 1;
     return `<div class="r-head"><span class="r-verdict" data-v="${p.verdict}">${VERDICT[p.verdict]}</span><p>${p.order.length}곳, ${trip.days - 1}박 ${trip.days}일${far ? `, 도시 사이 이동 모두 ${hoursText(p.hours)}` : ""}</p></div>
       ${p.dropped.length ? `<p class="r-drop"><b>${names(p.dropped)}</b> 없이 짰습니다. 모두 가려면 ${p.allDays}일 이상을 추천합니다.</p>` : p.verdict === "무리" ? `<p class="r-drop">${p.allDays}일 이상을 추천합니다.</p>` : ""}
+      ${p.custom ? `<p class="r-drop">직접 바꾼 순서입니다. ${gap(p.extra)} <button type="button" class="link" data-route="reset">추천 순서로 되돌리기</button></p>` : far ? `<p class="note small r-tipline">오른쪽 손잡이를 끌거나 화살표를 눌러 순서를 바꿀 수 있습니다.</p>` : ""}
       <ol class="r-list">${stops}</ol>
       ${far ? `<p class="note">${esc(plainName(cityById(p.order[0])))} 도착, ${esc(plainName(cityById(last)))} 출발인 다구간 항공권을 알아보면 되돌아가지 않아도 됩니다.</p>
       <div class="acct-row"><button type="button" class="btn" data-route="map">지도에서 보기</button>${fresh.length ? `<button type="button" class="btn primary" data-route="save">이 루트의 도시 저장하기</button>` : ""}</div>
@@ -123,6 +126,7 @@
   function renderRoute() {
     const box = $("#route"), { ids, extra, added, picked } = tripCities();
     if (!window.RoutePlan) return;
+    const result = trip.open ? routeResult() : "";
     if (!trip.open) { box.innerHTML = `<button type="button" class="btn primary" data-route="open" aria-expanded="false">내 여행 루트 만들기</button>`; return; }
     const chip = (id) => `<button type="button" class="chip" data-route="pick" data-id="${id}" aria-pressed="${picked.includes(id)}">${esc(plainName(cityById(id)))}</button>`;
     box.innerHTML = `<div class="r-box"><div class="r-top"><h3>내 여행 루트</h3><button type="button" class="link" data-route="open" aria-expanded="true">접기</button></div>
@@ -130,8 +134,8 @@
       ${trip.adding ? `<div class="r-add"><input id="route-q" type="text" value="${esc(trip.q)}" placeholder="도시나 나라 이름" aria-label="추가할 도시 검색" autocomplete="off"><div id="route-found" class="chips">${addList()}</div></div>` : ""}
       ${extra.length ? `<p class="note small">저장한 장소가 있는 도시(${extra.map((id) => esc(plainName(cityById(id)))).join(", ")})도 눌러서 넣을 수 있습니다.</p>` : ""}
       <div class="r-opts"><label>현지에서 보내는 날<select id="route-days">${Array.from({ length: 28 }, (_, i) => i + 3).map((d) => `<option value="${d}"${d === trip.days ? " selected" : ""}>${d}일</option>`).join("")}</select></label>
-      <label>시작 도시<select id="route-start"><option value="">자동으로 추천</option>${picked.map((id) => `<option value="${id}"${id === trip.start ? " selected" : ""}>${esc(plainName(cityById(id)))}</option>`).join("")}</select></label></div>
-      <div id="route-result" aria-live="polite">${routeResult()}</div></div>`;
+      <label>시작 도시<select id="route-start">${trip.order ? `<option value="custom" selected>직접 바꾼 순서</option>` : ""}<option value="">자동으로 추천</option>${picked.map((id) => `<option value="${id}"${id === trip.start && !trip.order ? " selected" : ""}>${esc(plainName(cityById(id)))}</option>`).join("")}</select></label></div>
+      <div id="route-result" aria-live="polite">${result}</div></div>`;
   }
   // 추가할 수 있는 도시: 이름, 나라로 찾기
   function addable() {
@@ -168,6 +172,14 @@
       renderRoute();
       const x = $(`#route [data-id="${id}"]`);
       if (x) x.focus({ preventScroll: true });
+    } else if (what === "up" || what === "down") {
+      const id = b.dataset.id, to = trip.plan.order.indexOf(id) + (what === "up" ? -1 : 1);
+      moveCity(id, to);
+      const x = $(`#route [data-route="${what}"][data-id="${id}"]:not(:disabled)`) || $(`#route .r-move [data-id="${id}"]:not(:disabled)`);
+      if (x) x.focus({ preventScroll: true });
+    } else if (what === "reset") {
+      trip.order = null;
+      renderRoute();
     } else if (what === "adding") {
       trip.adding = !trip.adding;
       trip.q = "";
@@ -194,9 +206,67 @@
   }
   document.addEventListener("change", (e) => {
     if (e.target.id === "route-days") trip.days = +e.target.value;
-    else if (e.target.id === "route-start") trip.start = e.target.value;
-    else return;
-    $("#route-result").innerHTML = routeResult();
+    else if (e.target.id === "route-start") {
+      if (e.target.value === "custom") return;
+      trip.start = e.target.value;
+      trip.order = null;
+    } else return;
+    const id = e.target.id;
+    renderRoute();
+    $(`#${id}`).focus({ preventScroll: true });
+  });
+  // 손잡이를 끌어 순서 바꾸기
+  function moveCity(id, to) {
+    const order = trip.plan.order.filter((x) => x !== id);
+    order.splice(to, 0, id);
+    trip.order = order;
+    trip.note = "";
+    renderRoute();
+  }
+  document.addEventListener("pointerdown", (e) => {
+    const grip = e.target.closest && e.target.closest(".r-grip");
+    if (!grip || e.button || !trip.plan) return;
+    e.preventDefault();
+    const li = grip.closest(".r-stop"), ol = li.parentNode, root = document.documentElement, stops = [...ol.querySelectorAll(".r-stop")], from = stops.indexOf(li);
+    const jump = (dy) => window.scrollBy({ top: dy, behavior: "instant" });
+    let y = e.clientY, to = from, going = true;
+    root.style.overflowAnchor = "none";
+    const before = li.getBoundingClientRect().top;
+    ol.classList.add("dragging");   // 이동 안내를 접어 도시만 보이게
+    li.classList.add("held");
+    jump(li.getBoundingClientRect().top - before);   // 접혀도 손가락 아래에 있게
+    const tops = stops.map((s) => s.getBoundingClientRect().top + scrollY), step = stops.length > 1 ? tops[1] - tops[0] : 0;
+    const grab = y - before;
+    try { grip.setPointerCapture(e.pointerId); } catch { /* 없어도 됨 */ }
+    const place = () => {
+      const top = Math.min(Math.max(y - grab + scrollY, tops[0]), tops[tops.length - 1]);
+      to = Math.round((top - tops[0]) / step);
+      stops.forEach((s, i) => { s.style.transform = s === li ? `translateY(${top - tops[from]}px)` : i > from && i <= to ? `translateY(${-step}px)` : i < from && i >= to ? `translateY(${step}px)` : ""; });
+    };
+    const tick = () => {   // 화면 끝에 가까우면 저절로 넘김
+      if (!going) return;
+      const dy = y < 130 ? -8 : y > innerHeight - 80 ? 8 : 0, mine = li.getBoundingClientRect().top;
+      if (dy && (dy < 0 ? to > 0 && mine < 180 : to < stops.length - 1)) { jump(dy); place(); }
+      requestAnimationFrame(tick);
+    };
+    const move = (ev) => { if (ev.pointerId === e.pointerId) { y = ev.clientY; place(); } };
+    const end = (ev) => {
+      if (ev.pointerId !== undefined && ev.pointerId !== e.pointerId) return;
+      if (ev.type === "keydown" && ev.key !== "Escape") return;
+      going = false;
+      for (const t of ["pointerup", "pointercancel", "keydown"]) document.removeEventListener(t, end);
+      document.removeEventListener("pointermove", move);
+      const at = li.getBoundingClientRect().top;
+      if (ev.type === "pointerup" && to !== from && trip.plan) moveCity(li.dataset.stop, to);
+      else renderRoute();
+      const now = $(`#route [data-stop="${li.dataset.stop}"]`);
+      if (now) jump(now.getBoundingClientRect().top - at);   // 놓은 자리 그대로 보이게
+      root.style.overflowAnchor = "";
+    };
+    document.addEventListener("pointermove", move);
+    for (const t of ["pointerup", "pointercancel", "keydown"]) document.addEventListener(t, end);
+    place();
+    requestAnimationFrame(tick);
   });
   function clearRoute() {
     if (trip.line) { map.removeLayer(trip.line); trip.line = null; }
