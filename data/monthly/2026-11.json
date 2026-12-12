@@ -6,7 +6,7 @@
     "youtube": "2026-12-09T06:06:29+09:00",
     "naver_datalab": "2026-12-12T19:57:11+09:00"
   },
-  "built_at": "2026-12-12T20:06:49+09:00",
+  "built_at": "2026-12-12T20:13:26+09:00",
   "ranking_available": true,
   "ranking_note": null,
   "compare_months": [
@@ -21,6 +21,10 @@
   "min_prev_avg": {
     "youtube": 20,
     "naver_datalab": 2.0
+  },
+  "reliable_prev_avg": {
+    "youtube": 20,
+    "naver_datalab": 5.0
   },
   "units": {
     "youtube": "그 달에 올라온, 제목에 도시 이름이 들어간 한국어 여행 영상 수(많은 도시는 받은 기간으로 한 달 치를 추정)",
@@ -90,7 +94,8 @@
         "blog_posts": 80,
         "blog_posts_after_month": 0
       },
-      "rank": 1
+      "low_data": true,
+      "rank": null
     },
     {
       "id": "prague",
@@ -154,7 +159,8 @@
         "blog_posts": 30,
         "blog_posts_after_month": 30
       },
-      "rank": 2
+      "low_data": false,
+      "rank": 1
     },
     {
       "id": "london",
@@ -218,7 +224,8 @@
         "blog_posts": 30,
         "blog_posts_after_month": 30
       },
-      "rank": 3
+      "low_data": false,
+      "rank": 2
     },
     {
       "id": "paris",
@@ -282,7 +289,8 @@
         "blog_posts": 30,
         "blog_posts_after_month": 30
       },
-      "rank": 4
+      "low_data": false,
+      "rank": 3
     },
     {
       "id": "iceland",
@@ -346,7 +354,8 @@
         "blog_posts": 30,
         "blog_posts_after_month": 30
       },
-      "rank": 5
+      "low_data": false,
+      "rank": 4
     },
     {
       "id": "amsterdam",
@@ -410,7 +419,8 @@
         "blog_posts": 30,
         "blog_posts_after_month": 30
       },
-      "rank": 6
+      "low_data": false,
+      "rank": 5
     },
     {
       "id": "tromso",
@@ -475,7 +485,8 @@
         "blog_posts": 80,
         "blog_posts_after_month": 0
       },
-      "rank": 7
+      "low_data": false,
+      "rank": 6
     },
     {
       "id": "rome",
@@ -539,7 +550,8 @@
         "blog_posts": 30,
         "blog_posts_after_month": 30
       },
-      "rank": 8
+      "low_data": false,
+      "rank": 7
     },
     {
       "id": "barcelona",
@@ -603,7 +615,8 @@
         "blog_posts": 30,
         "blog_posts_after_month": 30
       },
-      "rank": 9
+      "low_data": false,
+      "rank": 8
     },
     {
       "id": "istanbul",
@@ -667,7 +680,8 @@
         "blog_posts": 30,
         "blog_posts_after_month": 30
       },
-      "rank": 10
+      "low_data": false,
+      "rank": 9
     },
     {
       "id": "lisbon",
@@ -731,7 +745,8 @@
         "blog_posts": 30,
         "blog_posts_after_month": 30
       },
-      "rank": 11
+      "low_data": false,
+      "rank": 10
     },
     {
       "id": "vienna",
@@ -795,7 +810,8 @@
         "blog_posts": 30,
         "blog_posts_after_month": 30
       },
-      "rank": 12
+      "low_data": false,
+      "rank": 11
     },
     {
       "id": "venice",
@@ -859,7 +875,8 @@
         "blog_posts": 30,
         "blog_posts_after_month": 30
       },
-      "rank": 13
+      "low_data": false,
+      "rank": 12
     },
     {
       "id": "nice",
@@ -923,7 +940,8 @@
         "blog_posts": 30,
         "blog_posts_after_month": 30
       },
-      "rank": 14
+      "low_data": false,
+      "rank": 13
     },
     {
       "id": "malta",
@@ -987,7 +1005,8 @@
         "blog_posts": 80,
         "blog_posts_after_month": 0
       },
-      "rank": 15
+      "low_data": false,
+      "rank": 14
     },
     {
       "id": "munich",
@@ -1028,7 +1047,8 @@
       },
       "activities": [],
       "activity_materials": null,
-      "rank": 16
+      "low_data": false,
+      "rank": 15
     },
     {
       "id": "madrid",
@@ -1069,7 +1089,8 @@
       },
       "activities": [],
       "activity_materials": null,
-      "rank": 17
+      "low_data": false,
+      "rank": 16
     },
     {
       "id": "florence",
@@ -1110,7 +1131,8 @@
       },
       "activities": [],
       "activity_materials": null,
-      "rank": 18
+      "low_data": false,
+      "rank": 17
     },
     {
       "id": "budapest",
@@ -1151,7 +1173,8 @@
       },
       "activities": [],
       "activity_materials": null,
-      "rank": 19
+      "low_data": false,
+      "rank": 18
     },
     {
       "id": "salzburg",
@@ -1192,7 +1215,8 @@
       },
       "activities": [],
       "activity_materials": null,
-      "rank": 20
+      "low_data": false,
+      "rank": 19
     },
     {
       "id": "milan",
@@ -1233,7 +1257,8 @@
       },
       "activities": [],
       "activity_materials": null,
-      "rank": 21
+      "low_data": false,
+      "rank": 20
     },
     {
       "id": "brussels",
@@ -1275,7 +1300,8 @@
       },
       "activities": [],
       "activity_materials": null,
-      "rank": 22
+      "low_data": false,
+      "rank": 21
     },
     {
       "id": "athens",
@@ -1316,7 +1342,8 @@
       },
       "activities": [],
       "activity_materials": null,
-      "rank": 23
+      "low_data": false,
+      "rank": 22
     },
     {
       "id": "berlin",
@@ -1357,7 +1384,8 @@
       },
       "activities": [],
       "activity_materials": null,
-      "rank": 24
+      "low_data": false,
+      "rank": 23
     },
     {
       "id": "copenhagen",
@@ -1398,7 +1426,8 @@
       },
       "activities": [],
       "activity_materials": null,
-      "rank": 25
+      "low_data": false,
+      "rank": 24
     },
     {
       "id": "dublin",
@@ -1440,7 +1469,8 @@
       },
       "activities": [],
       "activity_materials": null,
-      "rank": 26
+      "low_data": false,
+      "rank": 25
     },
     {
       "id": "porto",
@@ -1481,7 +1511,8 @@
       },
       "activities": [],
       "activity_materials": null,
-      "rank": 27
+      "low_data": false,
+      "rank": 26
     },
     {
       "id": "malaga",
@@ -1523,7 +1554,8 @@
       },
       "activities": [],
       "activity_materials": null,
-      "rank": 28
+      "low_data": false,
+      "rank": 27
     },
     {
       "id": "granada",
@@ -1564,7 +1596,8 @@
       },
       "activities": [],
       "activity_materials": null,
-      "rank": 29
+      "low_data": false,
+      "rank": 28
     },
     {
       "id": "seville",
@@ -1605,7 +1638,8 @@
       },
       "activities": [],
       "activity_materials": null,
-      "rank": 30
+      "low_data": false,
+      "rank": 29
     },
     {
       "id": "stockholm",
@@ -1647,7 +1681,8 @@
       },
       "activities": [],
       "activity_materials": null,
-      "rank": 31
+      "low_data": false,
+      "rank": 30
     },
     {
       "id": "interlaken",
@@ -1689,7 +1724,8 @@
       },
       "activities": [],
       "activity_materials": null,
-      "rank": 32
+      "low_data": false,
+      "rank": 31
     },
     {
       "id": "naples",
@@ -1730,7 +1766,8 @@
       },
       "activities": [],
       "activity_materials": null,
-      "rank": 33
+      "low_data": false,
+      "rank": 32
     },
     {
       "id": "santorini",
@@ -1771,7 +1808,8 @@
       },
       "activities": [],
       "activity_materials": null,
-      "rank": 34
+      "low_data": false,
+      "rank": 33
     },
     {
       "id": "edinburgh",
@@ -1813,7 +1851,8 @@
       },
       "activities": [],
       "activity_materials": null,
-      "rank": 35
+      "low_data": false,
+      "rank": 34
     },
     {
       "id": "helsinki",
@@ -1854,7 +1893,8 @@
       },
       "activities": [],
       "activity_materials": null,
-      "rank": 36
+      "low_data": false,
+      "rank": 35
     },
     {
       "id": "warsaw",
@@ -1896,7 +1936,8 @@
       },
       "activities": [],
       "activity_materials": null,
-      "rank": 37
+      "low_data": false,
+      "rank": 36
     },
     {
       "id": "oslo",
@@ -1938,7 +1979,8 @@
       },
       "activities": [],
       "activity_materials": null,
-      "rank": 38
+      "low_data": false,
+      "rank": 37
     },
     {
       "id": "hallstatt",
@@ -1980,7 +2022,8 @@
       },
       "activities": [],
       "activity_materials": null,
-      "rank": 39
+      "low_data": false,
+      "rank": 38
     },
     {
       "id": "liverpool",
@@ -2022,7 +2065,8 @@
       },
       "activities": [],
       "activity_materials": null,
-      "rank": 40
+      "low_data": true,
+      "rank": null
     },
     {
       "id": "zurich",
@@ -2064,7 +2108,8 @@
       },
       "activities": [],
       "activity_materials": null,
-      "rank": 41
+      "low_data": false,
+      "rank": 39
     },
     {
       "id": "lucerne",
@@ -2106,7 +2151,8 @@
       },
       "activities": [],
       "activity_materials": null,
-      "rank": 42
+      "low_data": false,
+      "rank": 40
     },
     {
       "id": "krakow",
@@ -2148,7 +2194,8 @@
       },
       "activities": [],
       "activity_materials": null,
-      "rank": 43
+      "low_data": false,
+      "rank": 41
     },
     {
       "id": "dubrovnik",
@@ -2190,7 +2237,8 @@
       },
       "activities": [],
       "activity_materials": null,
-      "rank": 44
+      "low_data": false,
+      "rank": 42
     },
     {
       "id": "bath",
@@ -2232,7 +2280,8 @@
       },
       "activities": [],
       "activity_materials": null,
-      "rank": 45
+      "low_data": true,
+      "rank": null
     },
     {
       "id": "zagreb",
@@ -2274,7 +2323,8 @@
       },
       "activities": [],
       "activity_materials": null,
-      "rank": 46
+      "low_data": false,
+      "rank": 43
     },
     {
       "id": "lyon",
@@ -2316,7 +2366,8 @@
       },
       "activities": [],
       "activity_materials": null,
-      "rank": 47
+      "low_data": false,
+      "rank": 44
     },
     {
       "id": "tallinn",
@@ -2358,7 +2409,8 @@
       },
       "activities": [],
       "activity_materials": null,
-      "rank": 48
+      "low_data": true,
+      "rank": null
     },
     {
       "id": "strasbourg",
@@ -2400,7 +2452,8 @@
       },
       "activities": [],
       "activity_materials": null,
-      "rank": 49
+      "low_data": false,
+      "rank": 45
     },
     {
       "id": "bergen",
@@ -2442,7 +2495,8 @@
       },
       "activities": [],
       "activity_materials": null,
-      "rank": 50
+      "low_data": true,
+      "rank": null
     },
     {
       "id": "heidelberg",
@@ -2484,7 +2538,8 @@
       },
       "activities": [],
       "activity_materials": null,
-      "rank": 51
+      "low_data": true,
+      "rank": null
     },
     {
       "id": "split",
@@ -2526,7 +2581,8 @@
       },
       "activities": [],
       "activity_materials": null,
-      "rank": 52
+      "low_data": true,
+      "rank": null
     }
   ],
   "excluded": [

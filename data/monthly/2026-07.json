@@ -6,7 +6,7 @@
     "youtube": "2026-12-12T19:57:45+09:00",
     "naver_datalab": "2026-12-12T19:57:11+09:00"
   },
-  "built_at": "2026-12-12T19:57:45+09:00",
+  "built_at": "2026-12-12T20:13:25+09:00",
   "ranking_available": false,
   "ranking_note": "비교할 이전 3개월 데이터가 없어 순위를 만들지 않았습니다(원래 숫자만 기록).",
   "compare_months": [
@@ -21,6 +21,10 @@
   "min_prev_avg": {
     "youtube": 20,
     "naver_datalab": 2.0
+  },
+  "reliable_prev_avg": {
+    "youtube": 20,
+    "naver_datalab": 5.0
   },
   "units": {
     "youtube": "그 달에 올라온, 제목에 도시 이름이 들어간 한국어 여행 영상 수(많은 도시는 받은 기간으로 한 달 치를 추정)",

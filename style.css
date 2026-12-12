@@ -172,6 +172,8 @@ h1 { font: italic 500 clamp(44px, 9vw, 84px)/1.05 var(--title); letter-spacing: 
 .row { flex: 1; min-width: 0; display: grid; grid-template-columns: 36px 1fr auto; gap: 8px; align-items: center; padding: 12px 4px; min-height: 60px; background: none; border: 0; text-align: left; }
 .row:hover { background: #F1EFE6; }
 .row .no { font-weight: 700; }
+.low-tag { display: inline-block; margin-left: 4px; padding: 1px 8px; border-radius: 10px; background: var(--mist); color: var(--muted); font-size: 12px; font-weight: 600; }
+.low-note { margin-top: 12px; }
 .row b { font-size: 17px; }
 .row small { color: var(--muted); font-size: 14px; }
 .row .acts { display: block; }

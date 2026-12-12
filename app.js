@@ -333,12 +333,13 @@
       $("#trend-cards").innerHTML = `<p class="note">${esc(d ? d.ranking_note : "아직 데이터가 없습니다.")}</p>`;
       return;
     }
-    $("#trend-cards").innerHTML = `<div class="rail" tabindex="0" role="group" aria-label="상위 도시">${d.ranking.slice(0, 8).map((r) =>
+    $("#trend-cards").innerHTML = `<div class="rail" tabindex="0" role="group" aria-label="상위 도시">${d.ranking.filter((r) => !r.low_data).slice(0, 8).map((r) =>
       cityCard(r, `${r.rank}위 ${pct(r.score)}`, [country(r), actText(r)].filter(Boolean).join("<br>"))).join("")}</div>`;
     const ex = d.excluded || [];
     $("#rank-all").innerHTML = `<ol class="rows">${d.ranking.map((r) => `<li><button type="button" class="row" data-city="${r.id}">
-      <span class="no">${r.rank}</span><span><b>${esc(plainName(r))}</b> <small>${country(r)}</small>${actText(r) ? `<small class="acts">${actText(r)}</small>` : ""}</span>
+      <span class="no">${r.rank || "–"}</span><span><b>${esc(plainName(r))}</b> <small>${country(r)}</small>${r.low_data ? ` <small class="low-tag">자료 적음</small>` : ""}${actText(r) ? `<small class="acts">${actText(r)}</small>` : ""}</span>
       <span class="pct">${pct(r.score)}</span></button>${heart(r)}</li>`).join("")}</ol>` +
+      (d.ranking.some((r) => r.low_data) ? `<p class="note small low-note">'자료 적음'은 검색량이 적어 조금만 변해도 크게 오르내리는 도시입니다. 순위 번호 없이 참고로만 보여 드립니다.</p>` : "") +
       (ex.length ? `<details class="more"><summary>순위에서 제외된 도시 ${ex.length}곳</summary><ul>${ex.map((e) => `<li>${esc(e.name_ko)}: ${esc(e.reason)}</li>`).join("")}</ul></details>` : "");
   }
 
@@ -448,7 +449,7 @@
   }
 
   function trendText(r) {
-    if (r) return `최근 언급 ${r.score >= 0 ? "증가" : "감소"} ${pct(r.score)} (${r.rank}위)`;
+    if (r) return `최근 언급 ${r.score >= 0 ? "증가" : "감소"} ${pct(r.score)} (${r.rank ? `${r.rank}위` : "자료 적어 참고"})`;
     return state.data && state.data.ranking_available ? "순위 제외(데이터 부족)" : "순위 준비 중";
   }
 
@@ -751,14 +752,14 @@
       const blocks = Object.entries(r.sources || {}).map(([k, s]) => sourceHTML(c.id, k, s)).join("");
       const used = Object.entries(r.sources || {}).filter(([, s]) => s.used).map(([k]) => k);
       const w = used.reduce((a, k) => a + d.weights[k], 0);
-      const how = r.rank ? `종합 증가율 ${pct(r.score)}: ${used.map((k) => `${SOURCES[k].label} ${Math.round((d.weights[k] / w) * 100)}%`).join(", ")} 비중으로 계산했습니다.` : `순위에서 제외: ${esc(r.reason)}`;
+      const how = r.score !== undefined ? `종합 증가율 ${pct(r.score)}: ${used.map((k) => `${SOURCES[k].label} ${Math.round((d.weights[k] / w) * 100)}%`).join(", ")} 비중으로 계산했습니다.` : `순위에서 제외: ${esc(r.reason)}`;
       const charts = `<div class="charts">${Object.entries(r.sources || {}).map(([k, s]) => chartHTML(c, k, s)).join("")}</div>`;
       const more = `<details class="more"><summary>자세한 숫자와 계산 방법</summary>${blocks}<p class="note">${how}</p></details>
         <p class="note small">언급량과 조회수는 관심의 방향을 보는 지표로, 실제 예약 수요와 다를 수 있습니다.</p>`;
-      if (!r.rank) return `<div class="sum"><div><h3>아직 순위를 매기기 어려워요</h3><p>이번 달과 비교할 자료가 적어 순위에서 뺐습니다.</p></div></div>${charts}${more}`;
+      if (r.score === undefined) return `<div class="sum"><div><h3>아직 순위를 매기기 어려워요</h3><p>이번 달과 비교할 자료가 적어 순위에서 뺐습니다.</p></div></div>${charts}${more}`;
       const p = Math.round(r.score * 100);
       const says = p === 0 ? "이전과 비슷해요" : `${Math.abs(p)}% ${p > 0 ? "늘었어요" : "줄었어요"}`;
-      return `<div class="sum"><p class="sum-no">${pct(r.score)}</p><div><h3>${esc(plainName(c))}에 대한 관심이 ${says}</h3><p>${monthName(d.month)}을 이전 3개월 평균과 비교했습니다. 순위에 든 ${d.ranking.length}곳 중 <b>${r.rank}위</b>입니다.</p></div></div>${charts}${more}`;
+      return `<div class="sum"><p class="sum-no">${pct(r.score)}</p><div><h3>${esc(plainName(c))}에 대한 관심이 ${says}</h3><p>${monthName(d.month)}을 이전 3개월 평균과 비교했습니다. ${r.rank ? `순위에 든 ${d.ranking.filter((x) => x.rank).length}곳 중 <b>${r.rank}위</b>입니다.` : "검색량이 적어 조금만 변해도 크게 오르내리므로, 순위 번호 없이 참고로만 보여 드립니다."}</p></div></div>${charts}${more}`;
     },
     acts: (c) => actsHTML(c),
     courses: (c) => coursesHTML(c, state.course) + `<p class="note small">코스는 미리 골라 둔 것이고 걸리는 시간은 대략적인 값입니다. 운영 시간과 교통편은 방문 전에 확인해 주세요.</p>`,
@@ -795,7 +796,7 @@
     const r = state.rank[id];
     const tabs = [["acts", "할 것"], ["courses", "추천 코스"], ["near", "근교·주변"], ["trend", "관심도"]];
     main.innerHTML = `<div class="d-hero">${cityMedia(id)}<div class="d-top">${heart(c)}<button type="button" class="heart" data-close aria-label="닫기">${icon('<path d="m6 6 12 12M18 6 6 18"/>')}</button></div>
-      <div><p class="d-country">${esc(c.country)}</p><h2 id="detail-title"><span lang="en">${esc(c.name_en.replace(/\s*\(.*\)/, ""))}</span></h2><p>${[esc(plainName(c)), r ? `뜨는 도시 ${r.rank}위 ${pct(r.score)}` : ""].filter(Boolean).join(", ")}</p></div></div>
+      <div><p class="d-country">${esc(c.country)}</p><h2 id="detail-title"><span lang="en">${esc(c.name_en.replace(/\s*\(.*\)/, ""))}</span></h2><p>${[esc(plainName(c)), r ? (r.rank ? `뜨는 도시 ${r.rank}위 ${pct(r.score)}` : `관심도 ${pct(r.score)} (자료 적어 참고)`) : ""].filter(Boolean).join(", ")}</p></div></div>
       <div class="tabs" role="tablist">${tabs.map(([k, l]) => `<button type="button" role="tab" id="tab-${k}" data-tab="${k}" aria-controls="panel" aria-selected="${k === tab}" tabindex="${k === tab ? 0 : -1}">${l}</button>`).join("")}</div>
       <div class="panel" id="panel" role="tabpanel" aria-labelledby="tab-${tab}">${panels[tab](c)}</div>`;
     if (state.detail !== id) main.scrollTop = 0;
