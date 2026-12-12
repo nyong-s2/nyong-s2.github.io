@@ -1,36 +1,36 @@
 {
-  "generated_at": "2026-12-11T11:29:35+09:00",
-  "latest_ranking_month": null,
+  "generated_at": "2026-12-12T20:06:51+09:00",
+  "latest_ranking_month": "2026-11",
   "months": [
     {
       "month": "2026-07",
       "label": "2026년 7월",
       "ranking_available": false,
-      "collected_at": "2026-12-11T06:01:52+09:00"
+      "collected_at": "2026-12-12T19:57:45+09:00"
     },
     {
       "month": "2026-08",
       "label": "2026년 8월",
       "ranking_available": false,
-      "collected_at": "2026-12-11T06:01:52+09:00"
+      "collected_at": "2026-12-12T19:57:19+09:00"
     },
     {
       "month": "2026-09",
       "label": "2026년 9월",
       "ranking_available": false,
-      "collected_at": "2026-12-11T06:01:52+09:00"
+      "collected_at": "2026-12-12T19:57:11+09:00"
     },
     {
       "month": "2026-10",
       "label": "2026년 10월",
-      "ranking_available": false,
-      "collected_at": "2026-12-11T06:01:52+09:00"
+      "ranking_available": true,
+      "collected_at": "2026-12-12T19:57:11+09:00"
     },
     {
       "month": "2026-11",
       "label": "2026년 11월",
-      "ranking_available": false,
-      "collected_at": "2026-12-11T06:01:52+09:00"
+      "ranking_available": true,
+      "collected_at": "2026-12-12T19:57:11+09:00"
     }
   ]
 }
