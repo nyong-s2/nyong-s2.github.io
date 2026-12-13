@@ -355,6 +355,7 @@
       <span class="no">${r.rank || "–"}</span><span><b>${esc(plainName(r))}</b> <small>${country(r)}</small>${r.low_data ? ` <small class="low-tag">자료 적음</small>` : ""}${actText(r) ? `<small class="acts">${actText(r)}</small>` : ""}</span>
       <span class="pct">${pct(r.score)}</span></button>${heart(r)}</li>`).join("")}</ol>` +
       (d.ranking.some((r) => r.low_data) ? `<p class="note small low-note">'자료 적음'은 검색량이 적어 조금만 변해도 크게 오르내리는 도시입니다. 순위 번호 없이 참고로만 보여 드립니다.</p>` : "") +
+      ((d.pending || []).length ? `<p class="note small">새로 추가해 자료를 모으는 도시 ${d.pending.length}곳(${d.pending.map((x) => esc(x.name_ko)).join(", ")})은 자료가 다 모이면 순위에 들어갑니다.</p>` : "") +
       (ex.length ? `<details class="more"><summary>순위에서 제외된 도시 ${ex.length}곳</summary><ul>${ex.map((e) => `<li>${esc(e.name_ko)}: ${esc(e.reason)}</li>`).join("")}</ul></details>` : "");
   }
 
@@ -463,9 +464,10 @@
     return { ok, far: list.filter((x) => x.pair && !can(x)), unknown: list.filter((x) => !x.pair) };
   }
 
-  function trendText(r) {
+  const isPending = (c) => !!c && ((state.data || {}).pending || []).some((x) => x.id === c.id);
+  function trendText(r, c) {
     if (r) return `최근 언급 ${r.score >= 0 ? "증가" : "감소"} ${pct(r.score)} (${r.rank ? `${r.rank}위` : "자료 적어 참고"})`;
-    return state.data && state.data.ranking_available ? "순위 제외(데이터 부족)" : "순위 준비 중";
+    return state.data && state.data.ranking_available && !isPending(c) ? "순위 제외(데이터 부족)" : "순위 준비 중";
   }
 
   function nearbyHTML(city, skip = []) {
@@ -474,7 +476,7 @@
     if (!ok.length && !far.length && !unknown.length) return `<p class="note">${km}km 안에 목록의 다른 도시가 없습니다.</p>`;
     let html = ok.length
       ? `<ul class="near">${ok.map(({ c, r, pair }) => `<li><button type="button" data-city="${c.id}"><span class="thumb">${cityMedia(c.id)}</span>
-          <span><b>${esc(plainName(c))}</b><small>${esc(pair.mode)} ${hoursText(pair.hours)}</small><small>${trendText(r)}</small>${actText(r) ? `<small>주요 활동: ${actText(r)}</small>` : ""}</span></button></li>`).join("")}</ul>`
+          <span><b>${esc(plainName(c))}</b><small>${esc(pair.mode)} ${hoursText(pair.hours)}</small><small>${trendText(r, c)}</small>${actText(r) ? `<small>주요 활동: ${actText(r)}</small>` : ""}</span></button></li>`).join("")}</ul>`
       : `<p class="note">${skip.length ? "위의 근교 말고는 " : ""}${maxH}시간 안에 갈 수 있는 도시가 표에 없습니다.</p>`;
     if (far.length) html += `<p class="note">${maxH}시간 넘게 걸림: ${far.map(({ c, pair }) => `${esc(plainName(c))} (${hoursText(pair.hours)})`).join(", ")}</p>`;
     if (unknown.length) html += `<p class="note">이동 시간 정보 없음: ${unknown.map(({ c }) => esc(plainName(c))).join(", ")}</p>`;
@@ -541,7 +543,7 @@
     near.observe($("#map-canvas"));
     for (const c of state.config.cities) {
       markers[c.id] = L.marker([c.lat, c.lon], { icon: pin("#263D35"), title: plainName(c), alt: plainName(c) }).addTo(map).bindPopup(() =>
-        `<b>${esc(plainName(c))}</b><br>${esc(trendText(state.rank[c.id]))}<button type="button" data-city="${c.id}">자세히 보기</button><button type="button" data-base="${c.id}">여기서 갈 곳 찾기</button>`);
+        `<b>${esc(plainName(c))}</b><br>${esc(trendText(state.rank[c.id], c))}<button type="button" data-city="${c.id}">자세히 보기</button><button type="button" data-base="${c.id}">여기서 갈 곳 찾기</button>`);
     }
   }
 
@@ -767,6 +769,7 @@
       const d = state.data;
       if (!d || !d.ranking_available) return `<p class="note">${esc(d ? d.ranking_note : "아직 데이터가 없습니다.")}</p>`;
       const r = state.rank[c.id] || (d.excluded || []).find((x) => x.id === c.id);
+      if (!r && isPending(c)) return `<div class="sum"><div><h3>새로 추가한 도시예요</h3><p>지난 몇 달 치 자료를 모으는 중입니다. 다 모이면 순위에 들어갑니다.</p></div></div>`;
       if (!r) return `<p class="note">이 도시의 데이터가 없습니다.</p>`;
       const blocks = Object.entries(r.sources || {}).map(([k, s]) => sourceHTML(c.id, k, s)).join("");
       const used = Object.entries(r.sources || {}).filter(([, s]) => s.used).map(([k]) => k);
