@@ -75,9 +75,24 @@
       const id = s.split("/")[0], name = s.slice(id.length + 1), c = cityById(id), p = c && (placesOf(id).find((x) => x.name === name) || tripsOf(id).find((x) => x.name === name));
       return p ? savedCard(c, p) + (state.related === s ? relatedHTML(c, p) : "") : "";
     }).join("");
-    $("#saved-cards").innerHTML = cs.length || ps
+    const clear = trip.cleared ? `<p class="clear-row" role="status">저장한 곳 ${trip.cleared.length}개를 지웠습니다. <button type="button" class="link" data-clear-saved="undo">되돌리기</button></p>`
+      : !saved.length ? "" : trip.clearAsk ? `<p class="clear-row" role="status">저장한 곳 ${saved.length}개를 모두 지울까요? <button type="button" class="link" data-clear-saved="yes">모두 지우기</button><button type="button" class="link" data-clear-saved="no">취소</button></p>`
+      : `<p class="clear-row"><button type="button" class="link" data-clear-saved="ask">전체 지우기</button></p>`;
+    $("#saved-cards").innerHTML = clear + (cs.length || ps
       ? (cs.length ? `<div class="grid">${cs.map((c) => cityCard(c, "", country(c))).join("")}</div>` : "") + (ps ? `<div class="places wide">${ps}</div>` : "")
-      : `<p class="note">마음에 드는 도시나 장소의 하트를 누르면 여기에 모입니다.</p>`;
+      : `<p class="note">마음에 드는 도시나 장소의 하트를 누르면 여기에 모입니다.</p>`);
+  }
+  // 저장한 곳 전체 지우기 (한 번 더 묻고, 지운 뒤에도 잠깐 되돌릴 수 있게)
+  function clearSaved(step) {
+    const list = step === "undo" ? trip.cleared || [] : step === "yes" ? [...saved] : null;
+    trip.clearAsk = step === "ask";
+    trip.cleared = step === "yes" ? list : null;
+    for (const id of list || []) {
+      if (saved.includes(id) !== (step === "undo")) toggleSave(id);   // 계정에도 하나씩 반영됨
+    }
+    renderSaved();
+    const x = $(`#saved-cards [data-clear-saved]`);
+    if (x) x.focus({ preventScroll: true });
   }
 
   // ---------- 내 여행 루트 ----------
@@ -576,7 +591,11 @@
   const cityInfo = (id) => ((state.places || {}).cities || {})[id] || { places: [], trips: [], courses: [] };
   const tripsOf = (id) => cityInfo(id).trips || [];
   const WEB = icon('<circle cx="12" cy="12" r="8.500"/><path d="M3.500 12h17M12 3.500c5 5.500 5 11.500 0 17-5-5.500-5-11.500 0-17Z"/>');
-  const placesOf = (id) => [...(((state.places || {}).cities || {})[id] || { places: [] }).places].sort((a, b) => said(b) - said(a));
+  // 시기가 정해진 곳(크리스마스 마켓 등): 지금 달이 아니면 목록 아래로
+  const THIS_MONTH = new Date().getMonth() + 1;
+  const offSeason = (p) => !!(p.season && p.season.months && !p.season.months.includes(THIS_MONTH));
+  const placesOf = (id) => [...(((state.places || {}).cities || {})[id] || { places: [] }).places].sort((a, b) => offSeason(a) - offSeason(b) || said(b) - said(a));
+  const whenTag = (p) => (p.season ? `<p class="when${offSeason(p) ? " off" : ""}">${offSeason(p) ? "지금은 시기 아님 · " : ""}${esc(p.season.label)}</p>` : "");
   const mapQuery = (c, p) => (p.how ? p.name : `${plainName(c)} ${p.name}`);   // 근교는 도시 이름 없이 찾아야 정확
   const mapLink = (c, p) => `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(mapQuery(c, p))}`;
   const outLinks = (c, p) => `<span class="out">${p.site ? `<a href="${esc(p.site)}" target="_blank" rel="noopener" aria-label="${esc(p.name)} 공식 홈페이지">${WEB}홈페이지</a>` : ""}<a href="${mapLink(c, p)}" target="_blank" rel="noopener" aria-label="${esc(p.name)} 구글 지도에서 보기">${PIN}지도</a></span>`;
@@ -587,7 +606,7 @@
     const key = esc(`${c.id}/${p.name}`);
     return `<article class="place"><div class="shot">${shotOf(c, p)}${badge ? `<span class="badge">${badge}</span>` : ""}
       <button type="button" class="heart" data-save="${key}" aria-pressed="${saved.includes(`${c.id}/${p.name}`)}" aria-label="${esc(p.name)} 저장">${HEART}</button></div>
-      <div class="txt"><h4>${esc(p.name)}</h4><p>${withCity ? `${esc(plainName(c))}, ` : ""}${esc(p.desc)}</p>
+      <div class="txt"><h4>${esc(p.name)}</h4>${whenTag(p)}<p>${withCity ? `${esc(plainName(c))}, ` : ""}${esc(p.desc)}</p>
       <p class="said">${p.how ? esc(p.how) : said(p) ? `${said(p)}건 언급` : ""}</p>${outLinks(c, p)}</div></article>`;
   }
 
@@ -619,7 +638,7 @@
     const limit = Math.max(4, all.length - 4);   // 네 곳은 '추천 여행지' 몫으로 남김
     for (const k of catsOf(c)) {
       if (groups.length >= 4 || shown.size >= limit) break;
-      const list = all.filter((p) => p.cats.includes(k)), pick = list.filter((p) => said(p) && !shown.has(p)).slice(0, Math.min(2, limit - shown.size));
+      const list = all.filter((p) => p.cats.includes(k)), pick = list.filter((p) => said(p) && !shown.has(p) && !offSeason(p)).slice(0, Math.min(2, limit - shown.size));
       if (!pick.length) continue;
       pick.forEach((p) => shown.add(p));
       groups.push({ k, pick, more: list.length > pick.length });
@@ -643,7 +662,7 @@
     const { rest } = popular(c), liked = likedCats();
     const fit = (p) => p.cats.reduce((a, k) => a + (liked[k] || 0), 0);
     const fresh = rest.filter((p) => !saved.includes(`${c.id}/${p.name}`));   // 이미 저장한 곳은 빼고
-    const pick = (fresh.length ? fresh : rest).sort((a, b) => fit(b) - fit(a) || said(b) - said(a)).slice(0, 6);
+    const pick = (fresh.length ? fresh : rest).sort((a, b) => offSeason(a) - offSeason(b) || fit(b) - fit(a) || said(b) - said(a)).slice(0, 6);
     if (!pick.length) return "";
     const likes = Object.keys(liked).filter((k) => pick.some((p) => p.cats.includes(k))).sort((a, b) => liked[b] - liked[a]).slice(0, 2);
     const why = likes.length ? `저장하신 장소와 비슷한 ${likes.map((k) => `'${state.places.categories[k]}'`).join(", ")} 장소를 먼저 골랐어요` : `${esc(plainName(c))}에서 함께 들르기 좋은 곳`;
@@ -912,7 +931,9 @@
     const el = (attr) => e.target.closest(`[data-${attr}]`);
     let b;
     if (e.target.id === "detail" || el("close")) closeDetail();
+    else if ((b = el("clear-saved"))) clearSaved(b.dataset.clearSaved);
     else if ((b = el("save"))) {
+      if (trip.cleared || trip.clearAsk) { trip.cleared = null; trip.clearAsk = false; }
       toggleSave(b.dataset.save);
       const next = $("#panel .next");   // 추천 여행지도 바로 갱신 (추천 칸 안에서 누르면 카드가 움직이지 않게 그대로 둠)
       if (next && state.detail && !next.contains(b)) next.outerHTML = moreHTML(cityById(state.detail));
