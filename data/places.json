@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T20:30:27+09:00",
+  "generated_at": "2026-12-13T19:12:56+09:00",
   "categories": {
     "view": "명소·전망",
     "art": "문화·예술",
@@ -235,7 +235,7 @@
           "photo": "tower-of-london",
           "desc": "왕관 보석을 보관한 900년 된 성채",
           "season": null,
-          "site": null,
+          "site": "https://www.hrp.org.uk/tower-of-london/",
           "youtube": 1,
           "blog": 1
         },
@@ -247,7 +247,7 @@
           "photo": "st-paul-s-cathedral",
           "desc": "돔 꼭대기 갤러리에 오르는 성당",
           "season": null,
-          "site": null,
+          "site": "https://www.stpauls.co.uk/",
           "youtube": 3,
           "blog": 4
         },
@@ -272,7 +272,7 @@
           "photo": "royal-observatory-greenwich",
           "desc": "본초 자오선을 밟아 보는 언덕 위 천문대",
           "season": null,
-          "site": null,
+          "site": "https://www.rmg.co.uk/royal-observatory/",
           "youtube": 2,
           "blog": 1
         }
@@ -443,7 +443,7 @@
           "photo": "oxford-university-museum-of-natural-history",
           "desc": "도도새 표본과 공룡 뼈가 있는 유리 지붕 박물관",
           "season": null,
-          "site": null,
+          "site": "https://www.oum.ox.ac.uk/",
           "youtube": 1,
           "blog": 1
         },
@@ -455,7 +455,7 @@
           "photo": "pitt-rivers-museum",
           "desc": "세계 곳곳의 물건을 빼곡히 모은 박물관",
           "season": null,
-          "site": null,
+          "site": "https://www.prm.ox.ac.uk/",
           "youtube": 0,
           "blog": 0
         },
@@ -492,7 +492,7 @@
           "photo": "new-college-oxford",
           "desc": "해리 포터 불의 잔에 나온 회랑과 정원",
           "season": null,
-          "site": null,
+          "site": "https://www.new.ox.ac.uk/",
           "youtube": 0,
           "blog": 2
         },
@@ -504,7 +504,7 @@
           "photo": "university-of-oxford-botanic-garden",
           "desc": "영국에서 가장 오래된 식물원",
           "season": null,
-          "site": null,
+          "site": "https://www.botanic-garden.ox.ac.uk/",
           "youtube": 0,
           "blog": 0
         }
@@ -669,7 +669,7 @@
           "photo": "holburne-museum",
           "desc": "브리저튼에도 나온 정원 속 미술관",
           "season": null,
-          "site": null,
+          "site": "https://www.holburne.org/",
           "youtube": 0,
           "blog": 0
         },
@@ -706,7 +706,7 @@
           "photo": "prior-park-landscape-garden",
           "desc": "팔라디오 양식 다리가 있는 언덕 정원",
           "season": null,
-          "site": null,
+          "site": "https://www.nationaltrust.org.uk/prior-park-landscape-garden",
           "youtube": 0,
           "blog": 1
         },
@@ -877,7 +877,7 @@
           "photo": "museum-of-liverpool",
           "desc": "항구 도시의 역사와 비틀스 이야기를 담은 무료 박물관",
           "season": null,
-          "site": null,
+          "site": "https://www.liverpoolmuseums.org.uk/museum-of-liverpool",
           "youtube": 0,
           "blog": 3
         },
@@ -889,7 +889,7 @@
           "photo": "tate-liverpool",
           "desc": "앨버트 독 창고에 자리한 현대미술관",
           "season": null,
-          "site": null,
+          "site": "https://www.tate.org.uk/visit/tate-liverpool",
           "youtube": 0,
           "blog": 1
         },
@@ -913,7 +913,7 @@
           "photo": "everton-f-c",
           "desc": "2025년 새로 문을 연 홈구장에서 보는 에버턴 경기",
           "season": null,
-          "site": null,
+          "site": "https://www.evertonfc.com/",
           "youtube": 0,
           "blog": 2
         },
@@ -926,7 +926,7 @@
           "photo": "world-museum",
           "desc": "수족관과 천체 투영관이 있는 무료 박물관",
           "season": null,
-          "site": null,
+          "site": "https://www.liverpoolmuseums.org.uk/wml/",
           "youtube": 0,
           "blog": 0
         },
@@ -1109,7 +1109,7 @@
           "photo": "holyrood-palace",
           "desc": "로열 마일 끝에 있는 영국 왕실 궁전",
           "season": null,
-          "site": null,
+          "site": "https://www.rct.uk/visit/palace-of-holyroodhouse",
           "youtube": 0,
           "blog": 3
         },
@@ -1147,7 +1147,7 @@
           "photo": "hmy-britannia",
           "desc": "여왕이 타던 요트를 둘러보는 배",
           "season": null,
-          "site": null,
+          "site": "https://www.royalyachtbritannia.co.uk/",
           "youtube": 0,
           "blog": 0
         },
@@ -1159,7 +1159,7 @@
           "photo": "scottish-national-gallery",
           "desc": "공원 옆 무료 미술관",
           "season": null,
-          "site": null,
+          "site": "https://www.nationalgalleries.org/visit/scottish-national-gallery",
           "youtube": 0,
           "blog": 0
         },
@@ -1352,7 +1352,7 @@
           "photo": "st-patrick-s-cathedral-dublin",
           "desc": "걸리버 여행기 작가가 사제였던 성당",
           "season": null,
-          "site": null,
+          "site": "https://www.stpatrickscathedral.ie/",
           "youtube": 0,
           "blog": 3
         },
@@ -1365,7 +1365,7 @@
           "photo": "dublin-castle",
           "desc": "700년 동안 권력의 중심이었던 성",
           "season": null,
-          "site": null,
+          "site": "https://dublincastle.ie/",
           "youtube": 0,
           "blog": 2
         },
@@ -1378,7 +1378,7 @@
           "photo": "old-jameson-distillery",
           "desc": "아이리시 위스키 시음 투어",
           "season": null,
-          "site": null,
+          "site": "https://www.jamesonwhiskey.com/ie/tours/",
           "youtube": 0,
           "blog": 0
         },
@@ -1391,7 +1391,7 @@
           "photo": "kilmainham-gaol",
           "desc": "독립 운동가들이 갇혔던 감옥 박물관",
           "season": null,
-          "site": null,
+          "site": "https://kilmainhamgaolmuseum.ie/",
           "youtube": 0,
           "blog": 0
         },
@@ -1403,7 +1403,7 @@
           "photo": "st-stephen-s-green",
           "desc": "오리 연못이 있는 도심 공원",
           "season": null,
-          "site": null,
+          "site": "https://ststephensgreenpark.ie",
           "youtube": 0,
           "blog": 2
         },
@@ -1416,7 +1416,7 @@
           "photo": "national-museum-of-ireland-archaeology",
           "desc": "습지에서 나온 미라와 황금 장신구",
           "season": null,
-          "site": null,
+          "site": "https://www.museum.ie/en/intro/archaeology-and-ethnography-museum.aspx",
           "youtube": 1,
           "blog": 0
         }
@@ -1640,7 +1640,7 @@
           "photo": "sainte-chapelle",
           "desc": "사방이 스테인드글라스인 성당",
           "season": null,
-          "site": null,
+          "site": "https://www.sainte-chapelle.fr/en/",
           "youtube": 1,
           "blog": 2
         },
@@ -1664,7 +1664,7 @@
           "photo": "tour-montparnasse",
           "desc": "에펠탑이 함께 보이는 전망대",
           "season": null,
-          "site": null,
+          "site": "https://www.tourmontparnasse56.com",
           "youtube": 0,
           "blog": 0
         },
@@ -1677,7 +1677,7 @@
           "photo": "musee-rodin",
           "desc": "생각하는 사람이 있는 정원 미술관",
           "season": null,
-          "site": null,
+          "site": "https://www.musee-rodin.fr",
           "youtube": 0,
           "blog": 0
         }
@@ -1864,7 +1864,7 @@
           "photo": "musee-des-beaux-arts-de-lyon",
           "desc": "옛 수도원에 자리한 큰 미술관",
           "season": null,
-          "site": null,
+          "site": "https://www.mba-lyon.fr/",
           "youtube": 0,
           "blog": 3
         },
@@ -1877,7 +1877,7 @@
           "photo": "institut-lumiere",
           "desc": "영화를 처음 만든 뤼미에르 형제의 집",
           "season": null,
-          "site": null,
+          "site": "https://www.institut-lumiere.org/",
           "youtube": 0,
           "blog": 1
         },
@@ -1890,7 +1890,7 @@
           "photo": "musee-des-confluences",
           "desc": "두 강이 만나는 곳의 미래형 과학 박물관",
           "season": null,
-          "site": null,
+          "site": "https://www.museedesconfluences.fr",
           "youtube": 0,
           "blog": 1
         },
@@ -1914,11 +1914,29 @@
             "view"
           ],
           "photo": "ancient-theatre-of-fourviere",
-          "desc": "2천 년 전 원형 극장, 여름엔 공연장",
+          "desc": "언덕에 남은 2천 년 전 로마 원형 극장",
           "season": null,
           "site": null,
           "youtube": 0,
           "blog": 2
+        },
+        {
+          "name": "푸르비에르의 밤",
+          "cats": [
+            "music"
+          ],
+          "photo": "nuits-de-fourviere",
+          "desc": "로마 극장에서 열리는 여름 공연 축제",
+          "season": {
+            "label": "6~7월",
+            "months": [
+              6,
+              7
+            ]
+          },
+          "site": null,
+          "youtube": 0,
+          "blog": 0
         },
         {
           "name": "손강 산책로",
@@ -1977,7 +1995,8 @@
         "nature": 5,
         "kid": 1,
         "art": 11,
-        "film": 1
+        "film": 1,
+        "music": 0
       }
     },
     "strasbourg": {
@@ -2516,7 +2535,7 @@
           "photo": "royal-museums-of-fine-arts-of-belgium",
           "desc": "브뤼헐의 그림을 모은 미술관",
           "season": null,
-          "site": null,
+          "site": "https://www.fine-arts-museum.be",
           "youtube": 1,
           "blog": 7
         },
@@ -2529,7 +2548,7 @@
           "photo": "musical-instruments-museum-brussels",
           "desc": "아르누보 건물 속 악기 전시",
           "season": null,
-          "site": null,
+          "site": "https://mim.be",
           "youtube": 0,
           "blog": 1
         },
@@ -2554,7 +2573,7 @@
           "photo": "parc-du-cinquantenaire",
           "desc": "개선문이 있는 공원과 박물관",
           "season": null,
-          "site": null,
+          "site": "https://cinquantenaire.brussels/en/",
           "youtube": 0,
           "blog": 0
         },
@@ -2725,7 +2744,7 @@
           "photo": "groeningemuseum",
           "desc": "얀 반 에이크의 그림이 있는 미술관",
           "season": null,
-          "site": null,
+          "site": "https://www.museabrugge.be/bezoek-onze-musea/onze-musea-en-monumenten/groeningemuseum",
           "youtube": 0,
           "blog": 0
         },
@@ -2737,7 +2756,7 @@
           "photo": "church-of-our-lady-bruges",
           "desc": "미켈란젤로의 성모자상이 있는 교회",
           "season": null,
-          "site": null,
+          "site": "https://www.museabrugge.be",
           "youtube": 0,
           "blog": 2
         },
@@ -2968,7 +2987,7 @@
           "photo": "heineken-experience",
           "desc": "옛 양조장에서 하는 맥주 체험",
           "season": null,
-          "site": null,
+          "site": "https://www.heinekenexperience.com/",
           "youtube": 0,
           "blog": 6
         },
@@ -2993,7 +3012,7 @@
           "photo": "stedelijk-museum-amsterdam",
           "desc": "욕조 모양 건물의 현대미술관",
           "season": null,
-          "site": null,
+          "site": "https://www.stedelijk.nl/",
           "youtube": 1,
           "blog": 0
         },
@@ -3006,7 +3025,7 @@
           "photo": "albert-cuyp-market",
           "desc": "스트룹와플을 맛보는 거리 시장",
           "season": null,
-          "site": null,
+          "site": "https://www.albertcuypmarkt.nl",
           "youtube": 0,
           "blog": 0
         },
@@ -3018,7 +3037,7 @@
           "photo": "nemo-museum",
           "desc": "배 모양 건물의 체험 과학관",
           "season": null,
-          "site": null,
+          "site": "https://www.nemosciencemuseum.nl/",
           "youtube": 1,
           "blog": 0
         }
@@ -3210,7 +3229,7 @@
           "photo": "berlin-wall-memorial",
           "desc": "감시탑과 장벽이 남은 기념 공간",
           "season": null,
-          "site": null,
+          "site": "https://www.berliner-mauer-gedenkstaette.de/en",
           "youtube": 2,
           "blog": 0
         },
@@ -3222,7 +3241,7 @@
           "photo": "charlottenburg-palace",
           "desc": "바로크 정원이 있는 궁전",
           "season": null,
-          "site": null,
+          "site": "https://www.spsg.de/schloesser-gaerten/objekt/schloss-charlottenburg-altes-schloss/",
           "youtube": 0,
           "blog": 0
         },
@@ -3234,7 +3253,7 @@
           "photo": "fernsehturm-berlin",
           "desc": "368m 높이의 전망 탑",
           "season": null,
-          "site": null,
+          "site": "https://tv-turm.de/en/",
           "youtube": 1,
           "blog": 1
         },
@@ -3247,7 +3266,7 @@
           "photo": "tempelhofer-feld",
           "desc": "옛 공항 활주로를 달리는 공원",
           "season": null,
-          "site": null,
+          "site": "https://gruen-berlin.de/tempelhofer-feld",
           "youtube": 0,
           "blog": 1
         },
@@ -3450,7 +3469,7 @@
           "photo": "munich-residenz",
           "desc": "바이에른 왕가의 궁전 박물관",
           "season": null,
-          "site": null,
+          "site": "https://www.residenz-muenchen.de//englisch/tourist/index.htm",
           "youtube": 2,
           "blog": 9
         },
@@ -3462,7 +3481,7 @@
           "photo": "alte-pinakothek",
           "desc": "뒤러와 루벤스의 명작",
           "season": null,
-          "site": null,
+          "site": "https://www.pinakothek.de/en/visit/alte-pinakothek",
           "youtube": 3,
           "blog": 1
         },
@@ -3475,7 +3494,7 @@
           "photo": "deutsches-museum",
           "desc": "세계 최대 규모의 과학기술 박물관",
           "season": null,
-          "site": null,
+          "site": "https://www.deutsches-museum.de/en/",
           "youtube": 0,
           "blog": 0
         },
@@ -3488,7 +3507,7 @@
           "photo": "olympiapark-munich",
           "desc": "전망 탑과 지붕 등반 투어",
           "season": null,
-          "site": null,
+          "site": "https://www.olympiapark.de/",
           "youtube": 1,
           "blog": 0
         },
@@ -3696,7 +3715,7 @@
           "photo": "heidelberg-university",
           "desc": "독일에서 가장 오래된 대학",
           "season": null,
-          "site": null,
+          "site": "https://www.uni-heidelberg.de/en",
           "youtube": 0,
           "blog": 2
         },
@@ -3886,7 +3905,7 @@
           "photo": "swiss-national-museum",
           "desc": "성처럼 생긴 스위스 역사 박물관",
           "season": null,
-          "site": null,
+          "site": "https://www.landesmuseum.ch",
           "youtube": 0,
           "blog": 1
         },
@@ -3898,7 +3917,7 @@
           "photo": "kunsthaus-zurich",
           "desc": "뭉크와 자코메티의 작품",
           "season": null,
-          "site": null,
+          "site": "https://www.kunsthaus.ch/",
           "youtube": 2,
           "blog": 0
         },
@@ -3936,7 +3955,7 @@
           "photo": "fifa-museum",
           "desc": "월드컵 트로피를 보는 축구 박물관",
           "season": null,
-          "site": null,
+          "site": "https://www.fifamuseum.com/",
           "youtube": 0,
           "blog": 0
         },
@@ -4042,11 +4061,35 @@
             "do"
           ],
           "photo": "pilatus-mountain",
-          "desc": "가파른 톱니 열차(여름)와 케이블카",
+          "desc": "케이블카로 오르는 루체른의 전망 산",
           "season": null,
           "site": "https://www.pilatus.ch/fr/",
           "youtube": 1,
           "blog": 12
+        },
+        {
+          "name": "필라투스 톱니 열차",
+          "cats": [
+            "do",
+            "view"
+          ],
+          "photo": "pilatus-railway",
+          "desc": "세계에서 가장 가파른 톱니 열차로 오르는 길",
+          "season": {
+            "label": "5~11월",
+            "months": [
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ]
+          },
+          "site": null,
+          "youtube": 0,
+          "blog": 0
         },
         {
           "name": "빈사의 사자상",
@@ -4117,7 +4160,7 @@
           "photo": "jesuit-church-lucerne",
           "desc": "강가의 하얀 바로크 교회",
           "season": null,
-          "site": null,
+          "site": "https://jesuitenkirche-luzern.ch",
           "youtube": 0,
           "blog": 1
         },
@@ -4129,7 +4172,7 @@
           "photo": "rosengart-collection-museum",
           "desc": "피카소와 클레의 작품",
           "season": null,
-          "site": null,
+          "site": "https://www.rosengart.ch",
           "youtube": 0,
           "blog": 1
         },
@@ -4351,7 +4394,7 @@
               11
             ]
           },
-          "site": null,
+          "site": "https://www.truemmelbachfaelle.ch/",
           "youtube": 0,
           "blog": 0
         },
@@ -4376,7 +4419,7 @@
           "photo": "mannlichen",
           "desc": "로열 워크로 오르는 전망 산책길",
           "season": null,
-          "site": null,
+          "site": "https://www.maennlichen.ch/de/",
           "youtube": 0,
           "blog": 1
         }
@@ -4547,7 +4590,7 @@
           "photo": "hofburg",
           "desc": "시시 박물관이 있는 황실 궁전",
           "season": null,
-          "site": null,
+          "site": "https://www.hofburg-wien.at/",
           "youtube": 10,
           "blog": 7
         },
@@ -4559,7 +4602,7 @@
           "photo": "albertina",
           "desc": "모네부터 피카소까지 걸린 미술관",
           "season": null,
-          "site": null,
+          "site": "https://www.albertina.at/",
           "youtube": 0,
           "blog": 2
         },
@@ -4572,7 +4615,7 @@
           "photo": "hundertwasserhaus",
           "desc": "구불구불한 알록달록 집",
           "season": null,
-          "site": null,
+          "site": "https://www.hundertwasser-haus.info/en/",
           "youtube": 1,
           "blog": 1
         },
@@ -4582,11 +4625,31 @@
             "view"
           ],
           "photo": "vienna-city-hall",
-          "desc": "겨울엔 아이스링크가 서는 광장",
+          "desc": "첨탑이 솟은 네오고딕 시청과 앞 광장",
           "season": null,
           "site": null,
           "youtube": 2,
           "blog": 1
+        },
+        {
+          "name": "빈 시청 아이스링크",
+          "cats": [
+            "do",
+            "kid"
+          ],
+          "photo": "rathausplatz-vienna",
+          "desc": "시청 앞 광장과 공원 길을 스케이트로 도는 겨울 링크",
+          "season": {
+            "label": "1~3월",
+            "months": [
+              1,
+              2,
+              3
+            ]
+          },
+          "site": null,
+          "youtube": 0,
+          "blog": 0
         },
         {
           "name": "그린칭 호이리게",
@@ -4789,7 +4852,7 @@
           "photo": "salzburg-cathedral",
           "desc": "모차르트가 세례를 받은 성당",
           "season": null,
-          "site": null,
+          "site": "https://www.salzburger-dom.at/salzburger-dom/default.asp",
           "youtube": 2,
           "blog": 4
         },
@@ -4814,7 +4877,7 @@
           "photo": "tanzmeisterhaus-salzburg",
           "desc": "모차르트가 가족과 살던 집",
           "season": null,
-          "site": null,
+          "site": "https://mozarteum.at/museums/mozart-wohnhaus/#info",
           "youtube": 0,
           "blog": 0
         },
@@ -4844,7 +4907,7 @@
               8
             ]
           },
-          "site": null,
+          "site": "https://www.salzburgerfestspiele.at/",
           "youtube": 0,
           "blog": 0
         },
@@ -4856,7 +4919,7 @@
           "photo": "stiegl-brewery",
           "desc": "오래된 양조장의 맥주 체험",
           "season": null,
-          "site": null,
+          "site": "https://www.stiegl.at/",
           "youtube": 0,
           "blog": 0
         }
@@ -5481,7 +5544,7 @@
           "photo": "boboli-gardens",
           "desc": "피티 궁전 뒤 언덕 정원",
           "season": null,
-          "site": null,
+          "site": "https://www.uffizi.it",
           "youtube": 0,
           "blog": 0
         },
@@ -5494,7 +5557,7 @@
           "photo": "palazzo-vecchio",
           "desc": "시뇨리아 광장의 탑 있는 시청",
           "season": null,
-          "site": null,
+          "site": "https://musefirenze.it/musei/museo-di-palazzo-vecchio/",
           "youtube": 1,
           "blog": 2
         },
@@ -5506,7 +5569,7 @@
           "photo": "santa-croce-florence",
           "desc": "미켈란젤로와 갈릴레이가 잠든 성당",
           "season": null,
-          "site": null,
+          "site": "https://www.santacroceopera.it",
           "youtube": 1,
           "blog": 1
         }
@@ -5702,7 +5765,7 @@
           "photo": "gallerie-dell-accademia",
           "desc": "베네치아 화파의 명작",
           "season": null,
-          "site": null,
+          "site": "https://www.gallerieaccademia.it/",
           "youtube": 1,
           "blog": 0
         },
@@ -5714,7 +5777,7 @@
           "photo": "peggy-guggenheim-collection",
           "desc": "운하 옆 저택의 현대미술",
           "season": null,
-          "site": null,
+          "site": "https://www.guggenheim-venice.it/",
           "youtube": 0,
           "blog": 0
         },
@@ -5743,7 +5806,7 @@
               2
             ]
           },
-          "site": null,
+          "site": "https://www.carnevale.venezia.it",
           "youtube": 5,
           "blog": 3
         }
@@ -5933,7 +5996,7 @@
           "photo": "monumental-cemetery-of-milan",
           "desc": "조각 작품이 가득한 묘지",
           "season": null,
-          "site": null,
+          "site": "https://monumentale.comune.milano.it/",
           "youtube": 0,
           "blog": 0
         },
@@ -5957,7 +6020,7 @@
           "photo": "museo-nazionale-scienza-e-tecnologia-leonardo-da-vinci",
           "desc": "다빈치 발명품 모형과 잠수함",
           "season": null,
-          "site": null,
+          "site": "https://www.museoscienza.org/en",
           "youtube": 0,
           "blog": 0
         }
@@ -6348,7 +6411,7 @@
           "photo": "royal-palace-of-naples",
           "desc": "바다 앞 플레비시토 광장의 궁전",
           "season": null,
-          "site": null,
+          "site": "https://palazzorealedinapoli.org/",
           "youtube": 1,
           "blog": 2
         },
@@ -6849,7 +6912,7 @@
           "photo": "museu-picasso",
           "desc": "젊은 피카소의 작품",
           "season": null,
-          "site": null,
+          "site": "https://museupicassobcn.cat/en",
           "youtube": 2,
           "blog": 2
         },
@@ -7075,7 +7138,7 @@
           "photo": "thyssen-bornemisza-museum",
           "desc": "거장들의 작품을 시대순으로 보는 미술관",
           "season": null,
-          "site": null,
+          "site": "https://www.museothyssen.org/",
           "youtube": 1,
           "blog": 1
         },
@@ -7111,7 +7174,7 @@
           "photo": "temple-of-debod",
           "desc": "노을 명소가 된 이집트 신전",
           "season": null,
-          "site": null,
+          "site": "https://www.munimadrid.es/templodebod/",
           "youtube": 3,
           "blog": 0
         },
@@ -7502,11 +7565,32 @@
             "nature"
           ],
           "photo": "sierra-nevada-spain",
-          "desc": "겨울 스키와 여름 등산",
+          "desc": "그라나다에서 1시간, 스페인 남부의 높은 산맥",
           "season": null,
           "site": null,
           "youtube": 0,
           "blog": 2
+        },
+        {
+          "name": "시에라네바다 스키장",
+          "cats": [
+            "do"
+          ],
+          "photo": "sierra-nevada-ski-station",
+          "desc": "유럽 남쪽 끝의 스키장, 맑은 날이 많은 겨울 슬로프",
+          "season": {
+            "label": "12~4월",
+            "months": [
+              12,
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          "site": null,
+          "youtube": 0,
+          "blog": 0
         },
         {
           "name": "그라나다 대성당",
@@ -7517,7 +7601,7 @@
           "photo": "granada-cathedral",
           "desc": "르네상스 양식의 큰 성당",
           "season": null,
-          "site": null,
+          "site": "https://catedraldegranada.com/",
           "youtube": 4,
           "blog": 10
         },
@@ -7708,7 +7792,7 @@
           "photo": "malaga-cathedral",
           "desc": "한쪽 탑이 미완성인 외팔이 성당",
           "season": null,
-          "site": null,
+          "site": "https://malagacatedral.com",
           "youtube": 1,
           "blog": 15
         },
@@ -7964,7 +8048,7 @@
           "photo": "sao-jorge-castle",
           "desc": "리스본 지붕을 내려다보는 성",
           "season": null,
-          "site": null,
+          "site": "https://castelodesaojorge.pt",
           "youtube": 1,
           "blog": 4
         },
@@ -8213,7 +8297,7 @@
           "photo": "porto-cathedral",
           "desc": "언덕 위 요새 같은 성당",
           "season": null,
-          "site": null,
+          "site": "https://www.diocese-porto.pt/pt/catedral-do-porto/",
           "youtube": 2,
           "blog": 7
         },
@@ -8226,7 +8310,7 @@
           "photo": "cafe-majestic",
           "desc": "아르누보 카페가 있는 쇼핑 거리",
           "season": null,
-          "site": null,
+          "site": "https://www.cafemajestic.com",
           "youtube": 3,
           "blog": 1
         },
@@ -8239,7 +8323,7 @@
           "photo": "serralves",
           "desc": "정원이 넓은 현대미술관",
           "season": null,
-          "site": null,
+          "site": "https://www.serralves.pt/",
           "youtube": 0,
           "blog": 0
         },
@@ -8695,7 +8779,7 @@
           "photo": "pivovar-eggenberg",
           "desc": "마을 맥주를 맛보는 양조장",
           "season": null,
-          "site": null,
+          "site": "http://www.eggenberg.cz/",
           "youtube": 0,
           "blog": 3
         },
@@ -8919,7 +9003,7 @@
           "photo": "gellert-baths",
           "desc": "아르누보 장식의 실내 온천",
           "season": null,
-          "site": null,
+          "site": "https://www.gellertfurdo.hu",
           "youtube": 1,
           "blog": 3
         },
@@ -8931,7 +9015,7 @@
           "photo": "new-york-cafe",
           "desc": "세상에서 가장 아름답다는 카페",
           "season": null,
-          "site": null,
+          "site": "https://www.anantara.com/en/new-york-palace-budapest",
           "youtube": 7,
           "blog": 2
         },
@@ -9110,7 +9194,7 @@
           "photo": "cloth-hall-krakow",
           "desc": "중앙광장 한가운데 기념품 시장",
           "season": null,
-          "site": null,
+          "site": "https://mnk.pl/oddzial/galeria-sztuki-polskiej",
           "youtube": 1,
           "blog": 6
         },
@@ -9123,7 +9207,7 @@
           "photo": "st-mary-s-basilica-krakow",
           "desc": "매시간 나팔 소리가 울리는 성당",
           "season": null,
-          "site": null,
+          "site": "https://mariacki.com/",
           "youtube": 0,
           "blog": 4
         },
@@ -9160,7 +9244,7 @@
           "photo": "czartoryski-museum",
           "desc": "다빈치의 흰 족제비를 안은 여인",
           "season": null,
-          "site": null,
+          "site": "https://mnk.pl/oddzial/muzeum-ksiazat-czartoryskich",
           "youtube": 0,
           "blog": 0
         },
@@ -9277,15 +9361,35 @@
         {
           "name": "와지엔키 공원",
           "cats": [
-            "nature",
-            "music"
+            "nature"
           ],
           "photo": "lazienki-park",
-          "desc": "여름에 쇼팽 연주회가 열리는 공원",
+          "desc": "물 위의 궁전과 공작이 거니는 왕실 공원",
           "season": null,
           "site": "https://www.lazienki-krolewskie.pl/",
           "youtube": 0,
           "blog": 10
+        },
+        {
+          "name": "와지엔키 쇼팽 연주회",
+          "cats": [
+            "music"
+          ],
+          "photo": "statue-of-frederic-chopin-warsaw",
+          "desc": "쇼팽 동상 앞에서 일요일마다 여는 무료 야외 연주회",
+          "season": {
+            "label": "5~9월",
+            "months": [
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          },
+          "site": null,
+          "youtube": 0,
+          "blog": 0
         },
         {
           "name": "쇼팽 박물관",
@@ -9356,7 +9460,7 @@
           "photo": "copernicus-science-centre",
           "desc": "직접 만지는 체험 과학관",
           "season": null,
-          "site": null,
+          "site": "https://kopernik.org.pl/",
           "youtube": 0,
           "blog": 3
         },
@@ -9368,7 +9472,7 @@
           "photo": "polin-museum-of-the-history-of-polish-jews",
           "desc": "천 년의 유대인 역사",
           "season": null,
-          "site": null,
+          "site": "https://www.polin.pl/en",
           "youtube": 0,
           "blog": 0
         },
@@ -9440,7 +9544,7 @@
       "cat_counts": {
         "view": 55,
         "nature": 10,
-        "music": 31,
+        "music": 27,
         "art": 47,
         "food": 5,
         "kid": 3,
@@ -9554,11 +9658,35 @@
             "food"
           ],
           "photo": "ljubljana-central-market",
-          "desc": "금요일 야외 푸드마켓이 열리는 시장",
+          "desc": "강변 회랑을 따라 이어지는 시장",
           "season": null,
           "site": null,
           "youtube": 0,
-          "blog": 6
+          "blog": 5
+        },
+        {
+          "name": "오픈 키친",
+          "cats": [
+            "food"
+          ],
+          "photo": "ljubljana-central-market",
+          "desc": "금요일마다 시장 광장에 서는 야외 푸드마켓",
+          "season": {
+            "label": "3~10월",
+            "months": [
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          },
+          "site": null,
+          "youtube": 0,
+          "blog": 1
         },
         {
           "name": "류블랴니차 강변",
@@ -9581,7 +9709,7 @@
           "photo": "skocjan-caves",
           "desc": "지하 협곡을 건너는 세계유산 동굴",
           "season": null,
-          "site": null,
+          "site": "https://www.park-skocjanske-jame.si/",
           "youtube": 0,
           "blog": 0
         },
@@ -9771,7 +9899,7 @@
           "photo": "mirogoj-cemetery",
           "desc": "아케이드가 아름다운 공원 묘지",
           "season": null,
-          "site": null,
+          "site": "https://www.gradskagroblja.hr/mirogoj-430/430",
           "youtube": 0,
           "blog": 0
         },
@@ -9784,7 +9912,7 @@
           "photo": "maksimir-park",
           "desc": "동물원이 있는 큰 숲 공원",
           "season": null,
-          "site": null,
+          "site": "https://park-maksimir.hr/",
           "youtube": 0,
           "blog": 0
         },
@@ -10611,7 +10739,7 @@
           "photo": "kotor-cathedral",
           "desc": "1166년에 세운 로마네스크 성당",
           "season": null,
-          "site": null,
+          "site": "https://www.kotorskabiskupija.me",
           "youtube": 0,
           "blog": 0
         },
@@ -10854,7 +10982,7 @@
           "photo": "national-archaeological-museum-athens",
           "desc": "황금 마스크와 청동상",
           "season": null,
-          "site": null,
+          "site": "https://www.namuseum.gr/en/",
           "youtube": 1,
           "blog": 3
         },
@@ -10866,7 +10994,7 @@
           "photo": "anafiotika",
           "desc": "산토리니를 닮은 흰 골목",
           "season": null,
-          "site": null,
+          "site": "https://www.cityofathens.gr",
           "youtube": 0,
           "blog": 2
         },
@@ -11522,7 +11650,7 @@
           "photo": "christiansborg-palace",
           "desc": "무료 전망 탑이 있는 국회 궁전",
           "season": null,
-          "site": null,
+          "site": "https://christiansborg.dk/en",
           "youtube": 1,
           "blog": 5
         },
@@ -11534,7 +11662,7 @@
           "photo": "rundetarn",
           "desc": "계단 없이 나선길로 오르는 탑",
           "season": null,
-          "site": null,
+          "site": "https://www.rundetaarn.dk/en/",
           "youtube": 0,
           "blog": 3
         },
@@ -11558,7 +11686,7 @@
           "photo": "lego-house-billund",
           "desc": "기차로 가는 레고의 고향",
           "season": null,
-          "site": null,
+          "site": "https://www.legohouse.com",
           "youtube": 0,
           "blog": 0
         },
@@ -11749,7 +11877,7 @@
           "photo": "stockholm-palace",
           "desc": "근위병 교대식이 열리는 궁전",
           "season": null,
-          "site": null,
+          "site": "https://www.kungligaslotten.se",
           "youtube": 0,
           "blog": 12
         },
@@ -11761,7 +11889,7 @@
           "photo": "nobel-prize-museum",
           "desc": "노벨상의 역사",
           "season": null,
-          "site": null,
+          "site": "https://nobelprizemuseum.se/",
           "youtube": 0,
           "blog": 9
         },
@@ -11959,7 +12087,7 @@
           "photo": "nobel-peace-center",
           "desc": "평화상 수상자를 소개하는 전시",
           "season": null,
-          "site": null,
+          "site": "https://www.nobelpeacecenter.org/",
           "youtube": 0,
           "blog": 6
         },
@@ -11972,7 +12100,7 @@
           "photo": "viking-ship-museum-oslo",
           "desc": "바이킹 배를 전시하는 박물관",
           "season": null,
-          "site": null,
+          "site": "https://www.khm.uio.no/vikingskipshuset/",
           "youtube": 0,
           "blog": 3
         },
@@ -11984,7 +12112,7 @@
           "photo": "fram-museum",
           "desc": "극지 탐험선 안을 걷는 박물관",
           "season": null,
-          "site": null,
+          "site": "https://www.frammuseum.no/",
           "youtube": 0,
           "blog": 3
         },
@@ -11997,7 +12125,7 @@
           "photo": "aker-brygge",
           "desc": "항구를 따라 식당이 늘어선 거리",
           "season": null,
-          "site": null,
+          "site": "https://www.akerbrygge.no/",
           "youtube": 0,
           "blog": 2
         },
@@ -12009,7 +12137,7 @@
           "photo": "national-museum-of-norway",
           "desc": "뭉크의 절규 첫 번째 판",
           "season": null,
-          "site": null,
+          "site": "https://www.nasjonalmuseet.no/en/",
           "youtube": 0,
           "blog": 3
         },
@@ -12022,7 +12150,7 @@
           "photo": "norwegian-museum-of-cultural-history",
           "desc": "목조 교회가 있는 야외 박물관",
           "season": null,
-          "site": null,
+          "site": "https://www.norskfolkemuseum.no/",
           "youtube": 0,
           "blog": 2
         }
@@ -12192,7 +12320,7 @@
           "photo": "bergen-aquarium",
           "desc": "펭귄과 물개가 있는 수족관",
           "season": null,
-          "site": null,
+          "site": "https://www.akvariet.no",
           "youtube": 0,
           "blog": 0
         },
@@ -12217,7 +12345,7 @@
           "photo": "troldhaugen",
           "desc": "작곡가 그리그의 집과 공연장",
           "season": null,
-          "site": null,
+          "site": "https://www.kodebergen.no/museene/troldhaugen",
           "youtube": 1,
           "blog": 4
         },
@@ -12466,7 +12594,7 @@
           "photo": "mack-brewery",
           "desc": "세계 최북단 양조장의 맥주",
           "season": null,
-          "site": null,
+          "site": "https://www.mack.no",
           "youtube": 0,
           "blog": 0
         }
@@ -12627,7 +12755,7 @@
           "photo": "uspenski-cathedral",
           "desc": "붉은 벽돌의 정교회 성당",
           "season": null,
-          "site": null,
+          "site": "https://www.hos.fi/en/uspenski-cathedral-main-cathedral-of-the-orthodox-parish-of-helsinki-and-the-diocese-of-helsinki/",
           "youtube": 0,
           "blog": 3
         },
@@ -12677,7 +12805,7 @@
           "photo": "ateneum",
           "desc": "핀란드 국민 화가들의 작품",
           "season": null,
-          "site": null,
+          "site": "https://www.ateneum.fi/",
           "youtube": 0,
           "blog": 1
         },
@@ -12689,7 +12817,7 @@
           "photo": "old-market-hall-helsinki",
           "desc": "붉은 벽돌 실내 시장",
           "season": null,
-          "site": null,
+          "site": "https://vanhakauppahalli.fi/",
           "youtube": 0,
           "blog": 4
         }
@@ -12913,7 +13041,7 @@
               1
             ]
           },
-          "site": null,
+          "site": "https://santapark.fi/",
           "youtube": 0,
           "blog": 0
         },
@@ -13107,7 +13235,7 @@
           "photo": "st-olaf-s-church-tallinn",
           "desc": "한때 세계에서 가장 높았던 첨탑",
           "season": null,
-          "site": null,
+          "site": "https://www.oleviste.ee/",
           "youtube": 0,
           "blog": 1
         },
@@ -13145,7 +13273,7 @@
           "photo": "noblessner",
           "desc": "옛 잠수함 공장 거리의 식당",
           "season": null,
-          "site": null,
+          "site": "https://noblessner.ee",
           "youtube": 0,
           "blog": 0
         },
@@ -13158,7 +13286,7 @@
           "photo": "tallinn-tv-tower",
           "desc": "바깥 난간을 걷는 전망 탑",
           "season": null,
-          "site": null,
+          "site": "https://www.teletorn.ee/",
           "youtube": 0,
           "blog": 0
         },
@@ -13325,7 +13453,7 @@
           "photo": "riga-cathedral",
           "desc": "파이프 오르간 연주회가 열리는 성당",
           "season": null,
-          "site": null,
+          "site": "https://www.doms.lv/index/?lang=eng",
           "youtube": 0,
           "blog": 4
         },
@@ -13337,7 +13465,7 @@
           "photo": "riga-castle",
           "desc": "대통령 집무실이 있는 성",
           "season": null,
-          "site": null,
+          "site": "https://www.president.lv/en/riga-castle",
           "youtube": 0,
           "blog": 1
         },
@@ -13361,7 +13489,7 @@
           "photo": "latvian-national-museum-of-art",
           "desc": "새로 단장한 미술관",
           "season": null,
-          "site": null,
+          "site": "https://www.lnmm.lv",
           "youtube": 0,
           "blog": 0
         },
@@ -13373,7 +13501,7 @@
           "photo": "riga-black-balsam",
           "desc": "리가 전통 약초 술",
           "season": null,
-          "site": null,
+          "site": "https://www.rigablack.com",
           "youtube": 0,
           "blog": 1
         }
@@ -13533,11 +13661,33 @@
             "do"
           ],
           "photo": "vatnajokull",
-          "desc": "빙하 위를 걷고, 겨울엔 푸른 얼음 동굴 탐험",
+          "desc": "빙하 위를 걷는 가이드 투어",
           "season": null,
           "site": null,
-          "youtube": 4,
-          "blog": 9
+          "youtube": 3,
+          "blog": 6
+        },
+        {
+          "name": "얼음 동굴 투어",
+          "cats": [
+            "do",
+            "nature"
+          ],
+          "photo": "ice-cave",
+          "desc": "빙하 속 푸른 얼음 동굴을 걷는 가이드 투어",
+          "season": {
+            "label": "11~3월",
+            "months": [
+              11,
+              12,
+              1,
+              2,
+              3
+            ]
+          },
+          "site": null,
+          "youtube": 1,
+          "blog": 5
         },
         {
           "name": "할그림스키르캬",
@@ -13584,7 +13734,7 @@
           "photo": "perlan",
           "desc": "얼음 동굴 전시와 레이캬비크 전망",
           "season": null,
-          "site": null,
+          "site": "https://perlan.is/",
           "youtube": 0,
           "blog": 1
         },
@@ -13597,7 +13747,7 @@
           "photo": "harpa-concert-hall",
           "desc": "유리 벌집 같은 공연장",
           "season": null,
-          "site": null,
+          "site": "https://www.harpa.is/",
           "youtube": 0,
           "blog": 0
         },
@@ -13609,7 +13759,7 @@
           "photo": "ingvellir",
           "desc": "두 대륙판 사이 틈을 걷는 곳",
           "season": null,
-          "site": null,
+          "site": "https://www.thingvellir.is/en",
           "youtube": 0,
           "blog": 6
         },
@@ -13700,7 +13850,7 @@
       ],
       "cat_counts": {
         "do": 123,
-        "nature": 137,
+        "nature": 139,
         "film": 3,
         "view": 2,
         "kid": 1,
