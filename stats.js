@@ -2,7 +2,7 @@
 // CODE에 GoatCounter 사이트 코드(예: "wheretonext")를 넣으면 켜지고, 비워 두면 아무것도 보내지 않습니다.
 (() => {
   "use strict";
-  const CODE = "";
+  const CODE = "wheretonext";
   const queue = [], sent = new Set();
   const ready = () => window.goatcounter && typeof window.goatcounter.count === "function";
   const send = (path, title) => window.goatcounter.count({ path, title: title || path, event: true });
