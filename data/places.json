@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T19:15:05+09:00",
+  "generated_at": "2026-12-13T19:51:07+09:00",
   "categories": {
     "view": "명소·전망",
     "art": "문화·예술",
@@ -13855,6 +13855,4207 @@
         "view": 2,
         "kid": 1,
         "music": 0
+      }
+    },
+    "manchester": {
+      "places": [
+        {
+          "name": "올드 트래퍼드",
+          "cats": [
+            "music"
+          ],
+          "photo": "old-trafford",
+          "desc": "맨체스터 유나이티드 홈구장에서 경기 관람과 구장 투어",
+          "season": null,
+          "site": "https://www.manutd.com/en/visit-old-trafford",
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "에티하드 스타디움",
+          "cats": [
+            "music"
+          ],
+          "photo": "city-of-manchester-stadium",
+          "desc": "맨체스터 시티 홈 경기와 구장 투어",
+          "season": null,
+          "site": "https://www.mancity.com/etihad-stadium",
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "국립 축구 박물관",
+          "cats": [
+            "kid",
+            "art"
+          ],
+          "photo": "national-football-museum",
+          "desc": "축구 역사와 트로피를 모은 박물관",
+          "season": null,
+          "site": "https://www.nationalfootballmuseum.com/",
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "존 라일랜즈 도서관",
+          "cats": [
+            "view",
+            "art"
+          ],
+          "photo": "john-rylands-library",
+          "desc": "고딕 성당 같은 열람실이 있는 도서관",
+          "season": null,
+          "site": "https://www.library.manchester.ac.uk",
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "노던 쿼터",
+          "cats": [
+            "shop",
+            "food"
+          ],
+          "photo": "northern-quarter-manchester",
+          "desc": "벽화와 빈티지 가게, 카페가 모인 동네",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "아플렉스",
+          "cats": [
+            "shop"
+          ],
+          "photo": "afflecks",
+          "desc": "빈티지 옷과 소품 가게가 층층이 모인 건물",
+          "season": null,
+          "site": "https://www.afflecks.com/",
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "맨체스터 대성당",
+          "cats": [
+            "view"
+          ],
+          "photo": "manchester-cathedral",
+          "desc": "도심 한가운데 선 중세 고딕 성당",
+          "season": null,
+          "site": "https://www.manchestercathedral.org",
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "과학 산업 박물관",
+          "cats": [
+            "kid",
+            "art"
+          ],
+          "photo": "science-and-industry-museum",
+          "desc": "세계 첫 여객 철도역에 들어선 박물관",
+          "season": null,
+          "site": "https://www.scienceandindustrymuseum.org.uk/",
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "맨체스터 미술관",
+          "cats": [
+            "art"
+          ],
+          "photo": "manchester-art-gallery",
+          "desc": "라파엘전파 그림을 무료로 보는 미술관",
+          "season": null,
+          "site": "https://manchesterartgallery.org",
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "캐슬필드",
+          "cats": [
+            "nature",
+            "view"
+          ],
+          "photo": "castlefield",
+          "desc": "운하와 붉은 벽돌 창고가 어우러진 동네",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "임페리얼 전쟁 박물관 북부",
+          "cats": [
+            "art"
+          ],
+          "photo": "imperial-war-museum-north",
+          "desc": "조각난 지구 모양 건물의 전쟁 박물관",
+          "season": null,
+          "site": "https://www.iwm.org.uk/visits/iwm-north",
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "맨체스터 크리스마스 마켓",
+          "cats": [
+            "do",
+            "food"
+          ],
+          "photo": "albert-square-manchester",
+          "desc": "도심 광장 곳곳에 서는 크리스마스 시장",
+          "season": {
+            "label": "11~12월",
+            "months": [
+              11,
+              12
+            ]
+          },
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        }
+      ],
+      "trips": [
+        {
+          "name": "피크 디스트릭트",
+          "how": "기차 약 1시간",
+          "desc": "초원과 바위 언덕이 이어지는 국립공원",
+          "photo": "peak-district",
+          "site": "https://www.peakdistrict.gov.uk/"
+        },
+        {
+          "name": "레이크 디스트릭트",
+          "how": "기차 약 2시간",
+          "desc": "호수와 피터 래빗의 고장",
+          "photo": "lake-district",
+          "site": "https://www.lakedistrict.gov.uk/"
+        }
+      ],
+      "courses": [
+        {
+          "title": "축구의 도시",
+          "length": "하루",
+          "stops": [
+            "국립 축구 박물관",
+            "올드 트래퍼드",
+            "에티하드 스타디움"
+          ],
+          "desc": "두 구단의 구장과 축구 박물관을 하루에"
+        },
+        {
+          "title": "붉은 벽돌 도시 산책",
+          "length": "반나절",
+          "stops": [
+            "존 라일랜즈 도서관",
+            "맨체스터 대성당",
+            "노던 쿼터",
+            "아플렉스"
+          ],
+          "desc": "도서관에서 빈티지 거리까지 걸어서"
+        }
+      ],
+      "cat_counts": {
+        "music": 0,
+        "kid": 0,
+        "art": 0,
+        "view": 0,
+        "shop": 0,
+        "food": 0,
+        "nature": 0,
+        "do": 0
+      }
+    },
+    "marseille": {
+      "places": [
+        {
+          "name": "노트르담 드 라 가르드",
+          "cats": [
+            "view"
+          ],
+          "photo": "notre-dame-de-la-garde",
+          "desc": "언덕 위에서 항구와 바다를 내려다보는 성당",
+          "season": null,
+          "site": "https://basiliquenotredamedelagarde.com/",
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "구 항구",
+          "cats": [
+            "view",
+            "food"
+          ],
+          "photo": "old-port-of-marseille",
+          "desc": "요트와 아침 어시장이 있는 옛 항구",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "칼랑크 국립공원",
+          "cats": [
+            "nature",
+            "do"
+          ],
+          "photo": "calanques-national-park",
+          "desc": "하얀 석회암 절벽 사이 에메랄드빛 바다",
+          "season": null,
+          "site": "https://www.calanques-parcnational.fr/en",
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "뮈셈",
+          "cats": [
+            "art",
+            "view"
+          ],
+          "photo": "museum-of-european-and-mediterranean-civilisations",
+          "desc": "레이스 같은 외벽의 지중해 문명 박물관",
+          "season": null,
+          "site": "https://mucem.org",
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "르 파니에",
+          "cats": [
+            "view",
+            "shop"
+          ],
+          "photo": "le-panier",
+          "desc": "알록달록한 골목이 이어진 가장 오래된 동네",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "이프 성",
+          "cats": [
+            "view",
+            "film"
+          ],
+          "photo": "chateau-d-if",
+          "desc": "몬테크리스토 백작의 무대가 된 섬 감옥",
+          "season": null,
+          "site": "https://www.chateau-if.fr/en",
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "부야베스",
+          "cats": [
+            "food"
+          ],
+          "photo": "bouillabaisse",
+          "desc": "마르세유에서 시작된 생선 수프",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "마르세유 대성당",
+          "cats": [
+            "view"
+          ],
+          "photo": "marseille-cathedral",
+          "desc": "줄무늬 돌로 지은 항구 앞 대성당",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "롱샹 궁전",
+          "cats": [
+            "view",
+            "art"
+          ],
+          "photo": "palais-longchamp",
+          "desc": "큰 분수와 미술관이 있는 궁전",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "프리울 섬",
+          "cats": [
+            "nature"
+          ],
+          "photo": "frioul-archipelago",
+          "desc": "배로 20분, 하얀 바위섬 산책",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "발롱 데 조프",
+          "cats": [
+            "view"
+          ],
+          "photo": "vallon-des-auffes",
+          "desc": "작은 고깃배가 모인 그림 같은 어촌 항구",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "벨로드롬 경기장",
+          "cats": [
+            "music"
+          ],
+          "photo": "stade-velodrome",
+          "desc": "열기 가득한 올랭피크 드 마르세유 홈 경기",
+          "season": null,
+          "site": "https://www.cepacvelodrome.com/",
+          "youtube": 0,
+          "blog": 0
+        }
+      ],
+      "trips": [
+        {
+          "name": "카시스",
+          "how": "버스 약 50분",
+          "desc": "칼랑크 유람선이 떠나는 작은 항구 마을",
+          "photo": "cassis",
+          "site": "https://www.cassis.fr/"
+        },
+        {
+          "name": "엑상프로방스",
+          "how": "버스 약 30분",
+          "desc": "세잔의 도시, 분수와 아침 시장",
+          "photo": "aix-en-provence",
+          "site": "https://www.aixenprovence.fr/"
+        },
+        {
+          "name": "아비뇽",
+          "how": "고속열차 약 35분",
+          "desc": "교황청과 끊어진 다리",
+          "photo": "avignon",
+          "site": "https://www.avignon.fr"
+        }
+      ],
+      "courses": [
+        {
+          "title": "항구와 언덕",
+          "length": "하루",
+          "stops": [
+            "구 항구",
+            "르 파니에",
+            "뮈셈",
+            "노트르담 드 라 가르드"
+          ],
+          "desc": "옛 동네를 지나 언덕 성당에서 노을까지"
+        },
+        {
+          "title": "바다로 나가는 날",
+          "length": "하루",
+          "stops": [
+            "칼랑크 국립공원",
+            "발롱 데 조프",
+            "부야베스"
+          ],
+          "desc": "절벽 사이 바다를 보고 생선 수프로 저녁"
+        }
+      ],
+      "cat_counts": {
+        "view": 0,
+        "food": 0,
+        "nature": 0,
+        "do": 0,
+        "art": 0,
+        "shop": 0,
+        "film": 0,
+        "music": 0
+      }
+    },
+    "luxembourg": {
+      "places": [
+        {
+          "name": "보크 포대",
+          "cats": [
+            "view"
+          ],
+          "photo": "bock-luxembourg",
+          "desc": "절벽 속으로 뚫린 지하 요새 통로",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "그룬트",
+          "cats": [
+            "view",
+            "nature"
+          ],
+          "photo": "grund-luxembourg",
+          "desc": "성벽 아래 강가에 자리한 옛 동네",
+          "season": null,
+          "site": "https://www.vdl.lu/fr/la-ville/en-bref/les-24-quartiers-de-la-ville/grund",
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "슈맹 드 라 코르니슈",
+          "cats": [
+            "view"
+          ],
+          "photo": "old-city-of-luxembourg",
+          "desc": "'유럽에서 가장 아름다운 발코니'로 불리는 성벽 산책길",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "대공 궁전",
+          "cats": [
+            "view"
+          ],
+          "photo": "grand-ducal-palace-luxembourg",
+          "desc": "대공 가족이 쓰는 공식 궁전",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "노트르담 대성당",
+          "cats": [
+            "view"
+          ],
+          "photo": "notre-dame-cathedral-luxembourg",
+          "desc": "뾰족한 첨탑이 솟은 대성당",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "아돌프 다리",
+          "cats": [
+            "view"
+          ],
+          "photo": "adolphe-bridge",
+          "desc": "계곡을 가로지르는 돌 아치 다리",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "헌법 광장",
+          "cats": [
+            "view"
+          ],
+          "photo": "gelle-fra",
+          "desc": "황금 여인상이 선 계곡 전망 광장",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "무담",
+          "cats": [
+            "art"
+          ],
+          "photo": "mudam",
+          "desc": "옛 요새 위 유리 건물의 현대미술관",
+          "season": null,
+          "site": "https://www.mudam.com",
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "노이뮌스터 수도원",
+          "cats": [
+            "view",
+            "music"
+          ],
+          "photo": "neumunster-abbey",
+          "desc": "그룬트의 옛 수도원을 바꾼 문화 공간",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "비안덴 성",
+          "cats": [
+            "view"
+          ],
+          "photo": "vianden-castle",
+          "desc": "북쪽 언덕 위 동화 같은 성",
+          "season": null,
+          "site": "https://castle-vianden.lu/gb/",
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "뮐러탈",
+          "cats": [
+            "nature"
+          ],
+          "photo": "little-switzerland-luxembourg",
+          "desc": "이끼 낀 바위 숲 사이 하이킹 길",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "솅겐",
+          "cats": [
+            "view",
+            "food"
+          ],
+          "photo": "schengen-luxembourg",
+          "desc": "솅겐 조약을 맺은 모젤강 와인 마을",
+          "season": null,
+          "site": "https://www.schengen.lu/",
+          "youtube": 0,
+          "blog": 0
+        }
+      ],
+      "trips": [
+        {
+          "name": "트리어",
+          "how": "기차 약 50분",
+          "desc": "검은 로마 성문이 남은 독일에서 가장 오래된 도시",
+          "photo": "trier",
+          "site": "https://www.trier.de/"
+        },
+        {
+          "name": "메스",
+          "how": "기차 약 50분",
+          "desc": "노란 돌 대성당과 퐁피두 센터 분관",
+          "photo": "metz",
+          "site": "https://metz.fr/"
+        }
+      ],
+      "courses": [
+        {
+          "title": "절벽 위 요새 도시",
+          "length": "하루",
+          "stops": [
+            "헌법 광장",
+            "아돌프 다리",
+            "대공 궁전",
+            "슈맹 드 라 코르니슈",
+            "보크 포대",
+            "그룬트"
+          ],
+          "desc": "위아래로 오르내리며 걷는 요새 도시"
+        },
+        {
+          "title": "성과 바위 숲",
+          "length": "당일치기",
+          "stops": [
+            "비안덴 성",
+            "뮐러탈"
+          ],
+          "desc": "북쪽의 성과 이끼 낀 숲길"
+        }
+      ],
+      "cat_counts": {
+        "view": 0,
+        "nature": 0,
+        "art": 0,
+        "music": 0,
+        "food": 0
+      }
+    },
+    "frankfurt": {
+      "places": [
+        {
+          "name": "뢰머 광장",
+          "cats": [
+            "view"
+          ],
+          "photo": "romerberg",
+          "desc": "목조 장식 집들이 늘어선 구시가 광장",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "마인 타워",
+          "cats": [
+            "view"
+          ],
+          "photo": "main-tower",
+          "desc": "고층 빌딩 꼭대기의 도시 전망대",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "프랑크푸르트 대성당",
+          "cats": [
+            "view"
+          ],
+          "photo": "frankfurt-cathedral",
+          "desc": "황제 대관식이 열린 붉은 사암 대성당",
+          "season": null,
+          "site": "https://www.dom-frankfurt.de/",
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "슈테델 미술관",
+          "cats": [
+            "art"
+          ],
+          "photo": "stadel",
+          "desc": "렘브란트부터 모네까지 보는 미술관",
+          "season": null,
+          "site": "https://www.staedelmuseum.de/",
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "작센하우젠",
+          "cats": [
+            "food"
+          ],
+          "photo": "sachsenhausen-frankfurt-am-main",
+          "desc": "사과 와인 주점이 모인 강 건너 동네",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "아이젤너 다리",
+          "cats": [
+            "view"
+          ],
+          "photo": "eiserner-steg",
+          "desc": "스카이라인이 보이는 보행자 철교",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "괴테 하우스",
+          "cats": [
+            "art"
+          ],
+          "photo": "goethe-house",
+          "desc": "괴테가 태어나 자란 집",
+          "season": null,
+          "site": "https://www.goethehaus-frankfurt.de/",
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "프랑크푸르트 증권거래소",
+          "cats": [
+            "view"
+          ],
+          "photo": "frankfurt-stock-exchange",
+          "desc": "황소와 곰 동상 앞에서 사진 한 장",
+          "season": null,
+          "site": "https://www.boerse-frankfurt.de/",
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "팔멘가르텐",
+          "cats": [
+            "nature",
+            "kid"
+          ],
+          "photo": "palmengarten",
+          "desc": "세계 식물이 모인 온실 정원",
+          "season": null,
+          "site": "https://www.palmengarten.de/",
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "젠켄베르크 자연사 박물관",
+          "cats": [
+            "kid",
+            "art"
+          ],
+          "photo": "senckenberg-natural-history-museum",
+          "desc": "공룡 화석이 가득한 자연사 박물관",
+          "season": null,
+          "site": "https://museumfrankfurt.senckenberg.de",
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "마인 강변 산책",
+          "cats": [
+            "nature"
+          ],
+          "photo": "main-river",
+          "desc": "스카이라인을 보며 걷는 강변 길",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "프랑크푸르트 크리스마스 마켓",
+          "cats": [
+            "do",
+            "food"
+          ],
+          "photo": "frankfurt-christmas-market",
+          "desc": "뢰머 광장에 서는 오래된 크리스마스 시장",
+          "season": {
+            "label": "11~12월",
+            "months": [
+              11,
+              12
+            ]
+          },
+          "site": "https://www.frankfurt-tourismus.de/Entdecken-und-Erleben/Feste-Veranstaltungen/frankfurter-weihnachtsmarkt",
+          "youtube": 0,
+          "blog": 0
+        }
+      ],
+      "trips": [
+        {
+          "name": "뤼데스하임",
+          "how": "기차 약 1시간 10분",
+          "desc": "라인강 와인 마을과 유람선",
+          "photo": "rudesheim-am-rhein",
+          "site": "https://www.stadt-ruedesheim.de/"
+        },
+        {
+          "name": "뷔르츠부르크",
+          "how": "고속열차 약 1시간 10분",
+          "desc": "바로크 궁전과 와인의 도시",
+          "photo": "wurzburg-residence",
+          "site": "https://www.residenz-wuerzburg.de/"
+        },
+        {
+          "name": "로텐부르크",
+          "how": "기차 약 2시간 30분",
+          "desc": "성벽에 둘러싸인 중세 마을",
+          "photo": "rothenburg-ob-der-tauber",
+          "site": "https://www.rothenburg.de/"
+        }
+      ],
+      "courses": [
+        {
+          "title": "구시가와 강변",
+          "length": "하루",
+          "stops": [
+            "뢰머 광장",
+            "프랑크푸르트 대성당",
+            "아이젤너 다리",
+            "작센하우젠"
+          ],
+          "desc": "광장에서 사과 와인 주점까지"
+        },
+        {
+          "title": "미술관과 전망",
+          "length": "반나절",
+          "stops": [
+            "괴테 하우스",
+            "슈테델 미술관",
+            "마인 타워"
+          ],
+          "desc": "그림을 보고 저녁엔 고층 전망대"
+        }
+      ],
+      "cat_counts": {
+        "view": 0,
+        "art": 0,
+        "food": 0,
+        "nature": 0,
+        "kid": 0,
+        "do": 0
+      }
+    },
+    "hamburg": {
+      "places": [
+        {
+          "name": "엘프필하모니",
+          "cats": [
+            "music",
+            "view"
+          ],
+          "photo": "elbphilharmonie",
+          "desc": "물결 지붕 콘서트홀과 무료 전망 광장",
+          "season": null,
+          "site": "https://www.elbphilharmonie.de/",
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "슈파이허슈타트",
+          "cats": [
+            "view"
+          ],
+          "photo": "speicherstadt",
+          "desc": "운하 위 붉은 벽돌 창고 거리",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "미니어처 원더랜드",
+          "cats": [
+            "kid"
+          ],
+          "photo": "miniatur-wunderland",
+          "desc": "세계에서 가장 큰 기차 모형 전시",
+          "season": null,
+          "site": "https://www.miniatur-wunderland.de/",
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "함부르크 시청",
+          "cats": [
+            "view"
+          ],
+          "photo": "hamburg-rathaus",
+          "desc": "화려한 네오르네상스 시청",
+          "season": null,
+          "site": "https://www.hamburg.de/rathaus/",
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "알스터 호수",
+          "cats": [
+            "nature",
+            "do"
+          ],
+          "photo": "binnenalster",
+          "desc": "도심 호수 유람선과 산책",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "피시마르크트",
+          "cats": [
+            "food"
+          ],
+          "photo": "fischmarkt-hamburg-altona",
+          "desc": "일요일 새벽에 열리는 항구 어시장",
+          "season": null,
+          "site": "https://www.fischmarkt-hamburg.de/",
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "레퍼반",
+          "cats": [
+            "music",
+            "do"
+          ],
+          "photo": "reeperbahn",
+          "desc": "비틀스가 공연하던 밤 거리",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "성 미카엘 교회",
+          "cats": [
+            "view"
+          ],
+          "photo": "st-michael-s-church-hamburg",
+          "desc": "탑에 올라 항구를 내려다보는 교회",
+          "season": null,
+          "site": "https://www.st-michaelis.de/",
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "엘베 터널",
+          "cats": [
+            "do"
+          ],
+          "photo": "st-pauli-elbe-tunnel",
+          "desc": "100년 넘은 강 밑 보행자 터널",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "항구 유람선",
+          "cats": [
+            "do"
+          ],
+          "photo": "port-of-hamburg",
+          "desc": "거대한 컨테이너 항구를 도는 유람선",
+          "season": null,
+          "site": "https://www.hafen-hamburg.de/de",
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "쿤스트할레",
+          "cats": [
+            "art"
+          ],
+          "photo": "hamburger-kunsthalle",
+          "desc": "프리드리히의 그림이 있는 미술관",
+          "season": null,
+          "site": "https://www.hamburger-kunsthalle.de/",
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "칠레하우스",
+          "cats": [
+            "view"
+          ],
+          "photo": "chilehaus",
+          "desc": "뱃머리 모양의 벽돌 건물",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "블랑케네제",
+          "cats": [
+            "nature",
+            "view"
+          ],
+          "photo": "blankenese",
+          "desc": "계단 골목이 이어진 엘베 강변 마을",
+          "season": null,
+          "site": "https://blankenese.de/",
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "피시브뢰첸",
+          "cats": [
+            "food"
+          ],
+          "photo": "fischbrotchen",
+          "desc": "생선을 끼운 함부르크식 빵",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        }
+      ],
+      "trips": [
+        {
+          "name": "뤼베크",
+          "how": "기차 약 45분",
+          "desc": "홀슈텐 문과 마지판의 한자 도시",
+          "photo": "lubeck",
+          "site": "https://www.luebeck.de/"
+        },
+        {
+          "name": "브레멘",
+          "how": "기차 약 1시간",
+          "desc": "브레멘 음악대 동상이 있는 구시가",
+          "photo": "bremen",
+          "site": "https://www.bremen.de/"
+        }
+      ],
+      "courses": [
+        {
+          "title": "항구 도시 하루",
+          "length": "하루",
+          "stops": [
+            "슈파이허슈타트",
+            "미니어처 원더랜드",
+            "엘프필하모니",
+            "항구 유람선"
+          ],
+          "desc": "창고 거리에서 콘서트홀까지"
+        },
+        {
+          "title": "일요일 아침 항구",
+          "length": "반나절",
+          "stops": [
+            "피시마르크트",
+            "엘베 터널",
+            "레퍼반"
+          ],
+          "desc": "새벽 어시장에서 시작하는 하루"
+        }
+      ],
+      "cat_counts": {
+        "music": 0,
+        "view": 0,
+        "kid": 0,
+        "nature": 0,
+        "do": 0,
+        "food": 0,
+        "art": 0
+      }
+    },
+    "dresden": {
+      "places": [
+        {
+          "name": "츠빙거 궁전",
+          "cats": [
+            "art",
+            "view"
+          ],
+          "photo": "zwinger-dresden",
+          "desc": "바로크 궁전 속 라파엘로의 시스티나 성모",
+          "season": null,
+          "site": "https://www.skd.museum/en/besuch/zwinger-mit-semperbau/",
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "프라우엔 교회",
+          "cats": [
+            "view"
+          ],
+          "photo": "frauenkirche-dresden",
+          "desc": "폐허에서 다시 쌓아 올린 돔 성당",
+          "season": null,
+          "site": "https://www.frauenkirche-dresden.de",
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "젬퍼 오페라",
+          "cats": [
+            "music",
+            "view"
+          ],
+          "photo": "semperoper",
+          "desc": "바로크 오페라 극장에서 보는 공연",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "군주의 행렬",
+          "cats": [
+            "view"
+          ],
+          "photo": "furstenzug",
+          "desc": "도자기 타일 2만 3천 장으로 만든 벽화",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "브륄의 테라스",
+          "cats": [
+            "view"
+          ],
+          "photo": "bruhl-s-terrace",
+          "desc": "'유럽의 발코니'로 불리는 강변 테라스",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "그뤼네 게뵐베",
+          "cats": [
+            "art"
+          ],
+          "photo": "green-vault",
+          "desc": "왕실 보물을 모은 방",
+          "season": null,
+          "site": "https://gruenes-gewoelbe.skd.museum/",
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "드레스덴 성",
+          "cats": [
+            "art",
+            "view"
+          ],
+          "photo": "dresden-castle",
+          "desc": "박물관이 모인 작센 왕궁",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "쿤스트호프파사주",
+          "cats": [
+            "view"
+          ],
+          "photo": "aussere-neustadt",
+          "desc": "빗물로 연주하는 건물이 있는 신시가 안뜰",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "슈트리첼마르크트",
+          "cats": [
+            "do",
+            "food"
+          ],
+          "photo": "striezelmarkt",
+          "desc": "독일에서 가장 오래된 크리스마스 시장",
+          "season": {
+            "label": "11~12월",
+            "months": [
+              11,
+              12
+            ]
+          },
+          "site": "https://striezelmarkt.dresden.de",
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "바스타이 다리",
+          "cats": [
+            "nature"
+          ],
+          "photo": "bastei",
+          "desc": "사암 봉우리 사이를 잇는 근교 다리",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "알베르티눔",
+          "cats": [
+            "art"
+          ],
+          "photo": "albertinum",
+          "desc": "근현대 미술을 모은 미술관",
+          "season": null,
+          "site": "https://albertinum.skd.museum",
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "블라우에스 분더",
+          "cats": [
+            "view"
+          ],
+          "photo": "blue-wonder",
+          "desc": "'푸른 기적'이라 불리는 엘베강 철교",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "엘베강 증기선",
+          "cats": [
+            "do"
+          ],
+          "photo": "sachsische-dampfschiffahrt",
+          "desc": "백 년 넘은 외륜 증기선 유람",
+          "season": {
+            "label": "4~10월",
+            "months": [
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          },
+          "site": "https://www.saechsische-dampfschiffahrt.de/#",
+          "youtube": 0,
+          "blog": 0
+        }
+      ],
+      "trips": [
+        {
+          "name": "마이센",
+          "how": "기차 약 40분",
+          "desc": "유럽 첫 도자기 공방의 도시",
+          "photo": "meissen",
+          "site": null
+        },
+        {
+          "name": "모리츠부르크 성",
+          "how": "버스 약 30분",
+          "desc": "호수 위에 선 바로크 사냥 성",
+          "photo": "moritzburg-castle",
+          "site": "https://www.schloss-moritzburg.de/de/startseite/"
+        }
+      ],
+      "courses": [
+        {
+          "title": "바로크 구시가",
+          "length": "하루",
+          "stops": [
+            "츠빙거 궁전",
+            "젬퍼 오페라",
+            "드레스덴 성",
+            "군주의 행렬",
+            "프라우엔 교회",
+            "브륄의 테라스"
+          ],
+          "desc": "엘베강을 따라 걷는 왕궁 도시"
+        },
+        {
+          "title": "엘베강 따라",
+          "length": "반나절",
+          "stops": [
+            "엘베강 증기선",
+            "블라우에스 분더"
+          ],
+          "desc": "증기선을 타고 푸른 철교까지"
+        }
+      ],
+      "cat_counts": {
+        "art": 0,
+        "view": 0,
+        "music": 0,
+        "do": 0,
+        "food": 0,
+        "nature": 0
+      }
+    },
+    "zermatt": {
+      "places": [
+        {
+          "name": "마터호른",
+          "cats": [
+            "view",
+            "nature"
+          ],
+          "photo": "matterhorn",
+          "desc": "피라미드 모양의 알프스 명봉",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "고르너그라트",
+          "cats": [
+            "view",
+            "do"
+          ],
+          "photo": "gornergrat",
+          "desc": "톱니 열차로 오르는 마터호른 전망대",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "마터호른 글래시어 파라다이스",
+          "cats": [
+            "view",
+            "do"
+          ],
+          "photo": "klein-matterhorn",
+          "desc": "유럽에서 가장 높은 케이블카 전망대",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "리펠제",
+          "cats": [
+            "nature",
+            "view"
+          ],
+          "photo": "riffelsee",
+          "desc": "마터호른이 거꾸로 비치는 호수",
+          "season": {
+            "label": "6~10월",
+            "months": [
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          },
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "수네가",
+          "cats": [
+            "view"
+          ],
+          "photo": "sunnegga",
+          "desc": "지하 푸니쿨라로 오르는 마터호른 전망대",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "다섯 호수 하이킹",
+          "cats": [
+            "nature",
+            "do"
+          ],
+          "photo": "sunnegga",
+          "desc": "호수 다섯 곳에 비친 마터호른을 보며 걷는 길",
+          "season": {
+            "label": "6~10월",
+            "months": [
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          },
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "회른리 산장",
+          "cats": [
+            "do",
+            "nature"
+          ],
+          "photo": "hornli-hut",
+          "desc": "마터호른 등반이 시작되는 산장까지 걷는 길",
+          "season": {
+            "label": "7~9월",
+            "months": [
+              7,
+              8,
+              9
+            ]
+          },
+          "site": "https://www.hoernlihuette.ch",
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "슈바르츠제",
+          "cats": [
+            "nature"
+          ],
+          "photo": "schwarzsee-zermatt",
+          "desc": "작은 예배당이 선 마터호른 아래 호수",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "고르너 빙하",
+          "cats": [
+            "nature",
+            "view"
+          ],
+          "photo": "gorner-glacier",
+          "desc": "고르너그라트에서 내려다보는 거대한 빙하",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "운터로트호른",
+          "cats": [
+            "view"
+          ],
+          "photo": "unterrothorn",
+          "desc": "케이블카로 오르는 또 다른 마터호른 전망대",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "마터호른 박물관",
+          "cats": [
+            "art"
+          ],
+          "photo": "matterhorn-museum",
+          "desc": "첫 등정 이야기를 담은 박물관",
+          "season": null,
+          "site": "https://www.zermatt.ch/museum",
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "체르마트 스키장",
+          "cats": [
+            "do"
+          ],
+          "photo": "theodul-glacier",
+          "desc": "여름에도 빙하에서 탈 수 있는 스키장",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "퐁뒤",
+          "cats": [
+            "food"
+          ],
+          "photo": "fondue",
+          "desc": "산장에서 먹는 치즈 퐁뒤와 라클레트",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "글레이셔 익스프레스",
+          "cats": [
+            "do",
+            "view"
+          ],
+          "photo": "glacier-express",
+          "desc": "생모리츠까지 가는 파노라마 열차",
+          "season": null,
+          "site": "https://www.glacierexpress.ch/",
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "패러글라이딩",
+          "cats": [
+            "do"
+          ],
+          "photo": "paragliding",
+          "desc": "마터호른을 보며 하늘을 나는 체험",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        }
+      ],
+      "trips": [
+        {
+          "name": "사스페",
+          "how": "버스 약 1시간 30분",
+          "desc": "빙하에 둘러싸인 차 없는 마을",
+          "photo": "saas-fee",
+          "site": "https://www.3906.ch"
+        },
+        {
+          "name": "로이커바트",
+          "how": "기차·버스 약 1시간 40분",
+          "desc": "알프스 절벽 아래 온천 마을",
+          "photo": "leukerbad",
+          "site": "https://www.leukerbad.org"
+        }
+      ],
+      "courses": [
+        {
+          "title": "마터호른 보는 날",
+          "length": "하루",
+          "stops": [
+            "고르너그라트",
+            "리펠제",
+            "마터호른"
+          ],
+          "desc": "열차로 올라 호수까지 걸어 내려오기"
+        },
+        {
+          "title": "다섯 호수 길",
+          "length": "하루",
+          "stops": [
+            "수네가",
+            "다섯 호수 하이킹",
+            "퐁뒤"
+          ],
+          "desc": "호수마다 비치는 마터호른을 보며 걷기"
+        }
+      ],
+      "cat_counts": {
+        "view": 0,
+        "nature": 0,
+        "do": 0,
+        "art": 0,
+        "food": 0
+      }
+    },
+    "geneva": {
+      "places": [
+        {
+          "name": "제토 분수",
+          "cats": [
+            "view"
+          ],
+          "photo": "jet-d-eau",
+          "desc": "140m 높이로 솟는 호수 분수",
+          "season": null,
+          "site": "https://ww2.sig-ge.ch/a-propos-de-sig/nous-connaitre/sites_expositions/jet_deau",
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "레만 호수",
+          "cats": [
+            "nature",
+            "do"
+          ],
+          "photo": "lake-geneva",
+          "desc": "유람선과 호숫가 산책",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "생 피에르 대성당",
+          "cats": [
+            "view"
+          ],
+          "photo": "st-pierre-cathedral",
+          "desc": "탑에 올라 시내를 내려다보는 성당",
+          "season": null,
+          "site": "https://www.cathedrale-geneve.ch",
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "유엔 유럽 본부",
+          "cats": [
+            "view"
+          ],
+          "photo": "palace-of-nations",
+          "desc": "투어로 둘러보는 국제기구 본부",
+          "season": null,
+          "site": "https://www.ungeneva.org",
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "부러진 의자",
+          "cats": [
+            "view"
+          ],
+          "photo": "broken-chair",
+          "desc": "지뢰 반대를 상징하는 거대한 의자",
+          "season": null,
+          "site": "https://handicap-international.ch/en/broken-chair",
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "종교개혁 기념비",
+          "cats": [
+            "view"
+          ],
+          "photo": "reformation-wall",
+          "desc": "칼뱅이 새겨진 100m 석벽",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "꽃시계",
+          "cats": [
+            "view"
+          ],
+          "photo": "l-horloge-fleurie",
+          "desc": "꽃 6,500송이로 만든 시계",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "CERN 과학관",
+          "cats": [
+            "kid",
+            "art"
+          ],
+          "photo": "cern",
+          "desc": "무료 전시관에서 보는 입자가속기 이야기",
+          "season": null,
+          "site": "https://home.cern",
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "국제 적십자 박물관",
+          "cats": [
+            "art"
+          ],
+          "photo": "international-red-cross-and-red-crescent-museum",
+          "desc": "인도주의의 역사를 담은 박물관",
+          "season": null,
+          "site": "https://www.redcrossmuseum.ch/",
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "파텍 필립 박물관",
+          "cats": [
+            "art",
+            "shop"
+          ],
+          "photo": "patek-philippe",
+          "desc": "스위스 시계의 역사를 보는 박물관",
+          "season": null,
+          "site": "https://www.patek.com/",
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "카루주",
+          "cats": [
+            "view",
+            "food"
+          ],
+          "photo": "carouge",
+          "desc": "이탈리아풍 골목의 작은 동네",
+          "season": null,
+          "site": "https://www.carouge.ch",
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "살레브 산",
+          "cats": [
+            "view",
+            "nature"
+          ],
+          "photo": "saleve",
+          "desc": "케이블카로 오르는 '제네바의 발코니'",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        }
+      ],
+      "trips": [
+        {
+          "name": "안시",
+          "how": "버스 약 1시간",
+          "desc": "운하와 호수가 있는 프랑스 마을",
+          "photo": "annecy",
+          "site": "https://www.annecy.fr/"
+        },
+        {
+          "name": "로잔",
+          "how": "기차 약 40분",
+          "desc": "호숫가 언덕 도시와 올림픽 박물관",
+          "photo": "lausanne",
+          "site": "https://www.lausanne.ch/"
+        },
+        {
+          "name": "시옹 성",
+          "how": "기차 약 1시간 10분, 버스 추가",
+          "desc": "호수 위에 떠 있는 듯한 성",
+          "photo": "chillon-castle",
+          "site": "https://www.chillon.ch"
+        },
+        {
+          "name": "샤모니",
+          "how": "버스 약 1시간 30분",
+          "desc": "몽블랑 전망대 에귀 뒤 미디",
+          "photo": "chamonix",
+          "site": "https://www.chamonix.fr/"
+        }
+      ],
+      "courses": [
+        {
+          "title": "호숫가 하루",
+          "length": "하루",
+          "stops": [
+            "제토 분수",
+            "꽃시계",
+            "생 피에르 대성당",
+            "종교개혁 기념비"
+          ],
+          "desc": "호수에서 구시가까지"
+        },
+        {
+          "title": "국제도시 제네바",
+          "length": "반나절",
+          "stops": [
+            "유엔 유럽 본부",
+            "부러진 의자",
+            "국제 적십자 박물관"
+          ],
+          "desc": "국제기구 거리를 걷는 반나절"
+        }
+      ],
+      "cat_counts": {
+        "view": 0,
+        "nature": 0,
+        "do": 0,
+        "kid": 0,
+        "art": 0,
+        "shop": 0,
+        "food": 0
+      }
+    },
+    "innsbruck": {
+      "places": [
+        {
+          "name": "황금 지붕",
+          "cats": [
+            "view"
+          ],
+          "photo": "goldenes-dachl",
+          "desc": "금박 기와 2,657장을 얹은 발코니",
+          "season": null,
+          "site": "https://www.innsbruck.gv.at/freizeit/kultur/museen-stadtarchiv/museum-goldenes-dachl",
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "노르트케테",
+          "cats": [
+            "view",
+            "do"
+          ],
+          "photo": "nordkette",
+          "desc": "시내에서 케이블카로 오르는 알프스 전망대",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "스와로브스키 크리스털 월드",
+          "cats": [
+            "art",
+            "kid"
+          ],
+          "photo": "swarovski-kristallwelten",
+          "desc": "거인 머리 속 크리스털 전시관",
+          "season": null,
+          "site": "https://kristallwelten.swarovski.com/",
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "암브라스 성",
+          "cats": [
+            "view",
+            "art"
+          ],
+          "photo": "ambras-castle",
+          "desc": "르네상스 성과 보물 방",
+          "season": null,
+          "site": "https://www.schlossambras-innsbruck.at/",
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "베르기젤 스키 점프대",
+          "cats": [
+            "view",
+            "do"
+          ],
+          "photo": "bergisel-ski-jump",
+          "desc": "자하 하디드가 설계한 점프대 전망대",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "마리아 테레지아 거리",
+          "cats": [
+            "shop",
+            "view"
+          ],
+          "photo": "triumphal-arch-innsbruck",
+          "desc": "산이 보이는 중심 거리",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "호프부르크",
+          "cats": [
+            "view"
+          ],
+          "photo": "hofburg-innsbruck",
+          "desc": "합스부르크 왕가의 궁전",
+          "season": null,
+          "site": "https://www.burghauptmannschaft.at/Betriebe/Hofburg-Innsbruck.html",
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "궁정 교회",
+          "cats": [
+            "art"
+          ],
+          "photo": "hofkirche-innsbruck",
+          "desc": "청동 조각상 28개가 지키는 황제 기념묘",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "알펜초",
+          "cats": [
+            "kid",
+            "nature"
+          ],
+          "photo": "alpenzoo",
+          "desc": "알프스 동물만 모은 산비탈 동물원",
+          "season": null,
+          "site": "https://www.alpenzoo.at/",
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "인 강변",
+          "cats": [
+            "view"
+          ],
+          "photo": "inn-river",
+          "desc": "알록달록한 집이 늘어선 강변",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "슈투바이 빙하 스키",
+          "cats": [
+            "do",
+            "nature"
+          ],
+          "photo": "stubaital",
+          "desc": "근교 빙하에서 타는 긴 시즌 스키",
+          "season": {
+            "label": "10~6월",
+            "months": [
+              10,
+              11,
+              12,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ]
+          },
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "인스부르크 크리스마스 마켓",
+          "cats": [
+            "do",
+            "food"
+          ],
+          "photo": "innsbruck",
+          "desc": "황금 지붕 아래 구시가의 크리스마스 시장",
+          "season": {
+            "label": "11~1월",
+            "months": [
+              11,
+              12,
+              1
+            ]
+          },
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        }
+      ],
+      "trips": [
+        {
+          "name": "할 인 티롤",
+          "how": "기차 약 10분",
+          "desc": "소금으로 부자가 된 중세 마을",
+          "photo": "hall-in-tirol",
+          "site": "https://www.hall-in-tirol.at/"
+        },
+        {
+          "name": "아헨 호수",
+          "how": "기차·버스 약 1시간",
+          "desc": "'티롤의 바다'로 불리는 맑은 호수",
+          "photo": "achensee",
+          "site": null
+        }
+      ],
+      "courses": [
+        {
+          "title": "구시가 한 바퀴",
+          "length": "반나절",
+          "stops": [
+            "황금 지붕",
+            "호프부르크",
+            "궁정 교회",
+            "마리아 테레지아 거리"
+          ],
+          "desc": "합스부르크 도시를 걸어서"
+        },
+        {
+          "title": "시내에서 알프스로",
+          "length": "하루",
+          "stops": [
+            "노르트케테",
+            "베르기젤 스키 점프대"
+          ],
+          "desc": "케이블카와 점프대 전망대"
+        }
+      ],
+      "cat_counts": {
+        "view": 0,
+        "do": 0,
+        "art": 0,
+        "kid": 0,
+        "shop": 0,
+        "nature": 0,
+        "food": 0
+      }
+    },
+    "verona": {
+      "places": [
+        {
+          "name": "아레나 디 베로나",
+          "cats": [
+            "view"
+          ],
+          "photo": "verona-arena",
+          "desc": "2천 년 된 로마 원형경기장",
+          "season": null,
+          "site": "https://www.arena.it/",
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "아레나 오페라 축제",
+          "cats": [
+            "music"
+          ],
+          "photo": "arena-di-verona-festival",
+          "desc": "원형경기장에서 열리는 여름 야외 오페라",
+          "season": {
+            "label": "6~9월",
+            "months": [
+              6,
+              7,
+              8,
+              9
+            ]
+          },
+          "site": "https://www.arena.it",
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "줄리엣의 집",
+          "cats": [
+            "film",
+            "view"
+          ],
+          "photo": "juliet",
+          "desc": "로미오와 줄리엣의 발코니",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "에르베 광장",
+          "cats": [
+            "view",
+            "food"
+          ],
+          "photo": "piazza-delle-erbe-verona",
+          "desc": "시장이 서는 옛 로마 광장",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "람베르티 탑",
+          "cats": [
+            "view"
+          ],
+          "photo": "torre-dei-lamberti",
+          "desc": "84m 탑에서 보는 붉은 지붕",
+          "season": null,
+          "site": "https://torredeilamberti.it/",
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "카스텔베키오",
+          "cats": [
+            "art",
+            "view"
+          ],
+          "photo": "castelvecchio-verona",
+          "desc": "붉은 벽돌 성과 다리, 미술관",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "피에트라 다리",
+          "cats": [
+            "view"
+          ],
+          "photo": "ponte-pietra",
+          "desc": "로마 시대 돌다리",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "산 피에트로 성 전망대",
+          "cats": [
+            "view"
+          ],
+          "photo": "verona-funicular",
+          "desc": "강 건너 언덕에서 보는 노을",
+          "season": null,
+          "site": "https://www.funicolarediverona.it",
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "산 제노 성당",
+          "cats": [
+            "view",
+            "art"
+          ],
+          "photo": "basilica-of-san-zeno",
+          "desc": "로마네스크 성당과 청동 문",
+          "season": null,
+          "site": "https://www.chieseverona.it/en/our-churches/the-basilica-of-san-zeno",
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "시뇨리 광장",
+          "cats": [
+            "view"
+          ],
+          "photo": "piazza-dei-signori-verona",
+          "desc": "단테 동상이 선 우아한 광장",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "브라 광장",
+          "cats": [
+            "view",
+            "food"
+          ],
+          "photo": "piazza-bra",
+          "desc": "아레나 앞 넓은 광장과 노천 식당",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "발폴리첼라 와인",
+          "cats": [
+            "food"
+          ],
+          "photo": "valpolicella",
+          "desc": "아마로네 와인 산지 투어",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        }
+      ],
+      "trips": [
+        {
+          "name": "시르미오네",
+          "how": "버스 약 1시간",
+          "desc": "가르다 호숫가 성채 마을",
+          "photo": "sirmione",
+          "site": "https://www.comune.sirmione.bs.it"
+        },
+        {
+          "name": "비첸차",
+          "how": "기차 약 30분",
+          "desc": "팔라디오 건축의 도시",
+          "photo": "vicenza",
+          "site": "https://www.comune.vicenza.it"
+        }
+      ],
+      "courses": [
+        {
+          "title": "로미오와 줄리엣의 도시",
+          "length": "하루",
+          "stops": [
+            "아레나 디 베로나",
+            "에르베 광장",
+            "줄리엣의 집",
+            "시뇨리 광장",
+            "람베르티 탑"
+          ],
+          "desc": "원형경기장에서 발코니까지"
+        },
+        {
+          "title": "강 건너 언덕의 노을",
+          "length": "반나절",
+          "stops": [
+            "피에트라 다리",
+            "산 피에트로 성 전망대"
+          ],
+          "desc": "붉은 지붕 위로 지는 해"
+        }
+      ],
+      "cat_counts": {
+        "view": 0,
+        "music": 0,
+        "film": 0,
+        "food": 0,
+        "art": 0
+      }
+    },
+    "bologna": {
+      "places": [
+        {
+          "name": "마조레 광장",
+          "cats": [
+            "view"
+          ],
+          "photo": "piazza-maggiore",
+          "desc": "볼로냐의 중심 광장",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "두 개의 탑",
+          "cats": [
+            "view"
+          ],
+          "photo": "two-towers-bologna",
+          "desc": "기울어진 두 중세 탑(보수 중이라 오르기는 어려움)",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "산 페트로니오 성당",
+          "cats": [
+            "view"
+          ],
+          "photo": "san-petronio-basilica",
+          "desc": "정면이 미완성으로 남은 거대한 성당",
+          "season": null,
+          "site": "https://www.basilicadisanpetronio.org",
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "아르키지나시오",
+          "cats": [
+            "art"
+          ],
+          "photo": "archiginnasio-of-bologna",
+          "desc": "나무 해부학 강의실이 있는 옛 대학",
+          "season": null,
+          "site": "https://www.archiginnasio.it/palazzo-dell-archiginnasio",
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "포르티코",
+          "cats": [
+            "view"
+          ],
+          "photo": "porticoes-of-bologna",
+          "desc": "세계유산 40km 아케이드 길",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "산 루카 성소",
+          "cats": [
+            "view",
+            "nature"
+          ],
+          "photo": "sanctuary-of-the-madonna-di-san-luca",
+          "desc": "666개 아치 회랑을 걸어 오르는 언덕 성당",
+          "season": null,
+          "site": "https://www.santuariodisanluca.it/",
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "볼로냐 라구",
+          "cats": [
+            "food"
+          ],
+          "photo": "bolognese-sauce",
+          "desc": "볼로네제 본고장의 탈리아텔레 라구",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "토르텔리니",
+          "cats": [
+            "food"
+          ],
+          "photo": "tortellini",
+          "desc": "고기 소를 넣은 작은 파스타",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "넵튠 분수",
+          "cats": [
+            "view"
+          ],
+          "photo": "fountain-of-neptune-bologna",
+          "desc": "광장의 청동 해신 분수",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "산 도메니코 성당",
+          "cats": [
+            "art"
+          ],
+          "photo": "basilica-of-san-domenico",
+          "desc": "젊은 미켈란젤로의 조각이 있는 성당",
+          "season": null,
+          "site": "https://sandomenicobologna.it",
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "산토 스테파노",
+          "cats": [
+            "view"
+          ],
+          "photo": "santo-stefano-bologna",
+          "desc": "일곱 교회가 이어진 복합 성당",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        }
+      ],
+      "trips": [
+        {
+          "name": "모데나",
+          "how": "기차 약 30분",
+          "desc": "발사믹 식초와 페라리 박물관",
+          "photo": "modena",
+          "site": null
+        },
+        {
+          "name": "라벤나",
+          "how": "기차 약 1시간",
+          "desc": "금빛 모자이크 성당의 도시",
+          "photo": "ravenna",
+          "site": "https://www.comune.ra.it/"
+        },
+        {
+          "name": "파르마",
+          "how": "기차 약 1시간",
+          "desc": "파르마 햄과 치즈의 고장",
+          "photo": "parma",
+          "site": "https://www.comune.parma.it"
+        }
+      ],
+      "courses": [
+        {
+          "title": "회랑 따라 구시가",
+          "length": "하루",
+          "stops": [
+            "마조레 광장",
+            "넵튠 분수",
+            "산 페트로니오 성당",
+            "아르키지나시오",
+            "두 개의 탑",
+            "산토 스테파노"
+          ],
+          "desc": "비 와도 걷기 좋은 회랑 길"
+        },
+        {
+          "title": "먹으러 가는 볼로냐",
+          "length": "반나절",
+          "stops": [
+            "볼로냐 라구",
+            "토르텔리니"
+          ],
+          "desc": "미식 도시의 한 끼"
+        }
+      ],
+      "cat_counts": {
+        "view": 0,
+        "art": 0,
+        "nature": 0,
+        "food": 0
+      }
+    },
+    "sicily": {
+      "places": [
+        {
+          "name": "팔레르모 대성당",
+          "cats": [
+            "view"
+          ],
+          "photo": "palermo-cathedral",
+          "desc": "아랍·노르만 양식이 섞인 대성당",
+          "season": null,
+          "site": "https://www.cattedrale.palermo.it/",
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "노르만 궁전",
+          "cats": [
+            "art",
+            "view"
+          ],
+          "photo": "palazzo-dei-normanni",
+          "desc": "금빛 모자이크 예배당이 있는 궁전",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "몬레알레 대성당",
+          "cats": [
+            "art",
+            "view"
+          ],
+          "photo": "monreale-cathedral",
+          "desc": "금빛 모자이크로 덮인 언덕 위 성당",
+          "season": null,
+          "site": "https://www.diocesimonreale.it/diocesi/basilica-cattedrale/",
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "콰트로 칸티",
+          "cats": [
+            "view"
+          ],
+          "photo": "quattro-canti",
+          "desc": "바로크 건물 넷이 마주 선 교차로",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "부치리아 시장",
+          "cats": [
+            "food"
+          ],
+          "photo": "la-vucciria-market",
+          "desc": "길거리 음식과 밤 노점이 이어지는 옛 시장",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "카놀리",
+          "cats": [
+            "food"
+          ],
+          "photo": "cannoli",
+          "desc": "리코타 크림을 채운 시칠리아 과자",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "몬델로 해변",
+          "cats": [
+            "nature"
+          ],
+          "photo": "mondello",
+          "desc": "팔레르모 근처 하얀 모래 해변",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "마시모 극장",
+          "cats": [
+            "music",
+            "film"
+          ],
+          "photo": "teatro-massimo",
+          "desc": "'대부 3' 마지막 장면을 찍은 오페라 극장",
+          "season": null,
+          "site": "https://www.teatromassimo.it/",
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "카푸친 지하 묘지",
+          "cats": [
+            "view"
+          ],
+          "photo": "catacombe-dei-cappuccini",
+          "desc": "미라 8천 구가 잠든 지하 묘지",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "체팔루",
+          "cats": [
+            "view",
+            "nature"
+          ],
+          "photo": "cefalu",
+          "desc": "바다와 바위산 사이의 작은 마을",
+          "season": null,
+          "site": "https://www.comune.cefalu.pa.it",
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "타오르미나",
+          "cats": [
+            "view"
+          ],
+          "photo": "taormina",
+          "desc": "바다와 에트나가 보이는 그리스 극장의 마을",
+          "season": null,
+          "site": "https://www.comune.taormina.me.it/",
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "에트나 화산",
+          "cats": [
+            "nature",
+            "do"
+          ],
+          "photo": "mount-etna",
+          "desc": "지금도 연기를 뿜는 유럽 최대 활화산",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "아그리젠토 신전 계곡",
+          "cats": [
+            "view",
+            "art"
+          ],
+          "photo": "valle-dei-templi",
+          "desc": "그리스 신전들이 남은 언덕",
+          "season": null,
+          "site": "https://www.parcovalledeitempli.it/",
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "오르티자 섬",
+          "cats": [
+            "view"
+          ],
+          "photo": "ortygia",
+          "desc": "시라쿠사의 바다 위 옛 도시",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        }
+      ],
+      "trips": [
+        {
+          "name": "산 비토 로 카포",
+          "how": "버스 약 2시간",
+          "desc": "하얀 모래와 맑은 바다의 해변 마을",
+          "photo": "san-vito-lo-capo",
+          "site": "https://www.comune.sanvitolocapo.tp.it/"
+        }
+      ],
+      "courses": [
+        {
+          "title": "팔레르모 하루",
+          "length": "하루",
+          "stops": [
+            "콰트로 칸티",
+            "팔레르모 대성당",
+            "노르만 궁전",
+            "부치리아 시장",
+            "마시모 극장"
+          ],
+          "desc": "아랍과 노르만이 섞인 도시"
+        },
+        {
+          "title": "섬 동쪽 여행",
+          "length": "2~3일",
+          "stops": [
+            "타오르미나",
+            "에트나 화산",
+            "오르티자 섬"
+          ],
+          "desc": "렌터카나 기차로 도는 동쪽 해안"
+        }
+      ],
+      "cat_counts": {
+        "view": 0,
+        "art": 0,
+        "food": 0,
+        "nature": 0,
+        "music": 0,
+        "film": 0,
+        "do": 0
+      }
+    },
+    "valencia": {
+      "places": [
+        {
+          "name": "예술과 과학의 도시",
+          "cats": [
+            "view",
+            "kid"
+          ],
+          "photo": "city-of-arts-and-sciences",
+          "desc": "하얀 미래형 건물이 모인 문화 단지",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "오세아노그라픽",
+          "cats": [
+            "kid"
+          ],
+          "photo": "l-oceanografic",
+          "desc": "유럽에서 손꼽히는 큰 수족관",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "라 론하",
+          "cats": [
+            "view"
+          ],
+          "photo": "llotja-de-la-seda",
+          "desc": "나선 기둥이 선 옛 비단 거래소",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "중앙시장",
+          "cats": [
+            "food"
+          ],
+          "photo": "mercado-central-valencia",
+          "desc": "유리 돔 아래 큰 실내 시장",
+          "season": null,
+          "site": "https://www.mercadocentralvalencia.es/",
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "발렌시아 대성당",
+          "cats": [
+            "view"
+          ],
+          "photo": "valencia-cathedral",
+          "desc": "성배가 있다고 전하는 대성당",
+          "season": null,
+          "site": "https://www.catedraldevalencia.es",
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "파에야",
+          "cats": [
+            "food"
+          ],
+          "photo": "paella",
+          "desc": "파에야의 본고장에서 먹는 발렌시아식 파에야",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "투리아 정원",
+          "cats": [
+            "nature"
+          ],
+          "photo": "turia-garden",
+          "desc": "옛 강바닥을 바꾼 9km 공원",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "알부페라",
+          "cats": [
+            "nature"
+          ],
+          "photo": "albufera",
+          "desc": "노을 지는 석호와 파에야 쌀밭",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "라스 파야스",
+          "cats": [
+            "do"
+          ],
+          "photo": "falles",
+          "desc": "거대한 인형을 태우는 봄 불 축제",
+          "season": {
+            "label": "3월",
+            "months": [
+              3
+            ]
+          },
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "오르차타",
+          "cats": [
+            "food"
+          ],
+          "photo": "horchata",
+          "desc": "추파 열매로 만든 달콤한 음료",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "세라노스 탑",
+          "cats": [
+            "view"
+          ],
+          "photo": "torres-de-serranos",
+          "desc": "옛 성문에 올라 보는 구시가",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "바이오파크",
+          "cats": [
+            "kid",
+            "nature"
+          ],
+          "photo": "bioparc-valencia",
+          "desc": "울타리 없이 가까이 보는 아프리카 동물원",
+          "season": null,
+          "site": "https://www.bioparcvalencia.es",
+          "youtube": 0,
+          "blog": 0
+        }
+      ],
+      "trips": [
+        {
+          "name": "페니스콜라",
+          "how": "기차·버스 약 2시간",
+          "desc": "바다 위 성채 마을",
+          "photo": "peniscola",
+          "site": null
+        },
+        {
+          "name": "알리칸테",
+          "how": "기차 약 2시간",
+          "desc": "해변과 산타 바르바라 성",
+          "photo": "alicante",
+          "site": "https://www.alicante.es/"
+        }
+      ],
+      "courses": [
+        {
+          "title": "옛 도시 산책",
+          "length": "하루",
+          "stops": [
+            "세라노스 탑",
+            "발렌시아 대성당",
+            "라 론하",
+            "중앙시장"
+          ],
+          "desc": "성문에서 시장까지"
+        },
+        {
+          "title": "미래 도시와 바다",
+          "length": "하루",
+          "stops": [
+            "투리아 정원",
+            "예술과 과학의 도시",
+            "오세아노그라픽",
+            "바이오파크"
+          ],
+          "desc": "강바닥 공원을 따라 걷는 하루"
+        },
+        {
+          "title": "파에야의 고향",
+          "length": "반나절",
+          "stops": [
+            "알부페라",
+            "파에야"
+          ],
+          "desc": "석호에서 노을을 보고 파에야로 저녁"
+        }
+      ],
+      "cat_counts": {
+        "view": 0,
+        "kid": 0,
+        "food": 0,
+        "nature": 0,
+        "do": 0
+      }
+    },
+    "toledo": {
+      "places": [
+        {
+          "name": "톨레도 대성당",
+          "cats": [
+            "view",
+            "art"
+          ],
+          "photo": "toledo-cathedral",
+          "desc": "엘 그레코 그림이 걸린 고딕 대성당",
+          "season": null,
+          "site": "https://www.catedralprimada.es/",
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "알카사르",
+          "cats": [
+            "view"
+          ],
+          "photo": "alcazar-of-toledo",
+          "desc": "언덕 꼭대기의 네모난 요새",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "톨레도 전망대",
+          "cats": [
+            "view"
+          ],
+          "photo": "toledo-spain",
+          "desc": "강 건너에서 보는 톨레도 전경과 야경",
+          "season": null,
+          "site": "https://www.toledo.es",
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "산토 토메 교회",
+          "cats": [
+            "art"
+          ],
+          "photo": "church-of-santo-tome-toledo",
+          "desc": "엘 그레코의 '오르가스 백작의 매장'",
+          "season": null,
+          "site": "https://www.santotome.org",
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "엘 그레코 미술관",
+          "cats": [
+            "art"
+          ],
+          "photo": "el-greco-museum-toledo",
+          "desc": "엘 그레코의 그림을 모은 집",
+          "season": null,
+          "site": "https://www.cultura.gob.es/mgreco/inicio.html",
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "산 마르틴 다리",
+          "cats": [
+            "view"
+          ],
+          "photo": "puente-de-san-martin",
+          "desc": "타호강을 건너는 중세 돌다리",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "알칸타라 다리",
+          "cats": [
+            "view"
+          ],
+          "photo": "puente-de-alcantara",
+          "desc": "로마 시대에 시작된 성문 다리",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "트란시토 시나고그",
+          "cats": [
+            "art"
+          ],
+          "photo": "synagogue-of-el-transito",
+          "desc": "유대인의 옛 회당 박물관",
+          "season": null,
+          "site": "https://www.culturaydeporte.gob.es/msefardi/home.html",
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "산 후안 데 로스 레예스 수도원",
+          "cats": [
+            "view"
+          ],
+          "photo": "monastery-of-san-juan-de-los-reyes",
+          "desc": "회랑이 아름다운 고딕 수도원",
+          "season": null,
+          "site": "https://www.sanjuandelosreyes.org",
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "소코도베르 광장",
+          "cats": [
+            "view",
+            "food"
+          ],
+          "photo": "plaza-de-zocodover-toledo",
+          "desc": "꼬마 기차가 출발하는 중심 광장",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "마사판",
+          "cats": [
+            "food"
+          ],
+          "photo": "marzipan",
+          "desc": "톨레도 명물 아몬드 과자",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "크리스토 데 라 루스 모스크",
+          "cats": [
+            "art"
+          ],
+          "photo": "mosque-of-cristo-de-la-luz",
+          "desc": "천 년 넘은 작은 이슬람 사원",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        }
+      ],
+      "trips": [
+        {
+          "name": "콘수에그라",
+          "how": "버스 약 1시간",
+          "desc": "돈키호테 풍차가 늘어선 언덕",
+          "photo": "consuegra",
+          "site": "https://www.aytoconsuegra.es/"
+        }
+      ],
+      "courses": [
+        {
+          "title": "세 문화의 골목",
+          "length": "하루",
+          "stops": [
+            "소코도베르 광장",
+            "톨레도 대성당",
+            "산토 토메 교회",
+            "트란시토 시나고그",
+            "산 후안 데 로스 레예스 수도원",
+            "산 마르틴 다리"
+          ],
+          "desc": "성당과 회당, 수도원을 잇는 길"
+        },
+        {
+          "title": "강 건너에서 보는 톨레도",
+          "length": "반나절",
+          "stops": [
+            "알칸타라 다리",
+            "톨레도 전망대"
+          ],
+          "desc": "해 질 무렵 전망대로"
+        }
+      ],
+      "cat_counts": {
+        "view": 0,
+        "art": 0,
+        "food": 0
+      }
+    },
+    "cordoba": {
+      "places": [
+        {
+          "name": "메스키타",
+          "cats": [
+            "view",
+            "art"
+          ],
+          "photo": "mosquecathedral-of-cordoba",
+          "desc": "붉고 흰 아치가 숲처럼 이어진 모스크 성당",
+          "season": null,
+          "site": "https://mezquita-catedraldecordoba.es/",
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "로마교",
+          "cats": [
+            "view",
+            "film"
+          ],
+          "photo": "roman-bridge-of-cordoba",
+          "desc": "'왕좌의 게임'을 찍은 로마 시대 다리",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "알카사르 데 로스 레예스 크리스티아노스",
+          "cats": [
+            "view",
+            "nature"
+          ],
+          "photo": "alcazar-de-los-reyes-cristianos",
+          "desc": "분수 정원이 아름다운 성",
+          "season": null,
+          "site": "https://alcazardelosreyescristianos.cordoba.es/?id=3",
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "유대인 지구",
+          "cats": [
+            "view"
+          ],
+          "photo": "jewish-quarter-of-cordoba",
+          "desc": "하얀 벽 골목이 이어진 옛 동네",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "꽃의 골목",
+          "cats": [
+            "view"
+          ],
+          "photo": "calleja-de-las-flores",
+          "desc": "화분 너머로 메스키타 탑이 보이는 골목",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "파티오 축제",
+          "cats": [
+            "do"
+          ],
+          "photo": "courtyards-festival-of-cordoba",
+          "desc": "꽃 화분 안뜰을 공개하는 봄 축제",
+          "season": {
+            "label": "5월",
+            "months": [
+              5
+            ]
+          },
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "메디나 아사하라",
+          "cats": [
+            "art",
+            "view"
+          ],
+          "photo": "medina-azahara",
+          "desc": "칼리프가 세운 궁전 도시 유적",
+          "season": null,
+          "site": "https://www.museosdeandalucia.es/web/conjuntoarqueologicomadinatalzahra",
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "칼라오라 탑",
+          "cats": [
+            "art",
+            "view"
+          ],
+          "photo": "calahorra-tower",
+          "desc": "다리 끝을 지키는 탑과 박물관",
+          "season": null,
+          "site": "https://www.torrecalahorra.es/",
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "살모레호",
+          "cats": [
+            "food"
+          ],
+          "photo": "salmorejo",
+          "desc": "코르도바식 차가운 토마토 수프",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "플라멩코",
+          "cats": [
+            "music"
+          ],
+          "photo": "flamenco",
+          "desc": "안달루시아의 춤과 노래 공연",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "코르도바 시나고그",
+          "cats": [
+            "art"
+          ],
+          "photo": "cordoba-synagogue",
+          "desc": "14세기에 지은 작은 유대교 회당",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "칼리프 목욕탕",
+          "cats": [
+            "art"
+          ],
+          "photo": "caliphal-baths",
+          "desc": "이슬람 왕조 시절의 목욕탕 유적",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        }
+      ],
+      "trips": [
+        {
+          "name": "알모도바르 성",
+          "how": "차 약 30분",
+          "desc": "'왕좌의 게임'을 찍은 언덕 위 성",
+          "photo": "castle-of-almodovar-del-rio",
+          "site": "https://castillodealmodovar.com"
+        }
+      ],
+      "courses": [
+        {
+          "title": "메스키타와 골목",
+          "length": "하루",
+          "stops": [
+            "메스키타",
+            "유대인 지구",
+            "꽃의 골목",
+            "로마교",
+            "칼라오라 탑"
+          ],
+          "desc": "모스크 성당에서 강 건너 탑까지"
+        },
+        {
+          "title": "정원과 플라멩코",
+          "length": "반나절",
+          "stops": [
+            "알카사르 데 로스 레예스 크리스티아노스",
+            "플라멩코"
+          ],
+          "desc": "분수 정원을 걷고 저녁엔 공연"
+        }
+      ],
+      "cat_counts": {
+        "view": 0,
+        "art": 0,
+        "film": 0,
+        "nature": 0,
+        "do": 0,
+        "food": 0,
+        "music": 0
+      }
+    },
+    "san_sebastian": {
+      "places": [
+        {
+          "name": "라 콘차 해변",
+          "cats": [
+            "nature"
+          ],
+          "photo": "la-concha-bay",
+          "desc": "조개 모양으로 휘어진 도심 해변",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "핀초스 바 투어",
+          "cats": [
+            "food"
+          ],
+          "photo": "pintxo",
+          "desc": "바마다 한입 요리를 맛보는 저녁",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "몬테 이겔도",
+          "cats": [
+            "view",
+            "kid"
+          ],
+          "photo": "igueldo-funicular",
+          "desc": "옛 케이블 열차로 오르는 만 전망대와 놀이공원",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "몬테 우르굴",
+          "cats": [
+            "view",
+            "nature"
+          ],
+          "photo": "urgull",
+          "desc": "구시가 뒤 언덕 요새와 예수상",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "산타 마리아 성당",
+          "cats": [
+            "view"
+          ],
+          "photo": "basilica-of-saint-mary-of-the-chorus",
+          "desc": "구시가 골목 끝의 바로크 성당",
+          "season": null,
+          "site": "https://www.elizagipuzkoa.org",
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "바람의 빗",
+          "cats": [
+            "view",
+            "art"
+          ],
+          "photo": "the-comb-of-the-wind",
+          "desc": "파도치는 바위에 박힌 철 조각",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "바스크 치즈케이크",
+          "cats": [
+            "food"
+          ],
+          "photo": "basque-cheesecake",
+          "desc": "겉을 태운 치즈케이크의 원조",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "미라마르 궁전",
+          "cats": [
+            "view"
+          ],
+          "photo": "miramar-palace",
+          "desc": "해변을 내려다보는 정원 궁전",
+          "season": null,
+          "site": "https://www.donostiasansebastian.com/palacio_miramar.html",
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "산 텔모 박물관",
+          "cats": [
+            "art"
+          ],
+          "photo": "san-telmo-museum",
+          "desc": "바스크 문화를 보여 주는 수도원 박물관",
+          "season": null,
+          "site": "https://www.santelmomuseoa.com/",
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "산타 클라라 섬",
+          "cats": [
+            "nature"
+          ],
+          "photo": "santa-clara-island",
+          "desc": "배로 건너가는 만 한가운데 섬",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "산세바스티안 영화제",
+          "cats": [
+            "film"
+          ],
+          "photo": "san-sebastian-international-film-festival",
+          "desc": "스페인에서 가장 큰 국제 영화제",
+          "season": {
+            "label": "9월",
+            "months": [
+              9
+            ]
+          },
+          "site": "https://www.sansebastianfestival.com/home/2/in",
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "쿠르살",
+          "cats": [
+            "view",
+            "music"
+          ],
+          "photo": "kursaal-congress-centre-and-auditorium",
+          "desc": "바다 앞 유리 큐브 공연장",
+          "season": null,
+          "site": "https://www.kursaal.eus",
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "타바칼레라",
+          "cats": [
+            "art",
+            "view"
+          ],
+          "photo": "tabakalera",
+          "desc": "옛 담배 공장 문화센터와 옥상 전망",
+          "season": null,
+          "site": "https://www.tabakalera.eus/eu/",
+          "youtube": 0,
+          "blog": 0
+        }
+      ],
+      "trips": [
+        {
+          "name": "빌바오",
+          "how": "버스 약 1시간 15분",
+          "desc": "티타늄 물결의 구겐하임 미술관",
+          "photo": "guggenheim-museum-bilbao",
+          "site": "https://www.guggenheim-bilbao.eus/"
+        },
+        {
+          "name": "비아리츠",
+          "how": "버스 약 1시간",
+          "desc": "프랑스 바스크의 해변 휴양지",
+          "photo": "biarritz",
+          "site": "https://biarritz.fr"
+        },
+        {
+          "name": "가스텔루가체",
+          "how": "차 약 1시간 30분",
+          "desc": "바다 위 계단 끝 작은 성당",
+          "photo": "san-juan-de-gaztelugatxe",
+          "site": null
+        }
+      ],
+      "courses": [
+        {
+          "title": "해변과 언덕",
+          "length": "하루",
+          "stops": [
+            "라 콘차 해변",
+            "미라마르 궁전",
+            "바람의 빗",
+            "몬테 이겔도"
+          ],
+          "desc": "해변을 따라 걸어 전망대까지"
+        },
+        {
+          "title": "핀초스로 저녁",
+          "length": "반나절",
+          "stops": [
+            "산타 마리아 성당",
+            "핀초스 바 투어",
+            "바스크 치즈케이크"
+          ],
+          "desc": "구시가 바를 옮겨 다니는 저녁"
+        }
+      ],
+      "cat_counts": {
+        "nature": 0,
+        "food": 0,
+        "view": 0,
+        "kid": 0,
+        "art": 0,
+        "film": 0,
+        "music": 0
+      }
+    },
+    "bratislava": {
+      "places": [
+        {
+          "name": "브라티슬라바 성",
+          "cats": [
+            "view"
+          ],
+          "photo": "bratislava-castle",
+          "desc": "다뉴브강 위 하얀 네모 성",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "흐라브니 광장",
+          "cats": [
+            "view"
+          ],
+          "photo": "hlavne-namestie-bratislava",
+          "desc": "분수와 구시청이 있는 구시가 광장",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "추밀 동상",
+          "cats": [
+            "view"
+          ],
+          "photo": "cumil",
+          "desc": "맨홀에서 고개를 내민 청동 일꾼",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "성 마르틴 대성당",
+          "cats": [
+            "view"
+          ],
+          "photo": "st-martin-s-cathedral-bratislava",
+          "desc": "헝가리 왕들이 대관식을 올린 성당",
+          "season": null,
+          "site": "https://dom.fara.sk",
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "UFO 전망대",
+          "cats": [
+            "view",
+            "food"
+          ],
+          "photo": "most-snp",
+          "desc": "다리 위 비행접시 모양 전망대",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "블루 처치",
+          "cats": [
+            "view"
+          ],
+          "photo": "blue-church",
+          "desc": "하늘색으로 칠한 동화 같은 성당",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "미하엘 문",
+          "cats": [
+            "view"
+          ],
+          "photo": "michael-s-gate",
+          "desc": "구시가로 들어가는 옛 성문 탑",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "데빈 성",
+          "cats": [
+            "view",
+            "nature"
+          ],
+          "photo": "devin-castle",
+          "desc": "두 강이 만나는 절벽 위 성터",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "그라살코비치 궁전",
+          "cats": [
+            "view"
+          ],
+          "photo": "grassalkovich-palace",
+          "desc": "대통령이 머무는 로코코 궁전",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "슬로바키아 국립극장",
+          "cats": [
+            "music"
+          ],
+          "photo": "slovak-national-theatre",
+          "desc": "오페라와 발레를 싸게 보는 극장",
+          "season": null,
+          "site": "https://www.snd.sk",
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "할루슈키",
+          "cats": [
+            "food"
+          ],
+          "photo": "bryndzove-halusky",
+          "desc": "양젖 치즈를 얹은 감자 뇨키",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "브라티슬라바 크리스마스 마켓",
+          "cats": [
+            "do",
+            "food"
+          ],
+          "photo": "christmas-market-bratislava",
+          "desc": "구시가 광장의 크리스마스 시장",
+          "season": {
+            "label": "11~12월",
+            "months": [
+              11,
+              12
+            ]
+          },
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        }
+      ],
+      "trips": [
+        {
+          "name": "빈",
+          "how": "기차 약 1시간",
+          "desc": "옆 나라 오스트리아의 수도",
+          "photo": "vienna",
+          "site": null
+        }
+      ],
+      "courses": [
+        {
+          "title": "구시가 산책",
+          "length": "반나절",
+          "stops": [
+            "미하엘 문",
+            "추밀 동상",
+            "흐라브니 광장",
+            "성 마르틴 대성당",
+            "브라티슬라바 성"
+          ],
+          "desc": "작은 구시가를 걸어서 한 바퀴"
+        },
+        {
+          "title": "전망과 성터",
+          "length": "하루",
+          "stops": [
+            "UFO 전망대",
+            "데빈 성"
+          ],
+          "desc": "다뉴브강을 내려다보는 하루"
+        }
+      ],
+      "cat_counts": {
+        "view": 0,
+        "food": 0,
+        "nature": 0,
+        "music": 0,
+        "do": 0
+      }
+    },
+    "vilnius": {
+      "places": [
+        {
+          "name": "빌뉴스 구시가지",
+          "cats": [
+            "view"
+          ],
+          "photo": "vilnius-old-town",
+          "desc": "바로크 성당이 많은 세계유산 구시가",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "게디미나스 탑",
+          "cats": [
+            "view"
+          ],
+          "photo": "gediminas-tower",
+          "desc": "언덕 위 붉은 벽돌 탑 전망",
+          "season": null,
+          "site": "https://lnm.lt/en/museums/gediminas-castle-tower/",
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "새벽의 문",
+          "cats": [
+            "view"
+          ],
+          "photo": "gate-of-dawn",
+          "desc": "성모 그림이 걸린 옛 성문",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "빌뉴스 대성당",
+          "cats": [
+            "view"
+          ],
+          "photo": "vilnius-cathedral",
+          "desc": "하얀 기둥의 대성당과 종탑",
+          "season": null,
+          "site": "https://www.katedra.lt/en/",
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "우주피스 공화국",
+          "cats": [
+            "view",
+            "art"
+          ],
+          "photo": "uzupis",
+          "desc": "자기만의 헌법을 가진 예술가 동네",
+          "season": null,
+          "site": "https://www.uzupiorespublika.com/",
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "성 안나 성당",
+          "cats": [
+            "view"
+          ],
+          "photo": "st-anne-s-church-vilnius",
+          "desc": "붉은 벽돌의 고딕 성당",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "트라카이 성",
+          "cats": [
+            "view",
+            "nature"
+          ],
+          "photo": "trakai-island-castle",
+          "desc": "호수 위 섬에 선 붉은 성",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "대공 궁전",
+          "cats": [
+            "art"
+          ],
+          "photo": "palace-of-the-grand-dukes-of-lithuania",
+          "desc": "리투아니아 대공의 궁전 박물관",
+          "season": null,
+          "site": "https://www.valdovurumai.lt/en",
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "빌뉴스 대학",
+          "cats": [
+            "view"
+          ],
+          "photo": "vilnius-university",
+          "desc": "안뜰 13개가 있는 오래된 대학",
+          "season": null,
+          "site": "https://www.vu.lt/",
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "KGB 박물관",
+          "cats": [
+            "art"
+          ],
+          "photo": "museum-of-occupations-and-freedom-fights",
+          "desc": "옛 KGB 건물의 감옥",
+          "season": null,
+          "site": "https://genocid.lt/muziejus/en",
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "세 십자가 언덕",
+          "cats": [
+            "view"
+          ],
+          "photo": "hill-of-three-crosses",
+          "desc": "시내를 내려다보는 하얀 십자가 언덕",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "체펠리나이",
+          "cats": [
+            "food"
+          ],
+          "photo": "cepelinai",
+          "desc": "비행선 모양의 감자 경단",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "빌뉴스 열기구",
+          "cats": [
+            "do"
+          ],
+          "photo": "hot-air-balloon",
+          "desc": "수도 위를 나는 열기구",
+          "season": {
+            "label": "5~9월",
+            "months": [
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          },
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        }
+      ],
+      "trips": [
+        {
+          "name": "카우나스",
+          "how": "기차 약 1시간 10분",
+          "desc": "리투아니아 제2의 도시와 모더니즘 건축",
+          "photo": "kaunas",
+          "site": "https://en.kaunas.lt/city"
+        },
+        {
+          "name": "십자가 언덕",
+          "how": "기차·버스 약 3시간",
+          "desc": "십자가 수십만 개가 꽂힌 언덕",
+          "photo": "hill-of-crosses",
+          "site": "https://kryziukalnas.lt"
+        }
+      ],
+      "courses": [
+        {
+          "title": "구시가 하루",
+          "length": "하루",
+          "stops": [
+            "새벽의 문",
+            "빌뉴스 대학",
+            "빌뉴스 대성당",
+            "게디미나스 탑",
+            "성 안나 성당",
+            "우주피스 공화국"
+          ],
+          "desc": "성문에서 예술가 동네까지"
+        },
+        {
+          "title": "호수 위의 성",
+          "length": "당일치기",
+          "stops": [
+            "트라카이 성",
+            "체펠리나이"
+          ],
+          "desc": "기차로 30분, 호숫가 성과 전통 음식"
+        }
+      ],
+      "cat_counts": {
+        "view": 0,
+        "art": 0,
+        "nature": 0,
+        "food": 0,
+        "do": 0
+      }
+    },
+    "mykonos": {
+      "places": [
+        {
+          "name": "리틀 베니스",
+          "cats": [
+            "view"
+          ],
+          "photo": "mykonos",
+          "desc": "바다 위 집들 사이로 보는 노을",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "카토 밀리 풍차",
+          "cats": [
+            "view"
+          ],
+          "photo": "mykonos-windmills",
+          "desc": "언덕에 줄지어 선 하얀 풍차",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "파라포르티아니 교회",
+          "cats": [
+            "view"
+          ],
+          "photo": "panagia-paraportiani",
+          "desc": "하얀 덩어리 같은 옛 교회",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "델로스 섬",
+          "cats": [
+            "art",
+            "view"
+          ],
+          "photo": "delos",
+          "desc": "배로 30분, 아폴론이 태어난 유적 섬",
+          "season": {
+            "label": "4~10월",
+            "months": [
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          },
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "페트로스 펠리컨",
+          "cats": [
+            "view",
+            "kid"
+          ],
+          "photo": "petros-the-pelican",
+          "desc": "섬의 마스코트 펠리컨",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "아노 메라",
+          "cats": [
+            "view"
+          ],
+          "photo": "panagia-tourliani-mykonos",
+          "desc": "수도원이 있는 조용한 내륙 마을",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "요트 투어",
+          "cats": [
+            "do"
+          ],
+          "photo": "sailing",
+          "desc": "섬 남쪽 해변을 도는 요트 투어",
+          "season": {
+            "label": "5~10월",
+            "months": [
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          },
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "프텔리아 해변",
+          "cats": [
+            "do",
+            "nature"
+          ],
+          "photo": "ftelia",
+          "desc": "바람이 좋아 윈드서핑을 즐기는 해변",
+          "season": {
+            "label": "6~9월",
+            "months": [
+              6,
+              7,
+              8,
+              9
+            ]
+          },
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "미코노스 고고학 박물관",
+          "cats": [
+            "art"
+          ],
+          "photo": "archaeological-museum-of-mykonos",
+          "desc": "델로스와 이웃 섬에서 나온 유물",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "에게 해양 박물관",
+          "cats": [
+            "art"
+          ],
+          "photo": "aegean-maritime-museum",
+          "desc": "배와 항해의 역사를 담은 작은 박물관",
+          "season": null,
+          "site": "http://aegean-maritime-museum.gr/en/",
+          "youtube": 0,
+          "blog": 0
+        }
+      ],
+      "trips": [],
+      "courses": [
+        {
+          "title": "노을의 미코노스 타운",
+          "length": "반나절",
+          "stops": [
+            "파라포르티아니 교회",
+            "리틀 베니스",
+            "카토 밀리 풍차"
+          ],
+          "desc": "하얀 골목을 걸어 풍차 언덕에서 노을"
+        },
+        {
+          "title": "섬과 바다",
+          "length": "하루",
+          "stops": [
+            "델로스 섬",
+            "프텔리아 해변"
+          ],
+          "desc": "아침엔 유적 섬, 오후엔 해변"
+        }
+      ],
+      "cat_counts": {
+        "view": 0,
+        "art": 0,
+        "kid": 0,
+        "do": 0,
+        "nature": 0
+      }
+    },
+    "cappadocia": {
+      "places": [
+        {
+          "name": "열기구 투어",
+          "cats": [
+            "do",
+            "view"
+          ],
+          "photo": "goreme-national-park",
+          "desc": "해 뜰 무렵 기암 계곡 위를 나는 열기구",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "괴레메",
+          "cats": [
+            "view"
+          ],
+          "photo": "goreme",
+          "desc": "동굴 호텔이 모인 기암 마을",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "괴레메 야외 박물관",
+          "cats": [
+            "art",
+            "view"
+          ],
+          "photo": "goreme-historical-national-park",
+          "desc": "바위 속 동굴 교회와 벽화",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "우치히사르 성",
+          "cats": [
+            "view"
+          ],
+          "photo": "uchisar",
+          "desc": "마을 꼭대기 바위 성채 전망",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "데린쿠유 지하 도시",
+          "cats": [
+            "art",
+            "do"
+          ],
+          "photo": "derinkuyu-underground-city",
+          "desc": "땅속 여덟 층까지 내려가는 옛 도시",
+          "season": null,
+          "site": "https://muze.gov.tr/muze-detay?DistId=DKY&SectionId=DKY01",
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "파샤바",
+          "cats": [
+            "view"
+          ],
+          "photo": "hoodoo-geology",
+          "desc": "버섯 모양 바위 기둥이 모인 계곡",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "러브 밸리",
+          "cats": [
+            "nature"
+          ],
+          "photo": "love-valley-cappadocia",
+          "desc": "기둥 바위가 솟은 계곡 산책",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "으흘라라 계곡",
+          "cats": [
+            "nature"
+          ],
+          "photo": "ihlara-valley",
+          "desc": "강을 따라 걷는 협곡 트레킹",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "ATV 투어",
+          "cats": [
+            "do"
+          ],
+          "photo": "all-terrain-vehicle",
+          "desc": "기암 계곡을 달리는 사륜 바이크",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "아바노스 도자기",
+          "cats": [
+            "do",
+            "shop"
+          ],
+          "photo": "avanos",
+          "desc": "강가 마을에서 해 보는 도자기 체험",
+          "season": null,
+          "site": "https://www.avanos.gov.tr",
+          "youtube": 0,
+          "blog": 0
+        },
+        {
+          "name": "항아리 케밥",
+          "cats": [
+            "food"
+          ],
+          "photo": "kebab",
+          "desc": "항아리를 깨서 꺼내 먹는 케밥",
+          "season": null,
+          "site": null,
+          "youtube": 0,
+          "blog": 0
+        }
+      ],
+      "trips": [],
+      "courses": [
+        {
+          "title": "레드 투어",
+          "length": "하루",
+          "stops": [
+            "괴레메 야외 박물관",
+            "파샤바",
+            "아바노스 도자기",
+            "러브 밸리"
+          ],
+          "desc": "북쪽 기암 계곡을 도는 대표 투어"
+        },
+        {
+          "title": "그린 투어",
+          "length": "하루",
+          "stops": [
+            "데린쿠유 지하 도시",
+            "으흘라라 계곡",
+            "우치히사르 성"
+          ],
+          "desc": "남쪽 지하 도시와 협곡 투어"
+        },
+        {
+          "title": "하늘에서 맞는 아침",
+          "length": "반나절",
+          "stops": [
+            "열기구 투어",
+            "우치히사르 성"
+          ],
+          "desc": "새벽 열기구와 바위 성채 전망"
+        }
+      ],
+      "cat_counts": {
+        "do": 0,
+        "view": 0,
+        "art": 0,
+        "nature": 0,
+        "shop": 0,
+        "food": 0
       }
     }
   }

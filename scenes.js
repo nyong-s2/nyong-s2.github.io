@@ -3,8 +3,8 @@ window.Scenes = (() => {
   "use strict";
   const KINDS = {
     aurora: ["tromso", "rovaniemi", "iceland"],
-    peaks: ["interlaken", "lucerne", "hallstatt", "salzburg", "zurich", "bergen", "ljubljana"],
-    sea: ["nice", "cinque_terre", "naples", "malta", "malaga", "split", "dubrovnik", "kotor", "santorini", "lisbon", "athens"],
+    peaks: ["interlaken", "lucerne", "hallstatt", "salzburg", "zurich", "bergen", "ljubljana", "zermatt", "innsbruck", "geneva", "cappadocia"],
+    sea: ["nice", "cinque_terre", "naples", "malta", "malaga", "split", "dubrovnik", "kotor", "santorini", "lisbon", "athens", "marseille", "valencia", "san_sebastian", "sicily", "mykonos"],
   };
   const TAG_KINDS = {
     aurora: "aurora", snow: "peaks", hiking: "peaks", nature: "peaks", extreme: "peaks", wildlife: "aurora",

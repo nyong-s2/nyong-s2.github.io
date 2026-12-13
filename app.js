@@ -672,14 +672,14 @@
       <p class="note">${why}</p><div class="places mini">${pick.map((p) => placeCard(c, p, "")).join("")}</div></section>`;
   }
 
-  // 근교: 직접 고른 당일치기 여행지(trips.txt, 다른 나라 포함) + 같은 나라에서 1시간 30분 이내인 60개 도시
+  // 근교: 직접 고른 당일치기 여행지(trips.txt, 다른 나라 포함) + 같은 나라에서 1시간 30분 이내인 목록의 도시
   const DAYTRIP_HOURS = 1.5;
   function dayTrips(c) {
     const same = (n, p) => p.name.startsWith(plainName(n));
     const all = nearby(c).ok, out = [];
     for (const p of tripsOf(c.id)) {
       const n = state.config.cities.find((x) => x.id !== c.id && same(x, p));
-      out.push(n ? { ...p, name: plainName(n), city: n } : p);   // 60개 도시에 있는 곳이면 그 도시 화면으로 연결
+      out.push(n ? { ...p, name: plainName(n), city: n } : p);   // 목록에 있는 도시면 그 도시 화면으로 연결
     }
     all.filter((x) => x.c.country === c.country && x.pair.hours <= DAYTRIP_HOURS && !out.some((p) => p.city === x.c))
       .sort((a, b) => a.pair.hours - b.pair.hours)
