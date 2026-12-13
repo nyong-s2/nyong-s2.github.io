@@ -170,6 +170,8 @@
     if (e.target.id !== "route-q") return;
     trip.q = e.target.value;
     $("#route-found").innerHTML = addList();
+    clearTimeout(trip.missTimer);
+    trip.missTimer = setTimeout(() => { if (trip.q.trim().length >= 2 && !addable().length && window.trackText) window.trackText("route-miss", trip.q); }, 1500);
   });
   document.addEventListener("keydown", (e) => {
     if (e.target.id !== "route-q" || e.key !== "Enter" || e.isComposing) return;
@@ -180,7 +182,7 @@
   function routeAction(b) {
     const what = b.dataset.route;
     trip.note = "";
-    if (what === "open") { trip.open = !trip.open; trip.adding = trip.open && tripCities().picked.length < 2; trip.q = ""; renderRoute(); const x = $("#route [data-route=open]"); if (x) x.focus({ preventScroll: true }); }
+    if (what === "open") { if (!trip.open) (window.track || (() => {}))("route/open", "루트 열기"); trip.open = !trip.open; trip.adding = trip.open && tripCities().picked.length < 2; trip.q = ""; renderRoute(); const x = $("#route [data-route=open]"); if (x) x.focus({ preventScroll: true }); }
     else if (what === "pick") {
       const id = b.dataset.id, { ids, picked } = tripCities(), was = picked.includes(id);
       if (ids.includes(id)) { if (was) trip.off.add(id); else trip.off.delete(id); } else if (was) trip.on.delete(id); else trip.on.add(id);
@@ -200,12 +202,13 @@
       trip.q = "";
       renderRoute();
       $("#route .r-plus").focus({ preventScroll: true });
-    } else if (what === "add") { addCity(b.dataset.id); $("#route .r-plus").focus({ preventScroll: true }); }
+    } else if (what === "add") { (window.track || (() => {}))("route/add-city", "루트에 도시 추가"); addCity(b.dataset.id); $("#route .r-plus").focus({ preventScroll: true }); }
     else if (what === "remove") {
       trip.added = trip.added.filter((id) => id !== b.dataset.id);
       renderRoute();
       $("#route .r-plus").focus({ preventScroll: true });
     } else if (what === "save") {
+      (window.track || (() => {}))("route/save-cities", "루트 도시 저장");
       const fresh = trip.plan ? trip.plan.order.filter((id) => !saved.includes(id)) : [];
       for (const id of fresh) {
         trip.off.delete(id);
@@ -236,6 +239,7 @@
     order.splice(to, 0, id);
     trip.order = order;
     trip.note = "";
+    (window.track || (() => {}))("route/reorder", "루트 순서 바꿈");
     renderRoute();
   }
   document.addEventListener("pointerdown", (e) => {
@@ -809,6 +813,7 @@
     const c = cityById(id), dlg = $("#detail"), main = $("#d-main");
     if (!c) return;
     if (state.detail !== id) {
+      (window.track || (() => {}))(`city/${id}`, `도시: ${plainName(c)}`);
       state.cat = "";
       state.course = 0;
       if (state.found && state.found.city !== id) state.found = null;
@@ -925,7 +930,7 @@
       const c = findCity(text, true);
       if (c) location.hash = `city=${c.id}`;
       else if (findTrips(text, true).length) showTrips(findTrips(text, true), text);
-      else $("#hero-msg").textContent = "찾지 못했습니다. 도시나 나라 이름, 오로라나 바다 같은 활동을 적어 보세요.";
+      else { if (window.trackText) window.trackText("search-miss", text); $("#hero-msg").textContent = "찾지 못했습니다. 도시나 나라 이름, 오로라나 바다 같은 활동을 적어 보세요."; }
     }
   });
 
@@ -934,10 +939,11 @@
     const el = (attr) => e.target.closest(`[data-${attr}]`);
     let b;
     if (e.target.id === "detail" || el("close")) closeDetail();
-    else if ((b = el("clear-saved"))) clearSaved(b.dataset.clearSaved);
+    else if ((b = el("clear-saved"))) { if (b.dataset.clearSaved === "yes") (window.track || (() => {}))("saved/clear-all", "저장 전체 지우기"); clearSaved(b.dataset.clearSaved); }
     else if ((b = el("save"))) {
       if (trip.cleared || trip.clearAsk) { trip.cleared = null; trip.clearAsk = false; }
       toggleSave(b.dataset.save);
+      if (saved.includes(b.dataset.save)) (window.track || (() => {}))(`save/${b.dataset.save.includes("/") ? "place" : "city"}/${b.dataset.save.split("/")[0]}`, "저장");
       const next = $("#panel .next");   // 추천 여행지도 바로 갱신 (추천 칸 안에서 누르면 카드가 움직이지 않게 그대로 둠)
       if (next && state.detail && !next.contains(b)) next.outerHTML = moreHTML(cityById(state.detail));
     }
