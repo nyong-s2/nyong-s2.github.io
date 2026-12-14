@@ -2,15 +2,18 @@
 (() => {
   "use strict";
   // 큰 공항이 없어 가까운 도시에서 비행기를 타는 곳
-  const NO_AIRPORT = new Set(["oxford", "bath", "bruges", "heidelberg", "lucerne", "interlaken", "hallstatt", "cinque_terre", "cesky_krumlov", "granada", "strasbourg", "salzburg", "zermatt", "toledo", "cordoba", "san_sebastian"]);
+  const NO_AIRPORT = new Set(["oxford", "bath", "bruges", "heidelberg", "lucerne", "interlaken", "hallstatt", "cinque_terre", "cesky_krumlov", "granada", "strasbourg", "salzburg", "zermatt", "toledo", "cordoba", "san_sebastian", "mont_saint_michel", "monaco", "dolomites", "amalfi", "siena", "ronda", "bled", "plitvice", "mostar"]);
   // 직항이 많은 공항. 둘 다 아니면 갈아탄다고 봄
-  const HUBS = new Set(["london", "paris", "rome", "barcelona", "madrid", "istanbul", "amsterdam", "brussels", "berlin", "munich", "zurich", "vienna", "milan", "lisbon", "dublin", "copenhagen", "oslo", "stockholm", "helsinki", "athens", "prague", "budapest", "warsaw", "edinburgh", "frankfurt", "manchester", "geneva", "hamburg"]);
+  const HUBS = new Set(["london", "paris", "rome", "barcelona", "madrid", "istanbul", "amsterdam", "brussels", "berlin", "munich", "zurich", "vienna", "milan", "lisbon", "dublin", "copenhagen", "oslo", "stockholm", "helsinki", "athens", "prague", "budapest", "warsaw", "edinburgh", "frankfurt", "manchester", "geneva", "hamburg", "cologne"]);
   // [최소 숙박, 여유로운 숙박]. 없으면 [1, 2]
   const NIGHTS = { london: [2, 4], paris: [2, 4], rome: [2, 3], barcelona: [2, 3], istanbul: [2, 3], iceland: [3, 5], prague: [2, 3], vienna: [2, 3], madrid: [2, 3],
     amsterdam: [1, 2], santorini: [2, 2], interlaken: [1, 2], tromso: [2, 3], rovaniemi: [2, 3], malta: [2, 3],
     oxford: [1, 1], bath: [1, 1], bruges: [1, 1], heidelberg: [1, 1], lucerne: [1, 1], hallstatt: [1, 1], cesky_krumlov: [1, 1], kotor: [1, 1], salzburg: [1, 2], strasbourg: [1, 1], liverpool: [1, 1], tallinn: [1, 1], riga: [1, 1], sarajevo: [1, 2], malaga: [1, 1], granada: [1, 2], cinque_terre: [1, 1],
     zermatt: [1, 2], toledo: [1, 1], cordoba: [1, 1], verona: [1, 1], bratislava: [1, 1], luxembourg: [1, 1], innsbruck: [1, 1], dresden: [1, 1], frankfurt: [1, 1],
-    san_sebastian: [1, 2], mykonos: [2, 3], cappadocia: [2, 2], sicily: [2, 4] };
+    san_sebastian: [1, 2], mykonos: [2, 3], cappadocia: [2, 2], sicily: [2, 4],
+    bordeaux: [1, 2], mont_saint_michel: [1, 1], monaco: [1, 1], cologne: [1, 1], bern: [1, 1], dolomites: [2, 4], amalfi: [2, 3], siena: [1, 1],
+    mallorca: [2, 4], ronda: [1, 1], bilbao: [1, 2], gdansk: [1, 2], bled: [1, 2], plitvice: [1, 1], mostar: [1, 1], belgrade: [1, 2],
+    bucharest: [1, 2], sofia: [1, 2], crete: [3, 5], antalya: [2, 4] };
   const MAX = 10;   // 이보다 많으면 계산이 느려짐
   const AIRPORT_HOURS = 3.5;   // 공항까지 오가고 기다리는 시간
   const LONG = 5;   // 이보다 오래 이동하면 반나절을 쓴다고 봄

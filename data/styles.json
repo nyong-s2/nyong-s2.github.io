@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T20:42:16+09:00",
+  "generated_at": "2026-12-14T18:36:00+09:00",
   "blogs_fetched_at": "2026-12-11T01:28:27+09:00",
   "months": [
     "2026-09",
@@ -55,6 +55,18 @@
       "youtube": 32,
       "blog": 149
     },
+    "bordeaux": {
+      "youtube": 0,
+      "blog": 0
+    },
+    "mont_saint_michel": {
+      "youtube": 0,
+      "blog": 0
+    },
+    "monaco": {
+      "youtube": 0,
+      "blog": 0
+    },
     "brussels": {
       "youtube": 40,
       "blog": 140
@@ -95,6 +107,10 @@
       "youtube": 32,
       "blog": 132
     },
+    "cologne": {
+      "youtube": 0,
+      "blog": 0
+    },
     "zurich": {
       "youtube": 45,
       "blog": 135
@@ -114,6 +130,10 @@
     "geneva": {
       "youtube": 19,
       "blog": 171
+    },
+    "bern": {
+      "youtube": 0,
+      "blog": 0
     },
     "vienna": {
       "youtube": 224,
@@ -167,6 +187,18 @@
       "youtube": 64,
       "blog": 137
     },
+    "dolomites": {
+      "youtube": 0,
+      "blog": 0
+    },
+    "amalfi": {
+      "youtube": 0,
+      "blog": 0
+    },
+    "siena": {
+      "youtube": 0,
+      "blog": 0
+    },
     "malta": {
       "youtube": 109,
       "blog": 138
@@ -207,6 +239,18 @@
       "youtube": 4,
       "blog": 162
     },
+    "mallorca": {
+      "youtube": 0,
+      "blog": 0
+    },
+    "ronda": {
+      "youtube": 0,
+      "blog": 0
+    },
+    "bilbao": {
+      "youtube": 0,
+      "blog": 0
+    },
     "lisbon": {
       "youtube": 256,
       "blog": 130
@@ -227,6 +271,14 @@
       "youtube": 250,
       "blog": 130
     },
+    "sofia": {
+      "youtube": 0,
+      "blog": 0
+    },
+    "bucharest": {
+      "youtube": 0,
+      "blog": 0
+    },
     "bratislava": {
       "youtube": 13,
       "blog": 175
@@ -239,9 +291,17 @@
       "youtube": 41,
       "blog": 142
     },
+    "gdansk": {
+      "youtube": 0,
+      "blog": 0
+    },
     "ljubljana": {
       "youtube": 8,
       "blog": 142
+    },
+    "bled": {
+      "youtube": 0,
+      "blog": 0
     },
     "zagreb": {
       "youtube": 20,
@@ -255,9 +315,21 @@
       "youtube": 31,
       "blog": 137
     },
+    "plitvice": {
+      "youtube": 0,
+      "blog": 0
+    },
     "sarajevo": {
       "youtube": 8,
       "blog": 200
+    },
+    "mostar": {
+      "youtube": 0,
+      "blog": 0
+    },
+    "belgrade": {
+      "youtube": 0,
+      "blog": 0
     },
     "kotor": {
       "youtube": 18,
@@ -275,6 +347,10 @@
       "youtube": 11,
       "blog": 179
     },
+    "crete": {
+      "youtube": 0,
+      "blog": 0
+    },
     "istanbul": {
       "youtube": 226,
       "blog": 131
@@ -282,6 +358,10 @@
     "cappadocia": {
       "youtube": 77,
       "blog": 130
+    },
+    "antalya": {
+      "youtube": 0,
+      "blog": 0
     },
     "copenhagen": {
       "youtube": 131,
@@ -408,7 +488,8 @@
         "salzburg",
         "tallinn",
         "rovaniemi",
-        "dresden"
+        "dresden",
+        "cologne"
       ],
       "counts": {
         "london": {
@@ -687,7 +768,8 @@
         "salzburg",
         "lucerne",
         "zermatt",
-        "innsbruck"
+        "innsbruck",
+        "dolomites"
       ],
       "counts": {
         "dublin": {
@@ -843,7 +925,13 @@
         "kotor",
         "edinburgh",
         "zermatt",
-        "innsbruck"
+        "innsbruck",
+        "dolomites",
+        "bled",
+        "plitvice",
+        "amalfi",
+        "mallorca",
+        "crete"
       ],
       "counts": {
         "edinburgh": {
@@ -1000,7 +1088,12 @@
         "tromso",
         "kotor",
         "zermatt",
-        "cappadocia"
+        "cappadocia",
+        "dolomites",
+        "plitvice",
+        "bled",
+        "mallorca",
+        "crete"
       ],
       "counts": {
         "london": {
@@ -1256,7 +1349,12 @@
         "valencia",
         "sicily",
         "san_sebastian",
-        "marseille"
+        "marseille",
+        "mallorca",
+        "crete",
+        "antalya",
+        "amalfi",
+        "monaco"
       ],
       "counts": {
         "london": {
@@ -1862,7 +1960,8 @@
         "madrid",
         "munich",
         "milan",
-        "manchester"
+        "manchester",
+        "bilbao"
       ],
       "counts": {
         "london": {
@@ -2018,7 +2117,8 @@
         "vienna",
         "london",
         "rome",
-        "dresden"
+        "dresden",
+        "bilbao"
       ],
       "counts": {
         "london": {
@@ -2644,7 +2744,13 @@
         "sarajevo",
         "bath",
         "toledo",
-        "cordoba"
+        "cordoba",
+        "mostar",
+        "crete",
+        "gdansk",
+        "sofia",
+        "belgrade",
+        "siena"
       ],
       "counts": {
         "london": {
@@ -2926,7 +3032,9 @@
         "strasbourg",
         "heidelberg",
         "ljubljana",
-        "riga"
+        "riga",
+        "mont_saint_michel",
+        "bled"
       ],
       "counts": {
         "london": {
@@ -3271,7 +3379,10 @@
         "granada",
         "valencia",
         "dresden",
-        "cordoba"
+        "cordoba",
+        "bilbao",
+        "cologne",
+        "bucharest"
       ],
       "counts": {
         "london": {
@@ -3601,7 +3712,9 @@
         "porto",
         "paris",
         "santorini",
-        "lisbon"
+        "lisbon",
+        "mont_saint_michel",
+        "cologne"
       ],
       "counts": {
         "london": {
@@ -3947,7 +4060,10 @@
         "seville",
         "porto",
         "san_sebastian",
-        "bologna"
+        "bologna",
+        "bilbao",
+        "bordeaux",
+        "siena"
       ],
       "counts": {
         "london": {
@@ -4286,7 +4402,9 @@
         "lyon",
         "strasbourg",
         "lisbon",
-        "verona"
+        "verona",
+        "bordeaux",
+        "siena"
       ],
       "counts": {
         "london": {
@@ -4520,7 +4638,8 @@
         "prague",
         "dublin",
         "brussels",
-        "bruges"
+        "bruges",
+        "cologne"
       ],
       "counts": {
         "london": {
@@ -5121,7 +5240,8 @@
         "paris",
         "london",
         "florence",
-        "istanbul"
+        "istanbul",
+        "monaco"
       ],
       "counts": {
         "london": {
@@ -5594,7 +5714,8 @@
         "budapest",
         "amsterdam",
         "madrid",
-        "mykonos"
+        "mykonos",
+        "belgrade"
       ],
       "counts": {
         "london": {
@@ -6021,7 +6142,11 @@
         "nice",
         "verona",
         "cappadocia",
-        "mykonos"
+        "mykonos",
+        "amalfi",
+        "bled",
+        "monaco",
+        "siena"
       ],
       "counts": {
         "london": {
@@ -6697,7 +6822,9 @@
         "copenhagen",
         "interlaken",
         "lucerne",
-        "rovaniemi"
+        "rovaniemi",
+        "antalya",
+        "mallorca"
       ],
       "counts": {
         "london": {
@@ -7041,7 +7168,11 @@
         "porto",
         "istanbul",
         "bratislava",
-        "vilnius"
+        "vilnius",
+        "belgrade",
+        "sofia",
+        "bucharest",
+        "mostar"
       ],
       "counts": {
         "london": {
@@ -7380,7 +7511,10 @@
         "bergen",
         "lucerne",
         "cesky_krumlov",
-        "hallstatt"
+        "hallstatt",
+        "bled",
+        "plitvice",
+        "dolomites"
       ],
       "counts": {
         "london": {
@@ -8245,7 +8379,14 @@
         "hallstatt",
         "paris",
         "venice",
-        "cappadocia"
+        "cappadocia",
+        "amalfi",
+        "mont_saint_michel",
+        "dolomites",
+        "ronda",
+        "bled",
+        "plitvice",
+        "mostar"
       ],
       "counts": {
         "london": {
@@ -8465,7 +8606,10 @@
         "lisbon",
         "granada",
         "sicily",
-        "valencia"
+        "valencia",
+        "mallorca",
+        "crete",
+        "antalya"
       ],
       "counts": {}
     },
