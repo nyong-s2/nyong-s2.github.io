@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T18:36:01+09:00",
+  "generated_at": "2026-12-14T21:10:58+09:00",
   "categories": {
     "view": "명소·전망",
     "art": "문화·예술",
@@ -18070,7 +18070,7 @@
           "season": null,
           "site": null,
           "youtube": 0,
-          "blog": 0
+          "blog": 15
         },
         {
           "name": "라 시테 뒤 뱅",
@@ -18082,8 +18082,8 @@
           "desc": "와인잔 모양 건물의 와인 박물관과 시음 전망대",
           "season": null,
           "site": null,
-          "youtube": 0,
-          "blog": 0
+          "youtube": 1,
+          "blog": 20
         },
         {
           "name": "생테밀리옹",
@@ -18095,8 +18095,8 @@
           "desc": "포도밭과 바위 속 성당이 있는 근교 와인 마을",
           "season": null,
           "site": "https://www.saint-emilion.org/",
-          "youtube": 0,
-          "blog": 0
+          "youtube": 1,
+          "blog": 14
         },
         {
           "name": "와이너리 투어",
@@ -18108,8 +18108,8 @@
           "desc": "메도크·생테밀리옹 샤토를 도는 와인 투어",
           "season": null,
           "site": null,
-          "youtube": 0,
-          "blog": 0
+          "youtube": 2,
+          "blog": 30
         },
         {
           "name": "생탕드레 대성당",
@@ -18133,7 +18133,7 @@
           "season": null,
           "site": null,
           "youtube": 0,
-          "blog": 0
+          "blog": 2
         },
         {
           "name": "생트 카트린 거리",
@@ -18145,7 +18145,7 @@
           "season": null,
           "site": null,
           "youtube": 0,
-          "blog": 0
+          "blog": 1
         },
         {
           "name": "카늘레",
@@ -18157,7 +18157,7 @@
           "season": null,
           "site": null,
           "youtube": 0,
-          "blog": 0
+          "blog": 6
         },
         {
           "name": "필라 사구",
@@ -18169,7 +18169,7 @@
           "season": null,
           "site": "https://www.ladunedupilat.com",
           "youtube": 0,
-          "blog": 0
+          "blog": 1
         }
       ],
       "trips": [
@@ -18205,12 +18205,12 @@
         }
       ],
       "cat_counts": {
-        "view": 0,
-        "art": 0,
-        "food": 0,
-        "do": 0,
-        "shop": 0,
-        "nature": 0
+        "view": 29,
+        "art": 21,
+        "food": 63,
+        "do": 32,
+        "shop": 1,
+        "nature": 1
       }
     },
     "mont_saint_michel": {
@@ -18225,7 +18225,7 @@
           "season": null,
           "site": "http://mont-saint-michel.monuments-nationaux.fr/",
           "youtube": 0,
-          "blog": 0
+          "blog": 15
         },
         {
           "name": "몽생미셸 야경",
@@ -18236,8 +18236,8 @@
           "desc": "불이 켜진 섬을 다리 위에서 보는 밤",
           "season": null,
           "site": "https://mairie-lemontsaintmichel.fr/",
-          "youtube": 0,
-          "blog": 0
+          "youtube": 1,
+          "blog": 6
         },
         {
           "name": "그랑드 뤼",
@@ -18262,7 +18262,7 @@
           "season": null,
           "site": "https://www.mere-poulard.fr/",
           "youtube": 0,
-          "blog": 0
+          "blog": 1
         },
         {
           "name": "갯벌 걷기 투어",
@@ -18347,9 +18347,9 @@
         }
       ],
       "cat_counts": {
-        "view": 0,
+        "view": 21,
         "shop": 0,
-        "food": 0,
+        "food": 1,
         "do": 0,
         "nature": 0
       }
@@ -18365,8 +18365,8 @@
           "desc": "벨 에포크 양식의 카지노와 광장",
           "season": null,
           "site": "https://www.montecarlosbm.com/en/casino-monaco/casino-monte-carlo",
-          "youtube": 0,
-          "blog": 0
+          "youtube": 3,
+          "blog": 24
         },
         {
           "name": "대공 궁전",
@@ -18378,7 +18378,7 @@
           "season": null,
           "site": "https://www.palais.mc/en/index.html",
           "youtube": 0,
-          "blog": 0
+          "blog": 14
         },
         {
           "name": "해양 박물관",
@@ -18391,7 +18391,7 @@
           "season": null,
           "site": "https://www.oceano.org/en/",
           "youtube": 0,
-          "blog": 0
+          "blog": 2
         },
         {
           "name": "모나코 대성당",
@@ -18402,8 +18402,8 @@
           "desc": "그레이스 켈리가 잠든 대성당",
           "season": null,
           "site": "https://cathedrale.diocese.mc",
-          "youtube": 0,
-          "blog": 0
+          "youtube": 1,
+          "blog": 10
         },
         {
           "name": "모나코 그랑프리",
@@ -18420,8 +18420,8 @@
             ]
           },
           "site": null,
-          "youtube": 0,
-          "blog": 0
+          "youtube": 2,
+          "blog": 17
         },
         {
           "name": "에르퀼 항구",
@@ -18433,7 +18433,7 @@
           "season": null,
           "site": "https://www.ports-monaco.com/en/the-hercule-port.html",
           "youtube": 0,
-          "blog": 0
+          "blog": 6
         },
         {
           "name": "모나코 빌",
@@ -18445,7 +18445,7 @@
           "season": null,
           "site": null,
           "youtube": 0,
-          "blog": 0
+          "blog": 2
         },
         {
           "name": "자르댕 엑조티크",
@@ -18457,7 +18457,7 @@
           "season": null,
           "site": "https://www.jardin-exotique.mc/",
           "youtube": 0,
-          "blog": 0
+          "blog": 1
         },
         {
           "name": "라르보토 해변",
@@ -18469,7 +18469,7 @@
           "season": null,
           "site": null,
           "youtube": 0,
-          "blog": 0
+          "blog": 1
         },
         {
           "name": "카페 드 파리",
@@ -18515,11 +18515,11 @@
         }
       ],
       "cat_counts": {
-        "view": 0,
-        "kid": 0,
-        "art": 0,
-        "do": 0,
-        "nature": 0,
+        "view": 43,
+        "kid": 2,
+        "art": 2,
+        "do": 19,
+        "nature": 2,
         "food": 0
       }
     },
@@ -18534,8 +18534,8 @@
           "desc": "157m 쌍둥이 첨탑의 고딕 대성당과 계단 전망",
           "season": null,
           "site": "https://www.koelner-dom.de/",
-          "youtube": 0,
-          "blog": 0
+          "youtube": 8,
+          "blog": 81
         },
         {
           "name": "호엔촐레른 다리",
@@ -18546,8 +18546,8 @@
           "desc": "자물쇠가 가득한 철교와 대성당 야경",
           "season": null,
           "site": null,
-          "youtube": 0,
-          "blog": 0
+          "youtube": 1,
+          "blog": 8
         },
         {
           "name": "쾰른 크리스마스 마켓",
@@ -18565,8 +18565,8 @@
             ]
           },
           "site": null,
-          "youtube": 0,
-          "blog": 0
+          "youtube": 2,
+          "blog": 14
         },
         {
           "name": "초콜릿 박물관",
@@ -18579,7 +18579,7 @@
           "season": null,
           "site": "https://www.schokoladenmuseum.de",
           "youtube": 0,
-          "blog": 0
+          "blog": 2
         },
         {
           "name": "루트비히 미술관",
@@ -18591,7 +18591,7 @@
           "season": null,
           "site": "https://www.museum-ludwig.de/",
           "youtube": 0,
-          "blog": 0
+          "blog": 1
         },
         {
           "name": "로마 게르만 박물관",
@@ -18615,7 +18615,7 @@
           "season": null,
           "site": null,
           "youtube": 0,
-          "blog": 0
+          "blog": 6
         },
         {
           "name": "라인강 유람선",
@@ -18657,7 +18657,7 @@
           },
           "site": null,
           "youtube": 0,
-          "blog": 0
+          "blog": 2
         },
         {
           "name": "4711 하우스",
@@ -18669,7 +18669,7 @@
           "season": null,
           "site": "https://4711.com",
           "youtube": 0,
-          "blog": 0
+          "blog": 6
         }
       ],
       "trips": [
@@ -18719,12 +18719,12 @@
         }
       ],
       "cat_counts": {
-        "view": 0,
-        "do": 0,
-        "food": 0,
-        "kid": 0,
-        "art": 0,
-        "shop": 0
+        "view": 89,
+        "do": 17,
+        "food": 21,
+        "kid": 2,
+        "art": 1,
+        "shop": 6
       }
     },
     "bern": {
@@ -18738,8 +18738,8 @@
           "desc": "매시 인형이 움직이는 중세 시계탑",
           "season": null,
           "site": null,
-          "youtube": 0,
-          "blog": 0
+          "youtube": 1,
+          "blog": 26
         },
         {
           "name": "베른 구시가지",
@@ -18751,7 +18751,7 @@
           "season": null,
           "site": "https://weltkulturerbebern.ch",
           "youtube": 0,
-          "blog": 0
+          "blog": 14
         },
         {
           "name": "베른 대성당",
@@ -18763,7 +18763,7 @@
           "season": null,
           "site": "https://www.bernermuenster.ch",
           "youtube": 0,
-          "blog": 0
+          "blog": 11
         },
         {
           "name": "아인슈타인 하우스",
@@ -18775,7 +18775,7 @@
           "season": null,
           "site": "https://www.einstein-bern.ch",
           "youtube": 0,
-          "blog": 0
+          "blog": 2
         },
         {
           "name": "곰 공원",
@@ -18787,8 +18787,8 @@
           "desc": "강가에서 곰을 보는 공원",
           "season": null,
           "site": "https://tierpark-bern.ch/baerenpark",
-          "youtube": 0,
-          "blog": 0
+          "youtube": 1,
+          "blog": 35
         },
         {
           "name": "연방 의사당",
@@ -18800,7 +18800,7 @@
           "season": null,
           "site": null,
           "youtube": 0,
-          "blog": 0
+          "blog": 1
         },
         {
           "name": "아레강 수영",
@@ -18819,8 +18819,8 @@
             ]
           },
           "site": null,
-          "youtube": 0,
-          "blog": 0
+          "youtube": 1,
+          "blog": 6
         },
         {
           "name": "파울 클레 센터",
@@ -18857,7 +18857,7 @@
           "season": null,
           "site": null,
           "youtube": 0,
-          "blog": 0
+          "blog": 1
         }
       ],
       "trips": [
@@ -18891,11 +18891,11 @@
         }
       ],
       "cat_counts": {
-        "view": 0,
-        "art": 0,
-        "kid": 0,
-        "nature": 0,
-        "do": 0
+        "view": 35,
+        "art": 2,
+        "kid": 36,
+        "nature": 41,
+        "do": 7
       }
     },
     "dolomites": {
@@ -18910,8 +18910,8 @@
           "desc": "칼날처럼 솟은 능선 전망대",
           "season": null,
           "site": null,
-          "youtube": 0,
-          "blog": 0
+          "youtube": 34,
+          "blog": 11
         },
         {
           "name": "트레 치메 디 라바레도",
@@ -18932,8 +18932,8 @@
             ]
           },
           "site": null,
-          "youtube": 0,
-          "blog": 0
+          "youtube": 35,
+          "blog": 7
         },
         {
           "name": "브라이에스 호수",
@@ -18944,8 +18944,8 @@
           "desc": "나룻배가 떠 있는 에메랄드빛 호수",
           "season": null,
           "site": null,
-          "youtube": 0,
-          "blog": 0
+          "youtube": 14,
+          "blog": 11
         },
         {
           "name": "알페 디 시우시",
@@ -18957,8 +18957,8 @@
           "desc": "유럽에서 가장 넓은 고원 초원",
           "season": null,
           "site": null,
-          "youtube": 0,
-          "blog": 0
+          "youtube": 14,
+          "blog": 7
         },
         {
           "name": "카레자 호수",
@@ -18982,8 +18982,8 @@
           "desc": "나무 조각 공방이 있는 산골 마을",
           "season": null,
           "site": "https://www.comune.ortisei.bz.it",
-          "youtube": 0,
-          "blog": 0
+          "youtube": 8,
+          "blog": 6
         },
         {
           "name": "코르티나 담페초",
@@ -18995,8 +18995,8 @@
           "desc": "2026 동계올림픽을 치른 산악 도시",
           "season": null,
           "site": "https://www.comunecortinadampezzo.bl.it/",
-          "youtube": 0,
-          "blog": 0
+          "youtube": 4,
+          "blog": 7
         },
         {
           "name": "셀라 론다 스키",
@@ -19028,8 +19028,8 @@
           "desc": "케이블카 전망대와 옛 전쟁 터널",
           "season": null,
           "site": null,
-          "youtube": 0,
-          "blog": 0
+          "youtube": 5,
+          "blog": 3
         },
         {
           "name": "산타 막달레나",
@@ -19040,8 +19040,8 @@
           "desc": "교회 뒤로 봉우리가 서는 사진 명소",
           "season": null,
           "site": "https://www.comune.funes.bz.it/it",
-          "youtube": 0,
-          "blog": 0
+          "youtube": 6,
+          "blog": 2
         }
       ],
       "trips": [
@@ -19076,10 +19076,10 @@
         }
       ],
       "cat_counts": {
-        "view": 0,
-        "nature": 0,
-        "do": 0,
-        "shop": 0
+        "view": 72,
+        "nature": 94,
+        "do": 65,
+        "shop": 14
       }
     },
     "amalfi": {
@@ -19093,8 +19093,8 @@
           "desc": "절벽 따라 쌓인 파스텔빛 마을",
           "season": null,
           "site": "https://comune.positano.sa.it/",
-          "youtube": 0,
-          "blog": 0
+          "youtube": 6,
+          "blog": 81
         },
         {
           "name": "아말피 대성당",
@@ -19106,7 +19106,7 @@
           "season": null,
           "site": null,
           "youtube": 0,
-          "blog": 0
+          "blog": 3
         },
         {
           "name": "라벨로",
@@ -19119,7 +19119,7 @@
           "season": null,
           "site": "https://www.comune.ravello.sa.it",
           "youtube": 0,
-          "blog": 0
+          "blog": 9
         },
         {
           "name": "빌라 침브로네",
@@ -19131,7 +19131,7 @@
           "desc": "바다를 내려다보는 '무한의 테라스'",
           "season": null,
           "site": null,
-          "youtube": 0,
+          "youtube": 1,
           "blog": 0
         },
         {
@@ -19157,7 +19157,7 @@
           "season": null,
           "site": null,
           "youtube": 0,
-          "blog": 0
+          "blog": 12
         },
         {
           "name": "푸로레",
@@ -19168,8 +19168,8 @@
           "desc": "절벽 사이 작은 피오르 해변",
           "season": null,
           "site": "https://www.comune.furore.sa.it/",
-          "youtube": 0,
-          "blog": 0
+          "youtube": 1,
+          "blog": 7
         },
         {
           "name": "아트라니",
@@ -19181,7 +19181,7 @@
           "season": null,
           "site": "https://www.comune.atrani.sa.it/",
           "youtube": 0,
-          "blog": 0
+          "blog": 1
         },
         {
           "name": "에메랄드 동굴",
@@ -19226,10 +19226,10 @@
         }
       ],
       "cat_counts": {
-        "view": 0,
-        "nature": 0,
+        "view": 95,
+        "nature": 29,
         "food": 0,
-        "do": 0
+        "do": 12
       }
     },
     "siena": {
@@ -19243,8 +19243,8 @@
           "desc": "조개 모양으로 기울어진 광장",
           "season": null,
           "site": null,
-          "youtube": 0,
-          "blog": 0
+          "youtube": 1,
+          "blog": 33
         },
         {
           "name": "팔리오",
@@ -19274,8 +19274,8 @@
           "desc": "흑백 줄무늬와 바닥 모자이크",
           "season": null,
           "site": "https://www.operaduomo.siena.it",
-          "youtube": 0,
-          "blog": 0
+          "youtube": 2,
+          "blog": 24
         },
         {
           "name": "만자 탑",
@@ -19287,7 +19287,7 @@
           "season": null,
           "site": null,
           "youtube": 0,
-          "blog": 0
+          "blog": 1
         },
         {
           "name": "푸블리코 궁전",
@@ -19299,7 +19299,7 @@
           "season": null,
           "site": null,
           "youtube": 0,
-          "blog": 0
+          "blog": 4
         },
         {
           "name": "발 도르차",
@@ -19324,7 +19324,7 @@
           "season": null,
           "site": null,
           "youtube": 0,
-          "blog": 0
+          "blog": 2
         },
         {
           "name": "판포르테",
@@ -19336,7 +19336,7 @@
           "season": null,
           "site": null,
           "youtube": 0,
-          "blog": 0
+          "blog": 1
         },
         {
           "name": "산타 마리아 델라 스칼라",
@@ -19403,11 +19403,11 @@
         }
       ],
       "cat_counts": {
-        "view": 0,
+        "view": 46,
         "do": 0,
-        "art": 0,
+        "art": 27,
         "nature": 0,
-        "food": 0
+        "food": 3
       }
     },
     "mallorca": {
@@ -19421,8 +19421,8 @@
           "desc": "바다를 내려다보는 고딕 대성당",
           "season": null,
           "site": "https://catedraldemallorca.org/",
-          "youtube": 0,
-          "blog": 0
+          "youtube": 1,
+          "blog": 13
         },
         {
           "name": "벨베르 성",
@@ -19446,8 +19446,8 @@
           "desc": "나무 열차로 산을 넘는 길",
           "season": null,
           "site": "https://trendesoller.com/",
-          "youtube": 0,
-          "blog": 0
+          "youtube": 15,
+          "blog": 19
         },
         {
           "name": "발데모사",
@@ -19458,8 +19458,8 @@
           "desc": "쇼팽이 머문 수도원 마을",
           "season": null,
           "site": "https://ajvalldemossa.net",
-          "youtube": 0,
-          "blog": 0
+          "youtube": 12,
+          "blog": 20
         },
         {
           "name": "포르멘토르 곶",
@@ -19472,7 +19472,7 @@
           "season": null,
           "site": null,
           "youtube": 0,
-          "blog": 0
+          "blog": 2
         },
         {
           "name": "드라크 동굴",
@@ -19484,8 +19484,8 @@
           "desc": "지하 호수 위 음악회",
           "season": null,
           "site": "https://www.cuevasdeldrach.com/",
-          "youtube": 0,
-          "blog": 0
+          "youtube": 1,
+          "blog": 1
         },
         {
           "name": "트라문타나 산맥",
@@ -19497,8 +19497,8 @@
           "desc": "세계유산 산길 드라이브와 하이킹",
           "season": null,
           "site": null,
-          "youtube": 0,
-          "blog": 0
+          "youtube": 1,
+          "blog": 4
         },
         {
           "name": "데이아",
@@ -19509,8 +19509,8 @@
           "desc": "산비탈 돌집 마을",
           "season": null,
           "site": "https://www.ajdeia.net/",
-          "youtube": 0,
-          "blog": 0
+          "youtube": 1,
+          "blog": 8
         },
         {
           "name": "엔사이마다",
@@ -19522,7 +19522,7 @@
           "season": null,
           "site": null,
           "youtube": 0,
-          "blog": 0
+          "blog": 1
         },
         {
           "name": "알무다이나 궁전",
@@ -19582,11 +19582,11 @@
         }
       ],
       "cat_counts": {
-        "view": 0,
-        "do": 0,
-        "nature": 0,
-        "kid": 0,
-        "food": 0
+        "view": 65,
+        "do": 37,
+        "nature": 9,
+        "kid": 2,
+        "food": 1
       }
     },
     "ronda": {
@@ -19600,8 +19600,8 @@
           "desc": "120m 협곡을 잇는 다리",
           "season": null,
           "site": null,
-          "youtube": 0,
-          "blog": 0
+          "youtube": 7,
+          "blog": 58
         },
         {
           "name": "아시니포 유적",
@@ -19639,7 +19639,7 @@
           "season": null,
           "site": null,
           "youtube": 0,
-          "blog": 0
+          "blog": 12
         },
         {
           "name": "타호 협곡",
@@ -19651,7 +19651,7 @@
           "season": null,
           "site": null,
           "youtube": 0,
-          "blog": 0
+          "blog": 6
         }
       ],
       "trips": [
@@ -19683,9 +19683,9 @@
         }
       ],
       "cat_counts": {
-        "view": 0,
-        "art": 0,
-        "nature": 0
+        "view": 67,
+        "art": 12,
+        "nature": 6
       }
     },
     "bilbao": {
@@ -19700,8 +19700,8 @@
           "desc": "티타늄 물결 모양의 미술관",
           "season": null,
           "site": "https://www.guggenheim-bilbao.eus/",
-          "youtube": 0,
-          "blog": 0
+          "youtube": 6,
+          "blog": 81
         },
         {
           "name": "퍼피",
@@ -19713,7 +19713,7 @@
           "season": null,
           "site": null,
           "youtube": 0,
-          "blog": 0
+          "blog": 4
         },
         {
           "name": "마망",
@@ -19725,7 +19725,7 @@
           "season": null,
           "site": null,
           "youtube": 0,
-          "blog": 0
+          "blog": 2
         },
         {
           "name": "카스코 비에호",
@@ -19738,7 +19738,7 @@
           "season": null,
           "site": null,
           "youtube": 0,
-          "blog": 0
+          "blog": 4
         },
         {
           "name": "누에바 광장",
@@ -19762,7 +19762,7 @@
           "season": null,
           "site": "https://funicularartxanda.bilbao.eus/",
           "youtube": 0,
-          "blog": 0
+          "blog": 6
         },
         {
           "name": "비스카야 다리",
@@ -19775,7 +19775,7 @@
           "season": null,
           "site": "https://puente-colgante.com/",
           "youtube": 0,
-          "blog": 0
+          "blog": 1
         },
         {
           "name": "산 마메스",
@@ -19787,7 +19787,7 @@
           "season": null,
           "site": "https://sanmames.athletic-club.eus/",
           "youtube": 0,
-          "blog": 0
+          "blog": 3
         },
         {
           "name": "리베라 시장",
@@ -19799,7 +19799,7 @@
           "season": null,
           "site": "https://bilbaozerbitzuak.bilbao.eus/inicio/mercado-de-la-ribera/",
           "youtube": 0,
-          "blog": 0
+          "blog": 2
         },
         {
           "name": "빌바오 미술관",
@@ -19811,7 +19811,7 @@
           "season": null,
           "site": "https://bilbaomuseoa.eus/",
           "youtube": 0,
-          "blog": 0
+          "blog": 3
         },
         {
           "name": "수비수리 다리",
@@ -19858,11 +19858,11 @@
         }
       ],
       "cat_counts": {
-        "art": 0,
-        "view": 0,
-        "food": 0,
-        "do": 0,
-        "music": 0
+        "art": 88,
+        "view": 91,
+        "food": 6,
+        "do": 1,
+        "music": 3
       }
     },
     "gdansk": {
@@ -19877,7 +19877,7 @@
           "season": null,
           "site": null,
           "youtube": 0,
-          "blog": 0
+          "blog": 11
         },
         {
           "name": "넵튠 분수",
@@ -19889,7 +19889,7 @@
           "season": null,
           "site": null,
           "youtube": 0,
-          "blog": 0
+          "blog": 4
         },
         {
           "name": "중세 크레인",
@@ -19913,7 +19913,7 @@
           "season": null,
           "site": "https://bazylikamariacka.gdansk.pl/",
           "youtube": 0,
-          "blog": 0
+          "blog": 2
         },
         {
           "name": "제2차 세계대전 박물관",
@@ -19925,7 +19925,7 @@
           "season": null,
           "site": "https://muzeum1939.pl",
           "youtube": 0,
-          "blog": 0
+          "blog": 4
         },
         {
           "name": "유럽 연대 센터",
@@ -19937,7 +19937,7 @@
           "season": null,
           "site": "https://www.ecs.gda.pl",
           "youtube": 0,
-          "blog": 0
+          "blog": 2
         },
         {
           "name": "베스테르플라테",
@@ -19949,7 +19949,7 @@
           "season": null,
           "site": null,
           "youtube": 0,
-          "blog": 0
+          "blog": 1
         },
         {
           "name": "소포트",
@@ -19960,8 +19960,8 @@
           "desc": "긴 나무 부두가 있는 해변 도시",
           "season": null,
           "site": null,
-          "youtube": 0,
-          "blog": 0
+          "youtube": 1,
+          "blog": 18
         }
       ],
       "trips": [
@@ -19997,9 +19997,9 @@
         }
       ],
       "cat_counts": {
-        "view": 0,
-        "art": 0,
-        "nature": 0
+        "view": 15,
+        "art": 7,
+        "nature": 19
       }
     },
     "bled": {
@@ -20014,7 +20014,7 @@
           "season": null,
           "site": null,
           "youtube": 0,
-          "blog": 0
+          "blog": 33
         },
         {
           "name": "블레드 성",
@@ -20025,8 +20025,8 @@
           "desc": "절벽 위에서 호수를 내려다보는 성",
           "season": null,
           "site": "https://www.blejski-grad.si/en/",
-          "youtube": 0,
-          "blog": 0
+          "youtube": 2,
+          "blog": 54
         },
         {
           "name": "플레트나 보트",
@@ -20038,7 +20038,7 @@
           "season": null,
           "site": null,
           "youtube": 0,
-          "blog": 0
+          "blog": 18
         },
         {
           "name": "블레드 크림 케이크",
@@ -20050,7 +20050,7 @@
           "season": null,
           "site": null,
           "youtube": 0,
-          "blog": 0
+          "blog": 7
         },
         {
           "name": "빈트가르 협곡",
@@ -20073,8 +20073,8 @@
             ]
           },
           "site": null,
-          "youtube": 0,
-          "blog": 0
+          "youtube": 1,
+          "blog": 5
         },
         {
           "name": "보힌 호수",
@@ -20086,7 +20086,7 @@
           "season": null,
           "site": null,
           "youtube": 0,
-          "blog": 0
+          "blog": 11
         },
         {
           "name": "블레드 호수 산책",
@@ -20110,7 +20110,7 @@
           "season": null,
           "site": "https://www.tnp.si/",
           "youtube": 0,
-          "blog": 0
+          "blog": 1
         }
       ],
       "trips": [],
@@ -20137,10 +20137,10 @@
         }
       ],
       "cat_counts": {
-        "view": 0,
-        "do": 0,
-        "food": 0,
-        "nature": 0
+        "view": 70,
+        "do": 18,
+        "food": 7,
+        "nature": 17
       }
     },
     "plitvice": {
@@ -20154,8 +20154,8 @@
           "desc": "계단식 호수 16개가 이어진 국립공원",
           "season": null,
           "site": "https://np-plitvicka-jezera.hr",
-          "youtube": 0,
-          "blog": 0
+          "youtube": 4,
+          "blog": 82
         },
         {
           "name": "라스토케",
@@ -20166,8 +20166,8 @@
           "desc": "물레방아 집이 모인 근처 마을",
           "season": null,
           "site": null,
-          "youtube": 0,
-          "blog": 0
+          "youtube": 1,
+          "blog": 11
         }
       ],
       "trips": [
@@ -20181,8 +20181,8 @@
       ],
       "courses": [],
       "cat_counts": {
-        "nature": 0,
-        "view": 0
+        "nature": 86,
+        "view": 12
       }
     },
     "mostar": {
@@ -20197,7 +20197,7 @@
           "season": null,
           "site": null,
           "youtube": 0,
-          "blog": 0
+          "blog": 52
         },
         {
           "name": "다리 다이빙",
@@ -20216,7 +20216,7 @@
           },
           "site": null,
           "youtube": 0,
-          "blog": 0
+          "blog": 2
         },
         {
           "name": "블라가이 테키야",
@@ -20228,7 +20228,7 @@
           "season": null,
           "site": null,
           "youtube": 0,
-          "blog": 0
+          "blog": 6
         },
         {
           "name": "크라비체 폭포",
@@ -20240,7 +20240,7 @@
           "season": null,
           "site": "http://www.kravica.ba",
           "youtube": 0,
-          "blog": 0
+          "blog": 3
         },
         {
           "name": "포치텔",
@@ -20252,7 +20252,7 @@
           "season": null,
           "site": null,
           "youtube": 0,
-          "blog": 0
+          "blog": 5
         },
         {
           "name": "체바피",
@@ -20264,7 +20264,7 @@
           "season": null,
           "site": null,
           "youtube": 0,
-          "blog": 0
+          "blog": 4
         }
       ],
       "trips": [
@@ -20306,10 +20306,10 @@
         }
       ],
       "cat_counts": {
-        "view": 0,
-        "do": 0,
-        "nature": 0,
-        "food": 0
+        "view": 58,
+        "do": 2,
+        "nature": 3,
+        "food": 4
       }
     },
     "belgrade": {
@@ -20324,7 +20324,7 @@
           "season": null,
           "site": "https://www.beogradskatvrdjava.co.rs/",
           "youtube": 0,
-          "blog": 0
+          "blog": 18
         },
         {
           "name": "성 사바 성당",
@@ -20336,7 +20336,7 @@
           "season": null,
           "site": "https://hramsvetogsave.rs",
           "youtube": 0,
-          "blog": 0
+          "blog": 16
         },
         {
           "name": "크네즈 미하일로바 거리",
@@ -20348,7 +20348,7 @@
           "season": null,
           "site": null,
           "youtube": 0,
-          "blog": 0
+          "blog": 4
         },
         {
           "name": "스카다를리야",
@@ -20361,7 +20361,7 @@
           "season": null,
           "site": null,
           "youtube": 0,
-          "blog": 0
+          "blog": 4
         },
         {
           "name": "제문",
@@ -20373,7 +20373,7 @@
           "season": null,
           "site": "https://www.zemun.rs/",
           "youtube": 0,
-          "blog": 0
+          "blog": 1
         },
         {
           "name": "니콜라 테슬라 박물관",
@@ -20386,7 +20386,7 @@
           "season": null,
           "site": "https://nikolateslamuseum.org/",
           "youtube": 0,
-          "blog": 0
+          "blog": 3
         },
         {
           "name": "유고슬라비아 박물관",
@@ -20398,7 +20398,7 @@
           "season": null,
           "site": "https://www.mij.rs",
           "youtube": 0,
-          "blog": 0
+          "blog": 2
         },
         {
           "name": "아다 치간리야",
@@ -20410,7 +20410,7 @@
           "season": null,
           "site": "https://www.adaciganlija.rs/",
           "youtube": 0,
-          "blog": 0
+          "blog": 1
         },
         {
           "name": "플레스카비차",
@@ -20456,13 +20456,13 @@
         }
       ],
       "cat_counts": {
-        "view": 0,
-        "shop": 0,
-        "food": 0,
-        "music": 0,
-        "art": 0,
-        "kid": 0,
-        "nature": 0
+        "view": 31,
+        "shop": 4,
+        "food": 4,
+        "music": 4,
+        "art": 5,
+        "kid": 3,
+        "nature": 1
       }
     },
     "bucharest": {
@@ -20477,7 +20477,7 @@
           "season": null,
           "site": null,
           "youtube": 0,
-          "blog": 0
+          "blog": 12
         },
         {
           "name": "리프스카니 구시가",
@@ -20502,7 +20502,7 @@
           "season": null,
           "site": null,
           "youtube": 0,
-          "blog": 0
+          "blog": 2
         },
         {
           "name": "루마니아 아테네움",
@@ -20515,7 +20515,7 @@
           "season": null,
           "site": null,
           "youtube": 0,
-          "blog": 0
+          "blog": 2
         },
         {
           "name": "스타브로폴레오스 수도원",
@@ -20527,7 +20527,7 @@
           "season": null,
           "site": "https://www.stavropoleos.ro",
           "youtube": 0,
-          "blog": 0
+          "blog": 3
         },
         {
           "name": "카르투레슈티 서점",
@@ -20551,7 +20551,7 @@
           "season": null,
           "site": null,
           "youtube": 0,
-          "blog": 0
+          "blog": 2
         },
         {
           "name": "마을 박물관",
@@ -20564,7 +20564,7 @@
           "season": null,
           "site": "https://www.muzeul-satului.ro/",
           "youtube": 0,
-          "blog": 0
+          "blog": 1
         },
         {
           "name": "개선문",
@@ -20576,7 +20576,7 @@
           "season": null,
           "site": null,
           "youtube": 0,
-          "blog": 0
+          "blog": 8
         }
       ],
       "trips": [
@@ -20611,12 +20611,12 @@
         }
       ],
       "cat_counts": {
-        "view": 0,
-        "food": 0,
-        "music": 0,
+        "view": 22,
+        "food": 2,
+        "music": 2,
         "shop": 0,
-        "kid": 0,
-        "art": 0
+        "kid": 1,
+        "art": 1
       }
     },
     "sofia": {
@@ -20643,7 +20643,7 @@
           "season": null,
           "site": "https://boyanachurch.info/",
           "youtube": 0,
-          "blog": 0
+          "blog": 3
         },
         {
           "name": "비토샤 산",
@@ -20656,7 +20656,7 @@
           "season": null,
           "site": null,
           "youtube": 0,
-          "blog": 0
+          "blog": 1
         },
         {
           "name": "비토샤 거리",
@@ -20668,8 +20668,8 @@
           "desc": "산이 보이는 보행자 거리",
           "season": null,
           "site": null,
-          "youtube": 0,
-          "blog": 0
+          "youtube": 1,
+          "blog": 8
         },
         {
           "name": "성 게오르기 로툰다",
@@ -20681,7 +20681,7 @@
           "season": null,
           "site": null,
           "youtube": 0,
-          "blog": 0
+          "blog": 2
         },
         {
           "name": "반야 바시 모스크",
@@ -20704,8 +20704,8 @@
           "desc": "분수 공원 앞 문화 궁전",
           "season": null,
           "site": "https://www.ndk.bg",
-          "youtube": 0,
-          "blog": 0
+          "youtube": 1,
+          "blog": 3
         },
         {
           "name": "중앙 시장",
@@ -20741,7 +20741,7 @@
           "season": null,
           "site": null,
           "youtube": 0,
-          "blog": 0
+          "blog": 6
         }
       ],
       "trips": [
@@ -20784,12 +20784,12 @@
         }
       ],
       "cat_counts": {
-        "view": 0,
-        "art": 0,
-        "nature": 0,
-        "do": 0,
-        "shop": 0,
-        "food": 0
+        "view": 6,
+        "art": 9,
+        "nature": 1,
+        "do": 1,
+        "shop": 9,
+        "food": 9
       }
     },
     "crete": {
@@ -20804,8 +20804,8 @@
           "desc": "미노아 문명의 궁전 유적",
           "season": null,
           "site": null,
-          "youtube": 0,
-          "blog": 0
+          "youtube": 2,
+          "blog": 13
         },
         {
           "name": "헤라클리온 고고학 박물관",
@@ -20817,7 +20817,7 @@
           "season": null,
           "site": null,
           "youtube": 0,
-          "blog": 0
+          "blog": 3
         },
         {
           "name": "하니아 구항구",
@@ -20829,8 +20829,8 @@
           "desc": "베네치아 시대 등대가 있는 항구",
           "season": null,
           "site": null,
-          "youtube": 0,
-          "blog": 0
+          "youtube": 8,
+          "blog": 21
         },
         {
           "name": "엘라포니시 해변",
@@ -20851,8 +20851,8 @@
             ]
           },
           "site": null,
-          "youtube": 0,
-          "blog": 0
+          "youtube": 3,
+          "blog": 8
         },
         {
           "name": "발로스 라군",
@@ -20874,7 +20874,7 @@
           },
           "site": null,
           "youtube": 0,
-          "blog": 0
+          "blog": 15
         },
         {
           "name": "사마리아 협곡",
@@ -20896,8 +20896,8 @@
             ]
           },
           "site": null,
-          "youtube": 0,
-          "blog": 0
+          "youtube": 1,
+          "blog": 1
         },
         {
           "name": "레팀노",
@@ -20908,8 +20908,8 @@
           "desc": "베네치아 요새가 있는 옛 도시",
           "season": null,
           "site": "https://www.rethymno.gr/",
-          "youtube": 0,
-          "blog": 0
+          "youtube": 1,
+          "blog": 10
         },
         {
           "name": "스피날롱가",
@@ -20922,7 +20922,7 @@
           "season": null,
           "site": null,
           "youtube": 0,
-          "blog": 0
+          "blog": 1
         },
         {
           "name": "크레타 음식",
@@ -20934,7 +20934,7 @@
           "season": null,
           "site": null,
           "youtube": 0,
-          "blog": 0
+          "blog": 1
         },
         {
           "name": "아기오스 니콜라오스",
@@ -20946,7 +20946,7 @@
           "season": null,
           "site": "https://www.agiosnikolaoscrete.com",
           "youtube": 0,
-          "blog": 0
+          "blog": 2
         }
       ],
       "trips": [],
@@ -20971,11 +20971,11 @@
         }
       ],
       "cat_counts": {
-        "art": 0,
-        "view": 0,
-        "food": 0,
-        "nature": 0,
-        "do": 0
+        "art": 18,
+        "view": 51,
+        "food": 30,
+        "nature": 25,
+        "do": 2
       }
     },
     "antalya": {
@@ -20989,8 +20989,8 @@
           "desc": "성벽 안 오스만 시대 구시가",
           "season": null,
           "site": null,
-          "youtube": 0,
-          "blog": 0
+          "youtube": 1,
+          "blog": 14
         },
         {
           "name": "하드리아누스의 문",
@@ -21002,7 +21002,7 @@
           "season": null,
           "site": null,
           "youtube": 0,
-          "blog": 0
+          "blog": 8
         },
         {
           "name": "뒤덴 폭포",
@@ -21014,7 +21014,7 @@
           "season": null,
           "site": null,
           "youtube": 0,
-          "blog": 0
+          "blog": 2
         },
         {
           "name": "콘얄트 해변",
@@ -21036,7 +21036,7 @@
           },
           "site": null,
           "youtube": 0,
-          "blog": 0
+          "blog": 3
         },
         {
           "name": "안탈리아 고고학 박물관",
@@ -21048,7 +21048,7 @@
           "season": null,
           "site": null,
           "youtube": 0,
-          "blog": 0
+          "blog": 1
         },
         {
           "name": "아스펜도스 극장",
@@ -21060,7 +21060,7 @@
           "season": null,
           "site": null,
           "youtube": 0,
-          "blog": 0
+          "blog": 1
         },
         {
           "name": "페르게",
@@ -21072,7 +21072,7 @@
           "season": null,
           "site": null,
           "youtube": 0,
-          "blog": 0
+          "blog": 3
         },
         {
           "name": "타흐탈리 산 케이블카",
@@ -21083,7 +21083,7 @@
           "desc": "2,365m 정상까지 오르는 케이블카",
           "season": null,
           "site": null,
-          "youtube": 0,
+          "youtube": 1,
           "blog": 0
         },
         {
@@ -21095,8 +21095,8 @@
           "desc": "도시의 상징인 홈 파인 첨탑",
           "season": null,
           "site": null,
-          "youtube": 0,
-          "blog": 0
+          "youtube": 1,
+          "blog": 1
         }
       ],
       "trips": [
@@ -21145,9 +21145,9 @@
         }
       ],
       "cat_counts": {
-        "view": 0,
-        "nature": 0,
-        "art": 0
+        "view": 21,
+        "nature": 5,
+        "art": 5
       }
     }
   }

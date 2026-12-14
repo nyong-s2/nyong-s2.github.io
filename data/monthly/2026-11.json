@@ -1,12 +1,12 @@
 {
   "month": "2026-11",
   "label": "2026년 11월",
-  "collected_at": "2026-12-13T20:40:51+09:00",
+  "collected_at": "2026-12-14T21:09:27+09:00",
   "sources_collected_at": {
-    "youtube": "2026-12-13T20:40:51+09:00",
-    "naver_datalab": "2026-12-13T20:40:44+09:00"
+    "youtube": "2026-12-14T21:09:27+09:00",
+    "naver_datalab": "2026-12-14T21:09:20+09:00"
   },
-  "built_at": "2026-12-14T18:35:58+09:00",
+  "built_at": "2026-12-14T21:10:04+09:00",
   "ranking_available": true,
   "ranking_note": null,
   "compare_months": [
@@ -489,6 +489,71 @@
       "rank": 6
     },
     {
+      "id": "dolomites",
+      "name_ko": "돌로미티",
+      "name_en": "Dolomites",
+      "country": "이탈리아",
+      "score": 0.1979,
+      "sources": {
+        "youtube": {
+          "recent": 175,
+          "prev": {
+            "2026-08": 130,
+            "2026-09": 75,
+            "2026-10": 100
+          },
+          "prev_avg": 101.6667,
+          "growth": 0.7213,
+          "min_prev_avg": 20,
+          "used": true,
+          "views_reference": {
+            "recent": 2712,
+            "prev_avg": 14627,
+            "note": "영상 1개당 평균 조회수. 지금까지 쌓인 값이라 오래된 달일수록 큽니다. 참고용이며 점수에 쓰지 않습니다."
+          }
+        },
+        "naver_datalab": {
+          "recent": 72.1901,
+          "prev": {
+            "2026-08": 139.4109,
+            "2026-09": 95.4283,
+            "2026-10": 86.2486
+          },
+          "prev_avg": 107.0293,
+          "growth": -0.3255,
+          "min_prev_avg": 2.0,
+          "used": true
+        }
+      },
+      "activities": [
+        {
+          "keyword": "트레킹",
+          "evidence_count": 20,
+          "youtube_count": 15,
+          "blog_count": 5
+        },
+        {
+          "keyword": "호수 산책",
+          "evidence_count": 11,
+          "youtube_count": 7,
+          "blog_count": 4
+        },
+        {
+          "keyword": "케이블카 탑승",
+          "evidence_count": 10,
+          "youtube_count": 6,
+          "blog_count": 4
+        }
+      ],
+      "activity_materials": {
+        "youtube_titles": 80,
+        "blog_posts": 30,
+        "blog_posts_after_month": 30
+      },
+      "low_data": false,
+      "rank": 7
+    },
+    {
       "id": "rome",
       "name_ko": "로마",
       "name_en": "Rome",
@@ -551,7 +616,7 @@
         "blog_posts_after_month": 30
       },
       "low_data": false,
-      "rank": 7
+      "rank": 8
     },
     {
       "id": "barcelona",
@@ -616,7 +681,7 @@
         "blog_posts_after_month": 30
       },
       "low_data": false,
-      "rank": 8
+      "rank": 9
     },
     {
       "id": "istanbul",
@@ -681,7 +746,7 @@
         "blog_posts_after_month": 30
       },
       "low_data": false,
-      "rank": 9
+      "rank": 10
     },
     {
       "id": "lisbon",
@@ -746,7 +811,7 @@
         "blog_posts_after_month": 30
       },
       "low_data": false,
-      "rank": 10
+      "rank": 11
     },
     {
       "id": "vienna",
@@ -811,7 +876,7 @@
         "blog_posts_after_month": 30
       },
       "low_data": false,
-      "rank": 11
+      "rank": 12
     },
     {
       "id": "venice",
@@ -876,7 +941,7 @@
         "blog_posts_after_month": 30
       },
       "low_data": false,
-      "rank": 12
+      "rank": 13
     },
     {
       "id": "frankfurt",
@@ -941,7 +1006,7 @@
         "blog_posts_after_month": 30
       },
       "low_data": false,
-      "rank": 13
+      "rank": 14
     },
     {
       "id": "nice",
@@ -1006,7 +1071,7 @@
         "blog_posts_after_month": 30
       },
       "low_data": false,
-      "rank": 14
+      "rank": 15
     },
     {
       "id": "malta",
@@ -1071,7 +1136,7 @@
         "blog_posts_after_month": 0
       },
       "low_data": false,
-      "rank": 15
+      "rank": 16
     },
     {
       "id": "munich",
@@ -1113,7 +1178,7 @@
       "activities": [],
       "activity_materials": null,
       "low_data": false,
-      "rank": 16
+      "rank": 17
     },
     {
       "id": "madrid",
@@ -1155,7 +1220,7 @@
       "activities": [],
       "activity_materials": null,
       "low_data": false,
-      "rank": 17
+      "rank": 18
     },
     {
       "id": "florence",
@@ -1197,7 +1262,7 @@
       "activities": [],
       "activity_materials": null,
       "low_data": false,
-      "rank": 18
+      "rank": 19
     },
     {
       "id": "sicily",
@@ -1239,7 +1304,7 @@
       "activities": [],
       "activity_materials": null,
       "low_data": false,
-      "rank": 19
+      "rank": 20
     },
     {
       "id": "cappadocia",
@@ -1281,7 +1346,7 @@
       "activities": [],
       "activity_materials": null,
       "low_data": false,
-      "rank": 20
+      "rank": 21
     },
     {
       "id": "budapest",
@@ -1323,7 +1388,7 @@
       "activities": [],
       "activity_materials": null,
       "low_data": false,
-      "rank": 21
+      "rank": 22
     },
     {
       "id": "dresden",
@@ -1366,7 +1431,7 @@
       "activities": [],
       "activity_materials": null,
       "low_data": false,
-      "rank": 22
+      "rank": 23
     },
     {
       "id": "salzburg",
@@ -1408,7 +1473,7 @@
       "activities": [],
       "activity_materials": null,
       "low_data": false,
-      "rank": 23
+      "rank": 24
     },
     {
       "id": "milan",
@@ -1450,7 +1515,7 @@
       "activities": [],
       "activity_materials": null,
       "low_data": false,
-      "rank": 24
+      "rank": 25
     },
     {
       "id": "brussels",
@@ -1493,7 +1558,7 @@
       "activities": [],
       "activity_materials": null,
       "low_data": false,
-      "rank": 25
+      "rank": 26
     },
     {
       "id": "athens",
@@ -1535,7 +1600,7 @@
       "activities": [],
       "activity_materials": null,
       "low_data": false,
-      "rank": 26
+      "rank": 27
     },
     {
       "id": "manchester",
@@ -1578,7 +1643,7 @@
       "activities": [],
       "activity_materials": null,
       "low_data": false,
-      "rank": 27
+      "rank": 28
     },
     {
       "id": "berlin",
@@ -1620,7 +1685,7 @@
       "activities": [],
       "activity_materials": null,
       "low_data": false,
-      "rank": 28
+      "rank": 29
     },
     {
       "id": "copenhagen",
@@ -1662,7 +1727,7 @@
       "activities": [],
       "activity_materials": null,
       "low_data": false,
-      "rank": 29
+      "rank": 30
     },
     {
       "id": "luxembourg",
@@ -1705,7 +1770,7 @@
       "activities": [],
       "activity_materials": null,
       "low_data": false,
-      "rank": 30
+      "rank": 31
     },
     {
       "id": "dublin",
@@ -1748,7 +1813,50 @@
       "activities": [],
       "activity_materials": null,
       "low_data": false,
-      "rank": 31
+      "rank": 32
+    },
+    {
+      "id": "cologne",
+      "name_ko": "쾰른",
+      "name_en": "Cologne",
+      "country": "독일",
+      "score": -0.2404,
+      "sources": {
+        "youtube": {
+          "recent": 6,
+          "prev": {
+            "2026-08": 5,
+            "2026-09": 5,
+            "2026-10": 10
+          },
+          "prev_avg": 6.6667,
+          "growth": -0.1,
+          "min_prev_avg": 20,
+          "used": false,
+          "reason": "이전 3개월 평균 6.7 < 기준 20",
+          "views_reference": {
+            "recent": 550,
+            "prev_avg": 1214,
+            "note": "영상 1개당 평균 조회수. 지금까지 쌓인 값이라 오래된 달일수록 큽니다. 참고용이며 점수에 쓰지 않습니다."
+          }
+        },
+        "naver_datalab": {
+          "recent": 4.6621,
+          "prev": {
+            "2026-08": 6.451,
+            "2026-09": 6.0535,
+            "2026-10": 5.9089
+          },
+          "prev_avg": 6.1378,
+          "growth": -0.2404,
+          "min_prev_avg": 2.0,
+          "used": true
+        }
+      },
+      "activities": [],
+      "activity_materials": null,
+      "low_data": false,
+      "rank": 33
     },
     {
       "id": "porto",
@@ -1790,7 +1898,7 @@
       "activities": [],
       "activity_materials": null,
       "low_data": false,
-      "rank": 32
+      "rank": 34
     },
     {
       "id": "valencia",
@@ -1833,7 +1941,7 @@
       "activities": [],
       "activity_materials": null,
       "low_data": false,
-      "rank": 33
+      "rank": 35
     },
     {
       "id": "hamburg",
@@ -1876,7 +1984,7 @@
       "activities": [],
       "activity_materials": null,
       "low_data": false,
-      "rank": 34
+      "rank": 36
     },
     {
       "id": "malaga",
@@ -1919,7 +2027,7 @@
       "activities": [],
       "activity_materials": null,
       "low_data": false,
-      "rank": 35
+      "rank": 37
     },
     {
       "id": "granada",
@@ -1961,7 +2069,7 @@
       "activities": [],
       "activity_materials": null,
       "low_data": false,
-      "rank": 36
+      "rank": 38
     },
     {
       "id": "seville",
@@ -2003,7 +2111,7 @@
       "activities": [],
       "activity_materials": null,
       "low_data": false,
-      "rank": 37
+      "rank": 39
     },
     {
       "id": "stockholm",
@@ -2046,7 +2154,7 @@
       "activities": [],
       "activity_materials": null,
       "low_data": false,
-      "rank": 38
+      "rank": 40
     },
     {
       "id": "interlaken",
@@ -2089,7 +2197,7 @@
       "activities": [],
       "activity_materials": null,
       "low_data": false,
-      "rank": 39
+      "rank": 41
     },
     {
       "id": "naples",
@@ -2131,7 +2239,7 @@
       "activities": [],
       "activity_materials": null,
       "low_data": false,
-      "rank": 40
+      "rank": 42
     },
     {
       "id": "santorini",
@@ -2173,7 +2281,7 @@
       "activities": [],
       "activity_materials": null,
       "low_data": false,
-      "rank": 41
+      "rank": 43
     },
     {
       "id": "bologna",
@@ -2216,7 +2324,7 @@
       "activities": [],
       "activity_materials": null,
       "low_data": false,
-      "rank": 42
+      "rank": 44
     },
     {
       "id": "innsbruck",
@@ -2259,7 +2367,49 @@
       "activities": [],
       "activity_materials": null,
       "low_data": false,
-      "rank": 43
+      "rank": 45
+    },
+    {
+      "id": "mallorca",
+      "name_ko": "마요르카",
+      "name_en": "Mallorca",
+      "country": "스페인",
+      "score": -0.3797,
+      "sources": {
+        "youtube": {
+          "recent": 37,
+          "prev": {
+            "2026-08": 51,
+            "2026-09": 43,
+            "2026-10": 50
+          },
+          "prev_avg": 48.0,
+          "growth": -0.2292,
+          "min_prev_avg": 20,
+          "used": true,
+          "views_reference": {
+            "recent": 886,
+            "prev_avg": 3475,
+            "note": "영상 1개당 평균 조회수. 지금까지 쌓인 값이라 오래된 달일수록 큽니다. 참고용이며 점수에 쓰지 않습니다."
+          }
+        },
+        "naver_datalab": {
+          "recent": 11.8721,
+          "prev": {
+            "2026-08": 31.4059,
+            "2026-09": 23.1117,
+            "2026-10": 21.3047
+          },
+          "prev_avg": 25.2741,
+          "growth": -0.5303,
+          "min_prev_avg": 2.0,
+          "used": true
+        }
+      },
+      "activities": [],
+      "activity_materials": null,
+      "low_data": false,
+      "rank": 46
     },
     {
       "id": "edinburgh",
@@ -2302,7 +2452,93 @@
       "activities": [],
       "activity_materials": null,
       "low_data": false,
-      "rank": 44
+      "rank": 47
+    },
+    {
+      "id": "bilbao",
+      "name_ko": "빌바오",
+      "name_en": "Bilbao",
+      "country": "스페인",
+      "score": -0.3909,
+      "sources": {
+        "youtube": {
+          "recent": 5,
+          "prev": {
+            "2026-08": 3,
+            "2026-09": 4,
+            "2026-10": 6
+          },
+          "prev_avg": 4.3333,
+          "growth": 0.1538,
+          "min_prev_avg": 20,
+          "used": false,
+          "reason": "이전 3개월 평균 4.3 < 기준 20",
+          "views_reference": {
+            "recent": 32570,
+            "prev_avg": 7487,
+            "note": "영상 1개당 평균 조회수. 지금까지 쌓인 값이라 오래된 달일수록 큽니다. 참고용이며 점수에 쓰지 않습니다."
+          }
+        },
+        "naver_datalab": {
+          "recent": 1.4456,
+          "prev": {
+            "2026-08": 2.6202,
+            "2026-09": 2.1503,
+            "2026-10": 2.3491
+          },
+          "prev_avg": 2.3732,
+          "growth": -0.3909,
+          "min_prev_avg": 2.0,
+          "used": true
+        }
+      },
+      "activities": [],
+      "activity_materials": null,
+      "low_data": true,
+      "rank": null
+    },
+    {
+      "id": "antalya",
+      "name_ko": "안탈리아",
+      "name_en": "Antalya",
+      "country": "튀르키예",
+      "score": -0.4045,
+      "sources": {
+        "youtube": {
+          "recent": 27,
+          "prev": {
+            "2026-08": 10,
+            "2026-09": 5,
+            "2026-10": 9
+          },
+          "prev_avg": 8.0,
+          "growth": 2.375,
+          "min_prev_avg": 20,
+          "used": false,
+          "reason": "이전 3개월 평균 8.0 < 기준 20",
+          "views_reference": {
+            "recent": 11230,
+            "prev_avg": 2527,
+            "note": "영상 1개당 평균 조회수. 지금까지 쌓인 값이라 오래된 달일수록 큽니다. 참고용이며 점수에 쓰지 않습니다."
+          }
+        },
+        "naver_datalab": {
+          "recent": 8.5652,
+          "prev": {
+            "2026-08": 17.7629,
+            "2026-09": 13.8056,
+            "2026-10": 11.5829
+          },
+          "prev_avg": 14.3838,
+          "growth": -0.4045,
+          "min_prev_avg": 2.0,
+          "used": true
+        }
+      },
+      "activities": [],
+      "activity_materials": null,
+      "low_data": false,
+      "rank": 48
     },
     {
       "id": "bratislava",
@@ -2345,7 +2581,7 @@
       "activities": [],
       "activity_materials": null,
       "low_data": false,
-      "rank": 45
+      "rank": 49
     },
     {
       "id": "helsinki",
@@ -2387,7 +2623,7 @@
       "activities": [],
       "activity_materials": null,
       "low_data": false,
-      "rank": 46
+      "rank": 50
     },
     {
       "id": "warsaw",
@@ -2430,7 +2666,50 @@
       "activities": [],
       "activity_materials": null,
       "low_data": false,
-      "rank": 47
+      "rank": 51
+    },
+    {
+      "id": "ronda",
+      "name_ko": "론다",
+      "name_en": "Ronda",
+      "country": "스페인",
+      "score": -0.4762,
+      "sources": {
+        "youtube": {
+          "recent": 12,
+          "prev": {
+            "2026-08": 14,
+            "2026-09": 11,
+            "2026-10": 19
+          },
+          "prev_avg": 14.6667,
+          "growth": -0.1818,
+          "min_prev_avg": 20,
+          "used": false,
+          "reason": "이전 3개월 평균 14.7 < 기준 20",
+          "views_reference": {
+            "recent": 790,
+            "prev_avg": 1297,
+            "note": "영상 1개당 평균 조회수. 지금까지 쌓인 값이라 오래된 달일수록 큽니다. 참고용이며 점수에 쓰지 않습니다."
+          }
+        },
+        "naver_datalab": {
+          "recent": 1.1926,
+          "prev": {
+            "2026-08": 1.6263,
+            "2026-09": 3.5417,
+            "2026-10": 1.6624
+          },
+          "prev_avg": 2.2768,
+          "growth": -0.4762,
+          "min_prev_avg": 2.0,
+          "used": true
+        }
+      },
+      "activities": [],
+      "activity_materials": null,
+      "low_data": true,
+      "rank": null
     },
     {
       "id": "oslo",
@@ -2473,7 +2752,7 @@
       "activities": [],
       "activity_materials": null,
       "low_data": false,
-      "rank": 48
+      "rank": 52
     },
     {
       "id": "hallstatt",
@@ -2516,7 +2795,7 @@
       "activities": [],
       "activity_materials": null,
       "low_data": false,
-      "rank": 49
+      "rank": 53
     },
     {
       "id": "liverpool",
@@ -2602,7 +2881,7 @@
       "activities": [],
       "activity_materials": null,
       "low_data": false,
-      "rank": 50
+      "rank": 54
     },
     {
       "id": "zurich",
@@ -2645,7 +2924,50 @@
       "activities": [],
       "activity_materials": null,
       "low_data": false,
-      "rank": 51
+      "rank": 55
+    },
+    {
+      "id": "monaco",
+      "name_ko": "모나코",
+      "name_en": "Monaco",
+      "country": "모나코",
+      "score": -0.5432,
+      "sources": {
+        "youtube": {
+          "recent": 19,
+          "prev": {
+            "2026-08": 6,
+            "2026-09": 14,
+            "2026-10": 10
+          },
+          "prev_avg": 10.0,
+          "growth": 0.9,
+          "min_prev_avg": 20,
+          "used": false,
+          "reason": "이전 3개월 평균 10.0 < 기준 20",
+          "views_reference": {
+            "recent": 3972,
+            "prev_avg": 4709,
+            "note": "영상 1개당 평균 조회수. 지금까지 쌓인 값이라 오래된 달일수록 큽니다. 참고용이며 점수에 쓰지 않습니다."
+          }
+        },
+        "naver_datalab": {
+          "recent": 9.8482,
+          "prev": {
+            "2026-08": 30.3397,
+            "2026-09": 19.9855,
+            "2026-10": 14.3477
+          },
+          "prev_avg": 21.5576,
+          "growth": -0.5432,
+          "min_prev_avg": 2.0,
+          "used": true
+        }
+      },
+      "activities": [],
+      "activity_materials": null,
+      "low_data": false,
+      "rank": 56
     },
     {
       "id": "lucerne",
@@ -2688,7 +3010,7 @@
       "activities": [],
       "activity_materials": null,
       "low_data": false,
-      "rank": 52
+      "rank": 57
     },
     {
       "id": "krakow",
@@ -2731,7 +3053,7 @@
       "activities": [],
       "activity_materials": null,
       "low_data": false,
-      "rank": 53
+      "rank": 58
     },
     {
       "id": "toledo",
@@ -2774,7 +3096,7 @@
       "activities": [],
       "activity_materials": null,
       "low_data": false,
-      "rank": 54
+      "rank": 59
     },
     {
       "id": "dubrovnik",
@@ -2817,7 +3139,7 @@
       "activities": [],
       "activity_materials": null,
       "low_data": false,
-      "rank": 55
+      "rank": 60
     },
     {
       "id": "bath",
@@ -2903,7 +3225,93 @@
       "activities": [],
       "activity_materials": null,
       "low_data": false,
-      "rank": 56
+      "rank": 61
+    },
+    {
+      "id": "siena",
+      "name_ko": "시에나",
+      "name_en": "Siena",
+      "country": "이탈리아",
+      "score": -0.6822,
+      "sources": {
+        "youtube": {
+          "recent": 4,
+          "prev": {
+            "2026-08": 4,
+            "2026-09": 3,
+            "2026-10": 6
+          },
+          "prev_avg": 4.3333,
+          "growth": -0.0769,
+          "min_prev_avg": 20,
+          "used": false,
+          "reason": "이전 3개월 평균 4.3 < 기준 20",
+          "views_reference": {
+            "recent": 137,
+            "prev_avg": 878,
+            "note": "영상 1개당 평균 조회수. 지금까지 쌓인 값이라 오래된 달일수록 큽니다. 참고용이며 점수에 쓰지 않습니다."
+          }
+        },
+        "naver_datalab": {
+          "recent": 1.03,
+          "prev": {
+            "2026-08": 3.1984,
+            "2026-09": 3.8308,
+            "2026-10": 2.6924
+          },
+          "prev_avg": 3.2405,
+          "growth": -0.6822,
+          "min_prev_avg": 2.0,
+          "used": true
+        }
+      },
+      "activities": [],
+      "activity_materials": null,
+      "low_data": true,
+      "rank": null
+    },
+    {
+      "id": "belgrade",
+      "name_ko": "베오그라드",
+      "name_en": "Belgrade",
+      "country": "세르비아",
+      "score": -0.7143,
+      "sources": {
+        "youtube": {
+          "recent": 4,
+          "prev": {
+            "2026-08": 0,
+            "2026-09": 2,
+            "2026-10": 2
+          },
+          "prev_avg": 1.3333,
+          "growth": 2.0,
+          "min_prev_avg": 20,
+          "used": false,
+          "reason": "이전 3개월 평균 1.3 < 기준 20",
+          "views_reference": {
+            "recent": 6181,
+            "prev_avg": 6780,
+            "note": "영상 1개당 평균 조회수. 지금까지 쌓인 값이라 오래된 달일수록 큽니다. 참고용이며 점수에 쓰지 않습니다."
+          }
+        },
+        "naver_datalab": {
+          "recent": 0.6867,
+          "prev": {
+            "2026-08": 2.9635,
+            "2026-09": 2.6202,
+            "2026-10": 1.6263
+          },
+          "prev_avg": 2.4033,
+          "growth": -0.7143,
+          "min_prev_avg": 2.0,
+          "used": true
+        }
+      },
+      "activities": [],
+      "activity_materials": null,
+      "low_data": true,
+      "rank": null
     },
     {
       "id": "zagreb",
@@ -2946,7 +3354,50 @@
       "activities": [],
       "activity_materials": null,
       "low_data": false,
-      "rank": 57
+      "rank": 62
+    },
+    {
+      "id": "amalfi",
+      "name_ko": "아말피 해안",
+      "name_en": "Amalfi Coast",
+      "country": "이탈리아",
+      "score": -0.7227,
+      "sources": {
+        "youtube": {
+          "recent": 8,
+          "prev": {
+            "2026-08": 8,
+            "2026-09": 6,
+            "2026-10": 3
+          },
+          "prev_avg": 5.6667,
+          "growth": 0.4118,
+          "min_prev_avg": 20,
+          "used": false,
+          "reason": "이전 3개월 평균 5.7 < 기준 20",
+          "views_reference": {
+            "recent": 10903,
+            "prev_avg": 6828,
+            "note": "영상 1개당 평균 조회수. 지금까지 쌓인 값이라 오래된 달일수록 큽니다. 참고용이며 점수에 쓰지 않습니다."
+          }
+        },
+        "naver_datalab": {
+          "recent": 3.4695,
+          "prev": {
+            "2026-08": 15.5764,
+            "2026-09": 12.5226,
+            "2026-10": 9.4326
+          },
+          "prev_avg": 12.5105,
+          "growth": -0.7227,
+          "min_prev_avg": 2.0,
+          "used": true
+        }
+      },
+      "activities": [],
+      "activity_materials": null,
+      "low_data": false,
+      "rank": 63
     },
     {
       "id": "lyon",
@@ -2989,7 +3440,7 @@
       "activities": [],
       "activity_materials": null,
       "low_data": false,
-      "rank": 58
+      "rank": 64
     },
     {
       "id": "marseille",
@@ -3032,7 +3483,50 @@
       "activities": [],
       "activity_materials": null,
       "low_data": false,
-      "rank": 59
+      "rank": 65
+    },
+    {
+      "id": "bern",
+      "name_ko": "베른",
+      "name_en": "Bern",
+      "country": "스위스",
+      "score": -0.7661,
+      "sources": {
+        "youtube": {
+          "recent": 1,
+          "prev": {
+            "2026-08": 7,
+            "2026-09": 7,
+            "2026-10": 5
+          },
+          "prev_avg": 6.3333,
+          "growth": -0.8421,
+          "min_prev_avg": 20,
+          "used": false,
+          "reason": "이전 3개월 평균 6.3 < 기준 20",
+          "views_reference": {
+            "recent": 1025,
+            "prev_avg": 3248,
+            "note": "영상 1개당 평균 조회수. 지금까지 쌓인 값이라 오래된 달일수록 큽니다. 참고용이며 점수에 쓰지 않습니다."
+          }
+        },
+        "naver_datalab": {
+          "recent": 2.5659,
+          "prev": {
+            "2026-08": 14.4199,
+            "2026-09": 10.7698,
+            "2026-10": 7.7159
+          },
+          "prev_avg": 10.9685,
+          "growth": -0.7661,
+          "min_prev_avg": 2.0,
+          "used": true
+        }
+      },
+      "activities": [],
+      "activity_materials": null,
+      "low_data": false,
+      "rank": 66
     },
     {
       "id": "tallinn",
@@ -3118,7 +3612,7 @@
       "activities": [],
       "activity_materials": null,
       "low_data": false,
-      "rank": 60
+      "rank": 67
     },
     {
       "id": "zermatt",
@@ -3161,7 +3655,50 @@
       "activities": [],
       "activity_materials": null,
       "low_data": false,
-      "rank": 61
+      "rank": 68
+    },
+    {
+      "id": "bordeaux",
+      "name_ko": "보르도",
+      "name_en": "Bordeaux",
+      "country": "프랑스",
+      "score": -0.855,
+      "sources": {
+        "youtube": {
+          "recent": 5,
+          "prev": {
+            "2026-08": 6,
+            "2026-09": 2,
+            "2026-10": 3
+          },
+          "prev_avg": 3.6667,
+          "growth": 0.3636,
+          "min_prev_avg": 20,
+          "used": false,
+          "reason": "이전 3개월 평균 3.7 < 기준 20",
+          "views_reference": {
+            "recent": 393,
+            "prev_avg": 750,
+            "note": "영상 1개당 평균 조회수. 지금까지 쌓인 값이라 오래된 달일수록 큽니다. 참고용이며 점수에 쓰지 않습니다."
+          }
+        },
+        "naver_datalab": {
+          "recent": 0.3433,
+          "prev": {
+            "2026-08": 2.5298,
+            "2026-09": 2.5479,
+            "2026-10": 2.0238
+          },
+          "prev_avg": 2.3672,
+          "growth": -0.855,
+          "min_prev_avg": 2.0,
+          "used": true
+        }
+      },
+      "activities": [],
+      "activity_materials": null,
+      "low_data": true,
+      "rank": null
     },
     {
       "id": "bergen",
@@ -3240,6 +3777,49 @@
           },
           "prev_avg": 4.2284,
           "growth": -0.8803,
+          "min_prev_avg": 2.0,
+          "used": true
+        }
+      },
+      "activities": [],
+      "activity_materials": null,
+      "low_data": true,
+      "rank": null
+    },
+    {
+      "id": "gdansk",
+      "name_ko": "그단스크",
+      "name_en": "Gdańsk",
+      "country": "폴란드",
+      "score": -0.9233,
+      "sources": {
+        "youtube": {
+          "recent": 1,
+          "prev": {
+            "2026-08": 1,
+            "2026-09": 2,
+            "2026-10": 1
+          },
+          "prev_avg": 1.3333,
+          "growth": -0.25,
+          "min_prev_avg": 20,
+          "used": false,
+          "reason": "이전 3개월 평균 1.3 < 기준 20",
+          "views_reference": {
+            "recent": 24381,
+            "prev_avg": 2284,
+            "note": "영상 1개당 평균 조회수. 지금까지 쌓인 값이라 오래된 달일수록 큽니다. 참고용이며 점수에 쓰지 않습니다."
+          }
+        },
+        "naver_datalab": {
+          "recent": 0.1807,
+          "prev": {
+            "2026-08": 4.4633,
+            "2026-09": 1.7347,
+            "2026-10": 0.8674
+          },
+          "prev_avg": 2.3551,
+          "growth": -0.9233,
           "min_prev_avg": 2.0,
           "used": true
         }
@@ -3331,6 +3911,46 @@
           "min_prev_avg": 2.0,
           "used": false,
           "reason": "이전 3개월 평균 0.3 < 기준 2.0"
+        }
+      }
+    },
+    {
+      "id": "mont_saint_michel",
+      "name_ko": "몽생미셸",
+      "name_en": "Mont-Saint-Michel",
+      "country": "프랑스",
+      "reason": "유튜브 영상 수: 이전 3개월 평균 4.3 < 기준 20 / 네이버 검색량: 이전 3개월 평균 0.0 < 기준 2.0",
+      "sources": {
+        "youtube": {
+          "recent": 2,
+          "prev": {
+            "2026-08": 2,
+            "2026-09": 7,
+            "2026-10": 4
+          },
+          "prev_avg": 4.3333,
+          "growth": -0.5385,
+          "min_prev_avg": 20,
+          "used": false,
+          "reason": "이전 3개월 평균 4.3 < 기준 20",
+          "views_reference": {
+            "recent": 138,
+            "prev_avg": 2255,
+            "note": "영상 1개당 평균 조회수. 지금까지 쌓인 값이라 오래된 달일수록 큽니다. 참고용이며 점수에 쓰지 않습니다."
+          }
+        },
+        "naver_datalab": {
+          "recent": 0.0,
+          "prev": {
+            "2026-08": 0.0,
+            "2026-09": 0.0,
+            "2026-10": 0.0
+          },
+          "prev_avg": 0.0,
+          "growth": null,
+          "min_prev_avg": 2.0,
+          "used": false,
+          "reason": "이전 3개월 평균 0.0 < 기준 2.0"
         }
       }
     },
@@ -3535,6 +4155,86 @@
       }
     },
     {
+      "id": "sofia",
+      "name_ko": "소피아",
+      "name_en": "Sofia",
+      "country": "불가리아",
+      "reason": "유튜브 영상 수: 이전 3개월 평균 2.3 < 기준 20 / 네이버 검색량: 이전 3개월 평균 1.2 < 기준 2.0",
+      "sources": {
+        "youtube": {
+          "recent": 7,
+          "prev": {
+            "2026-08": 1,
+            "2026-09": 4,
+            "2026-10": 2
+          },
+          "prev_avg": 2.3333,
+          "growth": 2.0,
+          "min_prev_avg": 20,
+          "used": false,
+          "reason": "이전 3개월 평균 2.3 < 기준 20",
+          "views_reference": {
+            "recent": 294,
+            "prev_avg": 468,
+            "note": "영상 1개당 평균 조회수. 지금까지 쌓인 값이라 오래된 달일수록 큽니다. 참고용이며 점수에 쓰지 않습니다."
+          }
+        },
+        "naver_datalab": {
+          "recent": 0.8493,
+          "prev": {
+            "2026-08": 0.9758,
+            "2026-09": 1.03,
+            "2026-10": 1.6082
+          },
+          "prev_avg": 1.2047,
+          "growth": -0.295,
+          "min_prev_avg": 2.0,
+          "used": false,
+          "reason": "이전 3개월 평균 1.2 < 기준 2.0"
+        }
+      }
+    },
+    {
+      "id": "bucharest",
+      "name_ko": "부쿠레슈티",
+      "name_en": "Bucharest",
+      "country": "루마니아",
+      "reason": "유튜브 영상 수: 이전 3개월 평균 3.0 < 기준 20 / 네이버 검색량: 이전 3개월 평균 0.5 < 기준 2.0",
+      "sources": {
+        "youtube": {
+          "recent": 2,
+          "prev": {
+            "2026-08": 5,
+            "2026-09": 2,
+            "2026-10": 2
+          },
+          "prev_avg": 3.0,
+          "growth": -0.3333,
+          "min_prev_avg": 20,
+          "used": false,
+          "reason": "이전 3개월 평균 3.0 < 기준 20",
+          "views_reference": {
+            "recent": 82,
+            "prev_avg": 608,
+            "note": "영상 1개당 평균 조회수. 지금까지 쌓인 값이라 오래된 달일수록 큽니다. 참고용이며 점수에 쓰지 않습니다."
+          }
+        },
+        "naver_datalab": {
+          "recent": 0.0903,
+          "prev": {
+            "2026-08": 0.6144,
+            "2026-09": 0.2891,
+            "2026-10": 0.5602
+          },
+          "prev_avg": 0.4879,
+          "growth": -0.8149,
+          "min_prev_avg": 2.0,
+          "used": false,
+          "reason": "이전 3개월 평균 0.5 < 기준 2.0"
+        }
+      }
+    },
+    {
       "id": "ljubljana",
       "name_ko": "류블랴나",
       "name_en": "Ljubljana",
@@ -3575,6 +4275,86 @@
       }
     },
     {
+      "id": "bled",
+      "name_ko": "블레드",
+      "name_en": "Bled",
+      "country": "슬로베니아",
+      "reason": "유튜브 영상 수: 이전 3개월 평균 2.3 < 기준 20 / 네이버 검색량: 이전 3개월 평균 0.0 < 기준 2.0",
+      "sources": {
+        "youtube": {
+          "recent": 3,
+          "prev": {
+            "2026-08": 0,
+            "2026-09": 4,
+            "2026-10": 3
+          },
+          "prev_avg": 2.3333,
+          "growth": 0.2857,
+          "min_prev_avg": 20,
+          "used": false,
+          "reason": "이전 3개월 평균 2.3 < 기준 20",
+          "views_reference": {
+            "recent": 1157,
+            "prev_avg": 409,
+            "note": "영상 1개당 평균 조회수. 지금까지 쌓인 값이라 오래된 달일수록 큽니다. 참고용이며 점수에 쓰지 않습니다."
+          }
+        },
+        "naver_datalab": {
+          "recent": 0.0,
+          "prev": {
+            "2026-08": 0.0,
+            "2026-09": 0.0,
+            "2026-10": 0.0903
+          },
+          "prev_avg": 0.0301,
+          "growth": -1.0,
+          "min_prev_avg": 2.0,
+          "used": false,
+          "reason": "이전 3개월 평균 0.0 < 기준 2.0"
+        }
+      }
+    },
+    {
+      "id": "plitvice",
+      "name_ko": "플리트비체",
+      "name_en": "Plitvice Lakes",
+      "country": "크로아티아",
+      "reason": "유튜브 영상 수: 이전 3개월 평균 12.3 < 기준 20 / 네이버 검색량: 이전 3개월 평균 0.0 < 기준 2.0",
+      "sources": {
+        "youtube": {
+          "recent": 0,
+          "prev": {
+            "2026-08": 2,
+            "2026-09": 3,
+            "2026-10": 32
+          },
+          "prev_avg": 12.3333,
+          "growth": -1.0,
+          "min_prev_avg": 20,
+          "used": false,
+          "reason": "이전 3개월 평균 12.3 < 기준 20",
+          "views_reference": {
+            "recent": 0,
+            "prev_avg": 910,
+            "note": "영상 1개당 평균 조회수. 지금까지 쌓인 값이라 오래된 달일수록 큽니다. 참고용이며 점수에 쓰지 않습니다."
+          }
+        },
+        "naver_datalab": {
+          "recent": 0.0,
+          "prev": {
+            "2026-08": 0.0,
+            "2026-09": 0.0,
+            "2026-10": 0.0
+          },
+          "prev_avg": 0.0,
+          "growth": null,
+          "min_prev_avg": 2.0,
+          "used": false,
+          "reason": "이전 3개월 평균 0.0 < 기준 2.0"
+        }
+      }
+    },
+    {
       "id": "sarajevo",
       "name_ko": "사라예보",
       "name_en": "Sarajevo",
@@ -3611,6 +4391,46 @@
           "min_prev_avg": 2.0,
           "used": false,
           "reason": "이전 3개월 평균 1.1 < 기준 2.0"
+        }
+      }
+    },
+    {
+      "id": "mostar",
+      "name_ko": "모스타르",
+      "name_en": "Mostar",
+      "country": "보스니아 헤르체고비나",
+      "reason": "유튜브 영상 수: 이전 3개월 평균 1.7 < 기준 20 / 네이버 검색량: 이전 3개월 평균 0.2 < 기준 2.0",
+      "sources": {
+        "youtube": {
+          "recent": 1,
+          "prev": {
+            "2026-08": 0,
+            "2026-09": 2,
+            "2026-10": 3
+          },
+          "prev_avg": 1.6667,
+          "growth": -0.4,
+          "min_prev_avg": 20,
+          "used": false,
+          "reason": "이전 3개월 평균 1.7 < 기준 20",
+          "views_reference": {
+            "recent": 24,
+            "prev_avg": 258,
+            "note": "영상 1개당 평균 조회수. 지금까지 쌓인 값이라 오래된 달일수록 큽니다. 참고용이며 점수에 쓰지 않습니다."
+          }
+        },
+        "naver_datalab": {
+          "recent": 0.0903,
+          "prev": {
+            "2026-08": 0.1988,
+            "2026-09": 0.1084,
+            "2026-10": 0.2168
+          },
+          "prev_avg": 0.1747,
+          "growth": -0.483,
+          "min_prev_avg": 2.0,
+          "used": false,
+          "reason": "이전 3개월 평균 0.2 < 기준 2.0"
         }
       }
     },
@@ -3687,6 +4507,46 @@
             "2026-10": 0.1084
           },
           "prev_avg": 0.6565,
+          "growth": -1.0,
+          "min_prev_avg": 2.0,
+          "used": false,
+          "reason": "이전 3개월 평균 0.7 < 기준 2.0"
+        }
+      }
+    },
+    {
+      "id": "crete",
+      "name_ko": "크레타",
+      "name_en": "Crete",
+      "country": "그리스",
+      "reason": "유튜브 영상 수: 이전 3개월 평균 8.0 < 기준 20 / 네이버 검색량: 이전 3개월 평균 0.7 < 기준 2.0",
+      "sources": {
+        "youtube": {
+          "recent": 7,
+          "prev": {
+            "2026-08": 14,
+            "2026-09": 7,
+            "2026-10": 3
+          },
+          "prev_avg": 8.0,
+          "growth": -0.125,
+          "min_prev_avg": 20,
+          "used": false,
+          "reason": "이전 3개월 평균 8.0 < 기준 20",
+          "views_reference": {
+            "recent": 1075,
+            "prev_avg": 1111,
+            "note": "영상 1개당 평균 조회수. 지금까지 쌓인 값이라 오래된 달일수록 큽니다. 참고용이며 점수에 쓰지 않습니다."
+          }
+        },
+        "naver_datalab": {
+          "recent": 0.0,
+          "prev": {
+            "2026-08": 0.9216,
+            "2026-09": 0.7589,
+            "2026-10": 0.4156
+          },
+          "prev_avg": 0.6987,
           "growth": -1.0,
           "min_prev_avg": 2.0,
           "used": false,
@@ -3775,88 +4635,7 @@
       }
     }
   ],
-  "pending": [
-    {
-      "id": "bordeaux",
-      "name_ko": "보르도"
-    },
-    {
-      "id": "mont_saint_michel",
-      "name_ko": "몽생미셸"
-    },
-    {
-      "id": "monaco",
-      "name_ko": "모나코"
-    },
-    {
-      "id": "cologne",
-      "name_ko": "쾰른"
-    },
-    {
-      "id": "bern",
-      "name_ko": "베른"
-    },
-    {
-      "id": "dolomites",
-      "name_ko": "돌로미티"
-    },
-    {
-      "id": "amalfi",
-      "name_ko": "아말피 해안"
-    },
-    {
-      "id": "siena",
-      "name_ko": "시에나"
-    },
-    {
-      "id": "mallorca",
-      "name_ko": "마요르카"
-    },
-    {
-      "id": "ronda",
-      "name_ko": "론다"
-    },
-    {
-      "id": "bilbao",
-      "name_ko": "빌바오"
-    },
-    {
-      "id": "sofia",
-      "name_ko": "소피아"
-    },
-    {
-      "id": "bucharest",
-      "name_ko": "부쿠레슈티"
-    },
-    {
-      "id": "gdansk",
-      "name_ko": "그단스크"
-    },
-    {
-      "id": "bled",
-      "name_ko": "블레드"
-    },
-    {
-      "id": "plitvice",
-      "name_ko": "플리트비체"
-    },
-    {
-      "id": "mostar",
-      "name_ko": "모스타르"
-    },
-    {
-      "id": "belgrade",
-      "name_ko": "베오그라드"
-    },
-    {
-      "id": "crete",
-      "name_ko": "크레타"
-    },
-    {
-      "id": "antalya",
-      "name_ko": "안탈리아"
-    }
-  ],
+  "pending": [],
   "raw": {
     "london": {
       "youtube_video_count": 454,
@@ -3931,22 +4710,22 @@
       "naver_datalab": 2.7286
     },
     "bordeaux": {
-      "youtube_video_count": null,
-      "youtube_count_method": null,
-      "youtube_views_avg": null,
-      "naver_datalab": null
+      "youtube_video_count": 5,
+      "youtube_count_method": "exact",
+      "youtube_views_avg": 393,
+      "naver_datalab": 0.3433
     },
     "mont_saint_michel": {
-      "youtube_video_count": null,
-      "youtube_count_method": null,
-      "youtube_views_avg": null,
-      "naver_datalab": null
+      "youtube_video_count": 2,
+      "youtube_count_method": "exact",
+      "youtube_views_avg": 138,
+      "naver_datalab": 0.0
     },
     "monaco": {
-      "youtube_video_count": null,
-      "youtube_count_method": null,
-      "youtube_views_avg": null,
-      "naver_datalab": null
+      "youtube_video_count": 19,
+      "youtube_count_method": "exact",
+      "youtube_views_avg": 3972,
+      "naver_datalab": 9.8482
     },
     "brussels": {
       "youtube_video_count": 9,
@@ -4009,10 +4788,10 @@
       "naver_datalab": 9.4687
     },
     "cologne": {
-      "youtube_video_count": null,
-      "youtube_count_method": null,
-      "youtube_views_avg": null,
-      "naver_datalab": null
+      "youtube_video_count": 6,
+      "youtube_count_method": "exact",
+      "youtube_views_avg": 550,
+      "naver_datalab": 4.6621
     },
     "zurich": {
       "youtube_video_count": 12,
@@ -4045,10 +4824,10 @@
       "naver_datalab": 3.1442
     },
     "bern": {
-      "youtube_video_count": null,
-      "youtube_count_method": null,
-      "youtube_views_avg": null,
-      "naver_datalab": null
+      "youtube_video_count": 1,
+      "youtube_count_method": "exact",
+      "youtube_views_avg": 1025,
+      "naver_datalab": 2.5659
     },
     "vienna": {
       "youtube_video_count": 112,
@@ -4129,22 +4908,22 @@
       "naver_datalab": 36.6823
     },
     "dolomites": {
-      "youtube_video_count": null,
-      "youtube_count_method": null,
-      "youtube_views_avg": null,
-      "naver_datalab": null
+      "youtube_video_count": 175,
+      "youtube_count_method": "estimated",
+      "youtube_views_avg": 2712,
+      "naver_datalab": 72.1901
     },
     "amalfi": {
-      "youtube_video_count": null,
-      "youtube_count_method": null,
-      "youtube_views_avg": null,
-      "naver_datalab": null
+      "youtube_video_count": 8,
+      "youtube_count_method": "exact",
+      "youtube_views_avg": 10903,
+      "naver_datalab": 3.4695
     },
     "siena": {
-      "youtube_video_count": null,
-      "youtube_count_method": null,
-      "youtube_views_avg": null,
-      "naver_datalab": null
+      "youtube_video_count": 4,
+      "youtube_count_method": "exact",
+      "youtube_views_avg": 137,
+      "naver_datalab": 1.03
     },
     "malta": {
       "youtube_video_count": 35,
@@ -4207,22 +4986,22 @@
       "naver_datalab": 1.0661
     },
     "mallorca": {
-      "youtube_video_count": null,
-      "youtube_count_method": null,
-      "youtube_views_avg": null,
-      "naver_datalab": null
+      "youtube_video_count": 37,
+      "youtube_count_method": "exact",
+      "youtube_views_avg": 886,
+      "naver_datalab": 11.8721
     },
     "ronda": {
-      "youtube_video_count": null,
-      "youtube_count_method": null,
-      "youtube_views_avg": null,
-      "naver_datalab": null
+      "youtube_video_count": 12,
+      "youtube_count_method": "exact",
+      "youtube_views_avg": 790,
+      "naver_datalab": 1.1926
     },
     "bilbao": {
-      "youtube_video_count": null,
-      "youtube_count_method": null,
-      "youtube_views_avg": null,
-      "naver_datalab": null
+      "youtube_video_count": 5,
+      "youtube_count_method": "exact",
+      "youtube_views_avg": 32570,
+      "naver_datalab": 1.4456
     },
     "lisbon": {
       "youtube_video_count": 162,
@@ -4255,16 +5034,16 @@
       "naver_datalab": 33.8453
     },
     "sofia": {
-      "youtube_video_count": null,
-      "youtube_count_method": null,
-      "youtube_views_avg": null,
-      "naver_datalab": null
+      "youtube_video_count": 7,
+      "youtube_count_method": "exact",
+      "youtube_views_avg": 294,
+      "naver_datalab": 0.8493
     },
     "bucharest": {
-      "youtube_video_count": null,
-      "youtube_count_method": null,
-      "youtube_views_avg": null,
-      "naver_datalab": null
+      "youtube_video_count": 2,
+      "youtube_count_method": "exact",
+      "youtube_views_avg": 82,
+      "naver_datalab": 0.0903
     },
     "bratislava": {
       "youtube_video_count": 4,
@@ -4285,10 +5064,10 @@
       "naver_datalab": 9.5952
     },
     "gdansk": {
-      "youtube_video_count": null,
-      "youtube_count_method": null,
-      "youtube_views_avg": null,
-      "naver_datalab": null
+      "youtube_video_count": 1,
+      "youtube_count_method": "exact",
+      "youtube_views_avg": 24381,
+      "naver_datalab": 0.1807
     },
     "ljubljana": {
       "youtube_video_count": 2,
@@ -4297,10 +5076,10 @@
       "naver_datalab": 0.0
     },
     "bled": {
-      "youtube_video_count": null,
-      "youtube_count_method": null,
-      "youtube_views_avg": null,
-      "naver_datalab": null
+      "youtube_video_count": 3,
+      "youtube_count_method": "exact",
+      "youtube_views_avg": 1157,
+      "naver_datalab": 0.0
     },
     "zagreb": {
       "youtube_video_count": 8,
@@ -4321,10 +5100,10 @@
       "naver_datalab": 2.1323
     },
     "plitvice": {
-      "youtube_video_count": null,
-      "youtube_count_method": null,
-      "youtube_views_avg": null,
-      "naver_datalab": null
+      "youtube_video_count": 0,
+      "youtube_count_method": "exact",
+      "youtube_views_avg": 0,
+      "naver_datalab": 0.0
     },
     "sarajevo": {
       "youtube_video_count": 3,
@@ -4333,16 +5112,16 @@
       "naver_datalab": 0.3433
     },
     "mostar": {
-      "youtube_video_count": null,
-      "youtube_count_method": null,
-      "youtube_views_avg": null,
-      "naver_datalab": null
+      "youtube_video_count": 1,
+      "youtube_count_method": "exact",
+      "youtube_views_avg": 24,
+      "naver_datalab": 0.0903
     },
     "belgrade": {
-      "youtube_video_count": null,
-      "youtube_count_method": null,
-      "youtube_views_avg": null,
-      "naver_datalab": null
+      "youtube_video_count": 4,
+      "youtube_count_method": "exact",
+      "youtube_views_avg": 6181,
+      "naver_datalab": 0.6867
     },
     "kotor": {
       "youtube_video_count": 0,
@@ -4369,10 +5148,10 @@
       "naver_datalab": 0.0
     },
     "crete": {
-      "youtube_video_count": null,
-      "youtube_count_method": null,
-      "youtube_views_avg": null,
-      "naver_datalab": null
+      "youtube_video_count": 7,
+      "youtube_count_method": "exact",
+      "youtube_views_avg": 1075,
+      "naver_datalab": 0.0
     },
     "istanbul": {
       "youtube_video_count": 103,
@@ -4387,10 +5166,10 @@
       "naver_datalab": 5.4029
     },
     "antalya": {
-      "youtube_video_count": null,
-      "youtube_count_method": null,
-      "youtube_views_avg": null,
-      "naver_datalab": null
+      "youtube_video_count": 27,
+      "youtube_count_method": "exact",
+      "youtube_views_avg": 11230,
+      "naver_datalab": 8.5652
     },
     "copenhagen": {
       "youtube_video_count": 39,
