@@ -1,12 +1,12 @@
 {
   "month": "2026-09",
   "label": "2026년 9월",
-  "collected_at": "2026-12-14T21:09:41+09:00",
+  "collected_at": "2026-12-15T20:57:00+09:00",
   "sources_collected_at": {
-    "youtube": "2026-12-14T21:09:41+09:00",
-    "naver_datalab": "2026-12-14T21:09:20+09:00"
+    "youtube": "2026-12-15T20:57:00+09:00",
+    "naver_datalab": "2026-12-15T20:56:57+09:00"
   },
-  "built_at": "2026-12-14T21:09:51+09:00",
+  "built_at": "2026-12-15T20:57:07+09:00",
   "ranking_available": false,
   "ranking_note": "비교할 이전 3개월 데이터가 없어 순위를 만들지 않았습니다(원래 숫자만 기록).",
   "compare_months": [
@@ -115,7 +115,7 @@
     "mont_saint_michel": {
       "youtube_video_count": 7,
       "youtube_count_method": "exact",
-      "youtube_views_avg": 3738,
+      "youtube_views_avg": 3741,
       "naver_datalab": 0.0
     },
     "monaco": {
@@ -473,9 +473,9 @@
       "naver_datalab": 0.0
     },
     "bled": {
-      "youtube_video_count": 4,
+      "youtube_video_count": 5,
       "youtube_count_method": "exact",
-      "youtube_views_avg": 782,
+      "youtube_views_avg": 825,
       "naver_datalab": 0.0
     },
     "zagreb": {

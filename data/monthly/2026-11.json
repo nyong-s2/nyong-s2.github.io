@@ -1,12 +1,12 @@
 {
   "month": "2026-11",
   "label": "2026년 11월",
-  "collected_at": "2026-12-14T21:09:27+09:00",
+  "collected_at": "2026-12-15T20:56:58+09:00",
   "sources_collected_at": {
-    "youtube": "2026-12-14T21:09:27+09:00",
-    "naver_datalab": "2026-12-14T21:09:20+09:00"
+    "youtube": "2026-12-15T20:56:58+09:00",
+    "naver_datalab": "2026-12-15T20:56:57+09:00"
   },
-  "built_at": "2026-12-14T21:10:04+09:00",
+  "built_at": "2026-12-15T20:57:07+09:00",
   "ranking_available": true,
   "ranking_note": null,
   "compare_months": [
@@ -3935,7 +3935,7 @@
           "reason": "이전 3개월 평균 4.3 < 기준 20",
           "views_reference": {
             "recent": 138,
-            "prev_avg": 2255,
+            "prev_avg": 2258,
             "note": "영상 1개당 평균 조회수. 지금까지 쌓인 값이라 오래된 달일수록 큽니다. 참고용이며 점수에 쓰지 않습니다."
           }
         },
@@ -4279,23 +4279,23 @@
       "name_ko": "블레드",
       "name_en": "Bled",
       "country": "슬로베니아",
-      "reason": "유튜브 영상 수: 이전 3개월 평균 2.3 < 기준 20 / 네이버 검색량: 이전 3개월 평균 0.0 < 기준 2.0",
+      "reason": "유튜브 영상 수: 이전 3개월 평균 4.0 < 기준 20 / 네이버 검색량: 이전 3개월 평균 0.0 < 기준 2.0",
       "sources": {
         "youtube": {
-          "recent": 3,
+          "recent": 4,
           "prev": {
-            "2026-08": 0,
-            "2026-09": 4,
-            "2026-10": 3
+            "2026-08": 2,
+            "2026-09": 5,
+            "2026-10": 5
           },
-          "prev_avg": 2.3333,
-          "growth": 0.2857,
+          "prev_avg": 4.0,
+          "growth": 0.0,
           "min_prev_avg": 20,
           "used": false,
-          "reason": "이전 3개월 평균 2.3 < 기준 20",
+          "reason": "이전 3개월 평균 4.0 < 기준 20",
           "views_reference": {
-            "recent": 1157,
-            "prev_avg": 409,
+            "recent": 1220,
+            "prev_avg": 1085,
             "note": "영상 1개당 평균 조회수. 지금까지 쌓인 값이라 오래된 달일수록 큽니다. 참고용이며 점수에 쓰지 않습니다."
           }
         },
@@ -5076,9 +5076,9 @@
       "naver_datalab": 0.0
     },
     "bled": {
-      "youtube_video_count": 3,
+      "youtube_video_count": 4,
       "youtube_count_method": "exact",
-      "youtube_views_avg": 1157,
+      "youtube_views_avg": 1220,
       "naver_datalab": 0.0
     },
     "zagreb": {

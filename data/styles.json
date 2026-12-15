@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T21:10:57+09:00",
+  "generated_at": "2026-12-15T20:57:28+09:00",
   "blogs_fetched_at": "2026-12-11T01:28:27+09:00",
   "months": [
     "2026-09",
@@ -300,7 +300,7 @@
       "blog": 142
     },
     "bled": {
-      "youtube": 10,
+      "youtube": 14,
       "blog": 160
     },
     "zagreb": {
@@ -1417,7 +1417,7 @@
           "blog": 29
         },
         "bled": {
-          "youtube": 7,
+          "youtube": 11,
           "blog": 140
         },
         "zagreb": {
@@ -3874,7 +3874,7 @@
           "blog": 24
         },
         "bled": {
-          "youtube": 1,
+          "youtube": 5,
           "blog": 21
         },
         "zagreb": {
@@ -9642,7 +9642,7 @@
           "blog": 1
         },
         "bled": {
-          "youtube": 0,
+          "youtube": 2,
           "blog": 1
         },
         "zagreb": {

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T21:10:58+09:00",
+  "generated_at": "2026-12-15T20:57:30+09:00",
   "categories": {
     "view": "명소·전망",
     "art": "문화·예술",
@@ -20025,7 +20025,7 @@
           "desc": "절벽 위에서 호수를 내려다보는 성",
           "season": null,
           "site": "https://www.blejski-grad.si/en/",
-          "youtube": 2,
+          "youtube": 4,
           "blog": 54
         },
         {
@@ -20137,7 +20137,7 @@
         }
       ],
       "cat_counts": {
-        "view": 70,
+        "view": 72,
         "do": 18,
         "food": 7,
         "nature": 17
