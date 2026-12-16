@@ -6,7 +6,7 @@
     "youtube": "2026-12-15T20:56:58+09:00",
     "naver_datalab": "2026-12-15T20:56:57+09:00"
   },
-  "built_at": "2026-12-15T20:57:07+09:00",
+  "built_at": "2026-12-16T21:49:43+09:00",
   "ranking_available": true,
   "ranking_note": null,
   "compare_months": [
@@ -5237,5 +5237,25 @@
       "youtube_views_avg": 3720,
       "naver_datalab": 158.2761
     }
+  },
+  "new_places": {
+    "lisbon": [
+      {
+        "name": "파스테이스 드 벨렝",
+        "local": "Pastéis de Belém",
+        "kind": "cafe",
+        "kind_label": "카페·디저트",
+        "desc": "1837년부터 이어온 에그타르트 원조 맛집",
+        "posts": 8
+      },
+      {
+        "name": "만테이가리아",
+        "local": "Manteigaria",
+        "kind": "cafe",
+        "kind_label": "카페·디저트",
+        "desc": "리스본에서 시작한 나타 전문 가게",
+        "posts": 4
+      }
+    ]
   }
 }

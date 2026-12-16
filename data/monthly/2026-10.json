@@ -6,7 +6,7 @@
     "youtube": "2026-12-15T20:56:59+09:00",
     "naver_datalab": "2026-12-15T20:56:57+09:00"
   },
-  "built_at": "2026-12-15T20:57:24+09:00",
+  "built_at": "2026-12-16T21:49:43+09:00",
   "ranking_available": true,
   "ranking_note": null,
   "compare_months": [
@@ -5195,5 +5195,6 @@
       "youtube_views_avg": 3428,
       "naver_datalab": 170.6
     }
-  }
+  },
+  "new_places": {}
 }

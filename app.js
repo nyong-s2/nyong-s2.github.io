@@ -717,6 +717,15 @@
     return `<section class="cat"><div class="cat-head"><h3>${PIN}이어서 갈 만한 도시</h3></div>${nearbyHTML(c, skip)}</section>`;
   }
 
+  // 이달 새로 뜬 곳: 목록에 없던 장소·맛집 중 그 달 블로그에서 칭찬이 많았던 곳 (비추천이 많은 곳은 수집기에서 뺌)
+  const newOf = (c) => (((state.data || {}).new_places) || {})[c.id] || [];
+  function newHTML(c) {
+    const rows = newOf(c);
+    if (!rows.length) return "";
+    return `<section class="month-new"><h3>${monthName(state.data.month)}에 새로 뜬 곳</h3><p class="note small">아직 소개하지 않은 곳 중 이달 블로그에서 추천이 많았던 곳입니다.</p><ul>${rows.map((x) =>
+      `<li><span class="n-kind">${esc(x.kind_label)}</span><b>${esc(x.name)}</b>${x.local && x.local !== x.name ? ` <span class="n-local">${esc(x.local)}</span>` : ""}<p>${esc(x.desc)}</p><small>블로그 글 ${x.posts}개에서 추천</small></li>`).join("")}</ul></section>`;
+  }
+
   function actsHTML(c) {
     const all = placesOf(c.id), r = state.rank[c.id];
     if (!all.length) return `<p class="note">아직 정리된 장소가 없습니다.</p>`;
@@ -735,12 +744,13 @@
       if (r && r.activities && r.activities.length) {
         html += `<section class="month-acts"><h3>${monthName(state.data.month)}에 많이 이야기된 활동</h3><ul>${r.activities.map((a) => `<li><b>${esc(a.keyword)}</b><span>${a.evidence_count}건</span></li>`).join("")}</ul></section>`;
       }
+      html += newHTML(c);
       for (const { k, pick, more } of popular(c).groups) {
         html += `<section class="cat">${head(k, more)}<div class="places">${pick.map((p) => placeCard(c, p, badge(p))).join("")}</div></section>`;
       }
       html += moreHTML(c);
     }
-    return html + `<p class="note small">언급 건수는 최근 3개월 유튜브 영상 제목과 네이버 블로그 글에서 그 이름이 나온 개수입니다. 장소는 미리 골라 둔 것이니, 운영 시간과 요금은 방문 전에 확인해 주세요.${r && r.activities && r.activities.length ? " 이달의 활동은 Claude로 요약했습니다." : ""}</p>`;
+    return html + `<p class="note small">언급 건수는 최근 3개월 유튜브 영상 제목과 네이버 블로그 글에서 그 이름이 나온 개수입니다. 장소는 미리 골라 둔 것이니, 운영 시간과 요금은 방문 전에 확인해 주세요.${r && r.activities && r.activities.length ? " 이달의 활동은 Claude로 요약했습니다." : ""}${newOf(c).length ? " 새로 뜬 곳은 블로그 글을 Claude로 정리했고, 운영 정보는 확인하지 않았습니다." : ""}</p>`;
   }
 
   // ---------- 도시 상세 ----------

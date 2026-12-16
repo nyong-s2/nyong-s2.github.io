@@ -6,7 +6,7 @@
     "youtube": "2026-12-15T20:57:00+09:00",
     "naver_datalab": "2026-12-15T20:56:57+09:00"
   },
-  "built_at": "2026-12-15T20:57:07+09:00",
+  "built_at": "2026-12-16T21:49:43+09:00",
   "ranking_available": false,
   "ranking_note": "비교할 이전 3개월 데이터가 없어 순위를 만들지 않았습니다(원래 숫자만 기록).",
   "compare_months": [
@@ -634,5 +634,6 @@
       "youtube_views_avg": 3590,
       "naver_datalab": 233.6827
     }
-  }
+  },
+  "new_places": {}
 }
