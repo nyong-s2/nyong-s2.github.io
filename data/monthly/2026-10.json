@@ -1,12 +1,12 @@
 {
   "month": "2026-10",
   "label": "2026년 10월",
-  "collected_at": "2026-12-15T20:56:59+09:00",
+  "collected_at": "2026-12-16T21:51:09+09:00",
   "sources_collected_at": {
     "youtube": "2026-12-15T20:56:59+09:00",
-    "naver_datalab": "2026-12-15T20:56:57+09:00"
+    "naver_datalab": "2026-12-16T21:51:09+09:00"
   },
-  "built_at": "2026-12-16T21:49:43+09:00",
+  "built_at": "2026-12-16T21:51:09+09:00",
   "ranking_available": true,
   "ranking_note": null,
   "compare_months": [

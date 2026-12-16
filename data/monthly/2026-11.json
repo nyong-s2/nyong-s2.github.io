@@ -1,12 +1,12 @@
 {
   "month": "2026-11",
   "label": "2026년 11월",
-  "collected_at": "2026-12-15T20:56:58+09:00",
+  "collected_at": "2026-12-16T21:51:09+09:00",
   "sources_collected_at": {
     "youtube": "2026-12-15T20:56:58+09:00",
-    "naver_datalab": "2026-12-15T20:56:57+09:00"
+    "naver_datalab": "2026-12-16T21:51:09+09:00"
   },
-  "built_at": "2026-12-16T21:49:43+09:00",
+  "built_at": "2026-12-16T22:12:29+09:00",
   "ranking_available": true,
   "ranking_note": null,
   "compare_months": [
@@ -5239,6 +5239,56 @@
     }
   },
   "new_places": {
+    "amsterdam": [
+      {
+        "name": "더 씨푸드 바",
+        "local": "The Seafood Bar",
+        "kind": "food",
+        "kind_label": "맛집",
+        "desc": "신선한 해산물 요리로 인기 있는 식당",
+        "posts": 4
+      }
+    ],
+    "frankfurt": [
+      {
+        "name": "뢰머 필스 브루넨",
+        "local": "Römer Pils Brunnen",
+        "kind": "food",
+        "kind_label": "맛집",
+        "desc": "겉바속촉 학센과 슈니첼로 유명한 식당",
+        "posts": 4
+      }
+    ],
+    "dresden": [
+      {
+        "name": "아우구스티너",
+        "local": "Augustiner an der Frauenkirche",
+        "kind": "food",
+        "kind_label": "맛집",
+        "desc": "슈바인학센과 생맥주를 즐기는 독일 전통 식당",
+        "posts": 7
+      }
+    ],
+    "interlaken": [
+      {
+        "name": "후시비어하우스",
+        "local": "Hüsi Bierhaus",
+        "kind": "food",
+        "kind_label": "맛집",
+        "desc": "슈바인학센과 수제 맥주로 유명한 인터라켄 서역 맛집",
+        "posts": 4
+      }
+    ],
+    "vienna": [
+      {
+        "name": "립스 오브 비엔나",
+        "local": "Ribs of Vienna",
+        "kind": "food",
+        "kind_label": "맛집",
+        "desc": "스페어립으로 유명한 한국인 인기 맛집",
+        "posts": 4
+      }
+    ],
     "lisbon": [
       {
         "name": "파스테이스 드 벨렝",
