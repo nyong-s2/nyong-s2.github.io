@@ -7,7 +7,7 @@
   const HUBS = new Set(["london", "paris", "rome", "barcelona", "madrid", "istanbul", "amsterdam", "brussels", "berlin", "munich", "zurich", "vienna", "milan", "lisbon", "dublin", "copenhagen", "oslo", "stockholm", "helsinki", "athens", "prague", "budapest", "warsaw", "edinburgh", "frankfurt", "manchester", "geneva", "hamburg", "cologne"]);
   // 인천 직항이 있는 도시(정기편 기준 대략, 계절편은 빼고 봄). 루트의 첫 도시와 마지막 도시를 고를 때 씀
   const KR_DIRECT = new Set(["london", "paris", "frankfurt", "munich", "rome", "milan", "madrid", "barcelona", "amsterdam", "zurich", "vienna", "prague", "budapest", "istanbul", "helsinki", "warsaw"]);
-  const KR_STOP = 4;   // 직항이 없으면 한 번 갈아탄다고 보고 더하는 시간
+  const KR_STOP = 1.5;   // 직항이 없으면 경유 1번: 막지는 않고 직항 도시를 조금 앞세우는 정도
   // [최소 숙박, 여유로운 숙박]. 없으면 [1, 2]
   const NIGHTS = { london: [2, 4], paris: [2, 4], rome: [2, 3], barcelona: [2, 3], istanbul: [2, 3], iceland: [3, 5], prague: [2, 3], vienna: [2, 3], madrid: [2, 3],
     amsterdam: [1, 2], santorini: [2, 2], interlaken: [1, 2], tromso: [2, 3], rovaniemi: [2, 3], malta: [2, 3],
@@ -47,22 +47,20 @@
     }
   }
 
-  // 한국에서 이 도시로 들어가거나 나올 때: 가장 가까운 인천 직항 도시와 거기까지 땅으로 가는 시간
+  // 한국에서 이 도시로 들어가거나 나올 때: 직항이 있으면 가장 쉽고, 없으면 경유 1번. 공항이 없는 도시만 가까운 공항을 씀
   function koreaLink(id, config) {
-    const g = groundFrom(id, config.travel_times);
+    if (KR_DIRECT.has(id)) return { via: id, hours: 0, direct: true, cost: 0 };
     let best = null;
-    for (const gw of KR_DIRECT) {
-      const x = g[gw];
-      if (x && x.hours <= 4 && (!best || x.hours < best.hours)) best = { via: gw, hours: x.hours, direct: true };
-    }
-    if (!best) {
+    if (NO_AIRPORT.has(id)) {
+      const g = groundFrom(id, config.travel_times);
       for (const c of config.cities) {
         const x = g[c.id];
-        if (!NO_AIRPORT.has(c.id) && x && x.hours <= 4 && (!best || x.hours < best.hours)) best = { via: c.id, hours: x.hours, direct: false };
+        if (!NO_AIRPORT.has(c.id) && x && (!best || x.hours < best.hours)) best = { via: c.id, hours: x.hours };
       }
-      best = best || { via: id, hours: 0, direct: false };
     }
-    return { ...best, cost: (best.direct ? 0 : KR_STOP) + best.hours + (best.hours ? 0.5 : 0) };
+    best = best || { via: id, hours: 0 };
+    const direct = KR_DIRECT.has(best.via);
+    return { ...best, direct, cost: (direct ? 0 : KR_STOP) + best.hours + (best.hours ? 0.5 : 0) };
   }
 
   function makeLegs(ids, config) {

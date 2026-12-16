@@ -113,9 +113,8 @@
   // 한국에서 들어가고 나오는 길: 그 도시에 인천 직항이 있는지, 없으면 어디서 갈아타는지
   function krText(k, id) {
     const via = esc(plainName(cityById(k.via)));
-    if (k.direct && k.via === id) return "인천 직항 있음";
-    if (k.direct) return `인천–${via} 직항, ${via}에서 기차·버스로 ${hoursText(k.hours)}`;
-    return k.via === id ? "직항 없음, 한 번 갈아타기" : `직항 없음, ${via} 공항에서 한 번 갈아타기`;
+    if (k.via !== id) return `가까운 큰 공항은 ${via}${k.direct ? "(인천 직항 있음)" : "(경유 1번)"}, ${via}에서 기차·버스로 ${hoursText(k.hours)}`;
+    return k.direct ? "인천 직항 있음" : "직항 없음, 경유 1번";
   }
   const VERDICT = { "여유": "여유 있어요", "빠듯": "빠듯하지만 갈 수 있어요", "일부": "모두 가기는 어려워요", "무리": "날이 너무 짧아요" };
   const gap = (h) => Math.abs(h) < 1 / 12 ? "이동 시간은 추천 순서와 비슷합니다." : `추천 순서보다 이동이 ${hoursText(Math.abs(h))} ${h > 0 ? "더 걸립니다." : "짧습니다."}`;
@@ -129,6 +128,7 @@
     if (!p.custom) trip.order = null;   // 도시가 바뀌면 다시 추천 순서로
     const B = RoutePlan.base, names = (ids) => ids.map((id) => esc(plainName(cityById(id)))).join(", ");
     const nm = (id) => esc(plainName(cityById(B(id))));
+    const ro = (id) => { const t = plainName(cityById(B(id))), k = t.charCodeAt(t.length - 1) - 0xAC00; return k >= 0 && k < 11172 && k % 28 && k % 28 !== 8 ? "으로" : "로"; };
     const eun = (id) => { const t = plainName(cityById(B(id))), k = t.charCodeAt(t.length - 1) - 0xAC00; return k >= 0 && k < 11172 && k % 28 ? "은" : "는"; };
     // 당일치기 추천: 이미 당일치기로 바꾼 곳과 그 기준 도시는 빼고
     const dayTips = RoutePlan.dayOptions(p.order.filter((id) => !id.includes("~")), state.config).filter((o) => !trip.day[o.base]);
@@ -146,17 +146,23 @@
     const fresh = [...new Set([...p.order.map(B), ...p.dayTrips.map((t) => t.id)])].filter((id) => !saved.includes(id));
     const last = B(p.order[p.order.length - 1]), first = B(p.order[0]), far = p.order.length > 1;
     const count = new Set(p.order.map(B)).size + p.dayTrips.length;
+    // 한쪽 끝만 직항이면: 직항 도시로 돌아와서 나오는(또는 거기서 시작하는) 왕복 루트를 안내. 예: 헬싱키 → 로바니에미 → 헬싱키
+    const kin = p.korea.in, kout = p.korea.out, twiced = p.order.some((x) => x.includes("~"));
+    const back = !far || twiced || kin.direct === kout.direct ? ""
+      : kin.direct ? `${nm(last)}에는 인천 직항이 없어요. 마지막에 ${nm(first)}${ro(first)} 돌아와서 나오면 직항 왕복 항공권으로 다닐 수 있어요. <button type="button" class="link" data-route="twice" data-id="${B(first)}">${nm(first)}${ro(first)} 돌아와서 나오기</button>`
+      : `${nm(first)}에는 인천 직항이 없어요. ${nm(last)}${ro(last)} 먼저 들어가서 시작하면 직항 왕복 항공권으로 다닐 수 있어요. <button type="button" class="link" data-route="twice" data-id="${B(last)}">${nm(last)}에서 시작하기</button>`;
     return `<div class="r-head"><span class="r-verdict" data-v="${p.verdict}">${VERDICT[p.verdict]}</span><p>${count}곳, ${trip.days - 1}박 ${trip.days}일${far ? `, 도시 사이 이동 모두 ${hoursText(p.hours)}` : ""}</p></div>
       ${p.dropped.length ? `<p class="r-drop"><b>${names(p.dropped)}</b> 없이 짰습니다. 모두 가려면 ${p.allDays}일 이상을 추천합니다.</p>` : p.verdict === "무리" ? `<p class="r-drop">${p.allDays}일 이상을 추천합니다.</p>` : ""}
       ${dayTips.map((o) => `<p class="r-drop"><b>${nm(o.id)}</b>${eun(o.id)} ${nm(o.base)}에서 땅으로 ${hoursText(o.hours)}이라 당일치기로 다녀올 수 있어요. <button type="button" class="link" data-route="day" data-id="${o.id}" data-base="${o.base}">당일치기로 바꾸기</button></p>`).join("")}
+      ${back ? `<p class="r-drop">${back}</p>` : ""}
       ${p.custom ? `<p class="r-drop">직접 바꾼 순서입니다. ${gap(p.extra)} <button type="button" class="link" data-route="reset">추천 순서로 되돌리기</button></p>` : far ? `<p class="note small r-tipline">오른쪽 손잡이를 끌거나 화살표를 눌러 순서를 바꿀 수 있습니다.</p>` : ""}
       <ol class="r-list">${stops}</ol>
       <p class="note r-korea"><b>한국에서 오가기</b> 들어가기: ${esc(plainName(cityById(first)))} (${krText(p.korea.in, first)})${far ? `, 나오기: ${esc(plainName(cityById(last)))} (${krText(p.korea.out, last)})` : ""}</p>
-      ${far ? `<p class="note">${(() => { const i = p.korea.in.direct ? p.korea.in.via : first, o = p.korea.out.direct ? p.korea.out.via : last; return i === o ? `${esc(plainName(cityById(i)))}에서 들어가고 나오니 왕복 항공권으로 충분합니다.` : `${esc(plainName(cityById(i)))} 도착, ${esc(plainName(cityById(o)))} 출발인 다구간 항공권을 알아보면 되돌아가지 않아도 됩니다.`; })()}</p>
+      ${far ? `<p class="note">${(() => { const i = p.korea.in.via, o = p.korea.out.via; return i === o ? `${esc(plainName(cityById(i)))}에서 들어가고 나오니 왕복 항공권으로 충분합니다.` : `${esc(plainName(cityById(i)))} 도착, ${esc(plainName(cityById(o)))} 출발인 다구간 항공권을 알아보면 되돌아가지 않아도 됩니다.`; })()}</p>
       <div class="acct-row"><button type="button" class="btn" data-route="map">지도에서 보기</button>${fresh.length ? `<button type="button" class="btn primary" data-route="save">이 루트의 도시 저장하기</button>` : ""}</div>
       ${fresh.length ? `<p class="note small">루트가 마음에 들면 <b>${names(fresh)}</b>도 '저장한 곳'에 넣어 둘 수 있습니다.</p>` : ""}` : ""}
       <p class="note small" id="route-note" role="status">${esc(trip.note)}</p>
-      <p class="note small">이동 시간은 대략적인 값입니다. 비행기는 거리로 어림한 것이라 직항이 없거나 계절에만 다닐 수 있으니, 예약하기 전에 꼭 확인해 주세요. 추천 순서는 인천 직항이 있는 도시(정기편 기준, 대략)에서 들어가고 나오기 쉽도록 정했고, 한국에서 오가는 날은 날수에서 뺐습니다.</p>`;
+      <p class="note small">이동 시간은 대략적인 값입니다. 비행기는 거리로 어림한 것이라 직항이 없거나 계절에만 다닐 수 있으니, 예약하기 전에 꼭 확인해 주세요. 추천 순서는 인천 직항이 있는 도시(정기편 기준, 대략)를 시작·끝으로 조금 앞세웠지만, 직항이 없는 도시도 경유로 오갈 수 있습니다. 한국에서 오가는 날은 날수에서 뺐습니다.</p>`;
   }
   function renderRoute() {
     const box = $("#route"), { ids, extra, added, picked } = tripCities();
