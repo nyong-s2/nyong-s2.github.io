@@ -2,7 +2,7 @@
 (() => {
   "use strict";
   // 큰 공항이 없어 가까운 도시에서 비행기를 타는 곳
-  const NO_AIRPORT = new Set(["oxford", "bath", "bruges", "heidelberg", "lucerne", "interlaken", "hallstatt", "cinque_terre", "cesky_krumlov", "granada", "strasbourg", "salzburg", "zermatt", "toledo", "cordoba", "san_sebastian", "mont_saint_michel", "monaco", "dolomites", "amalfi", "siena", "ronda", "bled", "plitvice", "mostar"]);
+  const NO_AIRPORT = new Set(["oxford", "bath", "bruges", "heidelberg", "lucerne", "interlaken", "hallstatt", "cinque_terre", "cesky_krumlov", "granada", "strasbourg", "salzburg", "zermatt", "toledo", "cordoba", "san_sebastian", "mont_saint_michel", "monaco", "dolomites", "amalfi", "siena", "ronda", "bled", "plitvice", "mostar", "annecy", "colmar", "avignon", "lausanne", "grindelwald", "fussen", "rothenburg", "ghent", "cotswolds", "lake_como", "matera", "alberobello", "sintra", "lagos", "meteora", "pamukkale"]);
   // 직항이 많은 공항. 둘 다 아니면 갈아탄다고 봄
   const HUBS = new Set(["london", "paris", "rome", "barcelona", "madrid", "istanbul", "amsterdam", "brussels", "berlin", "munich", "zurich", "vienna", "milan", "lisbon", "dublin", "copenhagen", "oslo", "stockholm", "helsinki", "athens", "prague", "budapest", "warsaw", "edinburgh", "frankfurt", "manchester", "geneva", "hamburg", "cologne"]);
   // [최소 숙박, 여유로운 숙박]. 없으면 [1, 2]
@@ -13,7 +13,10 @@
     san_sebastian: [1, 2], mykonos: [2, 3], cappadocia: [2, 2], sicily: [2, 4],
     bordeaux: [1, 2], mont_saint_michel: [1, 1], monaco: [1, 1], cologne: [1, 1], bern: [1, 1], dolomites: [2, 4], amalfi: [2, 3], siena: [1, 1],
     mallorca: [2, 4], ronda: [1, 1], bilbao: [1, 2], gdansk: [1, 2], bled: [1, 2], plitvice: [1, 1], mostar: [1, 1], belgrade: [1, 2],
-    bucharest: [1, 2], sofia: [1, 2], crete: [3, 5], antalya: [2, 4] };
+    bucharest: [1, 2], sofia: [1, 2], crete: [3, 5], antalya: [2, 4],
+    annecy: [1, 2], colmar: [1, 1], avignon: [1, 2], lausanne: [1, 1], grindelwald: [2, 3], fussen: [1, 1], rothenburg: [1, 1], nuremberg: [1, 2],
+    ghent: [1, 1], cotswolds: [1, 2], lake_como: [2, 3], pisa: [1, 1], matera: [1, 2], alberobello: [1, 1], sintra: [1, 1], lagos: [2, 3],
+    ibiza: [2, 4], meteora: [1, 2], pamukkale: [1, 1], zadar: [1, 2] };
   const MAX = 10;   // 이보다 많으면 계산이 느려짐
   const AIRPORT_HOURS = 3.5;   // 공항까지 오가고 기다리는 시간
   const LONG = 5;   // 이보다 오래 이동하면 반나절을 쓴다고 봄

@@ -49,6 +49,14 @@
       "lon": -2.2426
     },
     {
+      "id": "cotswolds",
+      "name_ko": "코츠월드",
+      "name_en": "Cotswolds",
+      "country": "영국",
+      "lat": 51.833,
+      "lon": -1.8433
+    },
+    {
       "id": "dublin",
       "name_ko": "더블린",
       "name_en": "Dublin",
@@ -113,6 +121,30 @@
       "lon": -1.5115
     },
     {
+      "id": "annecy",
+      "name_ko": "안시",
+      "name_en": "Annecy",
+      "country": "프랑스",
+      "lat": 45.8992,
+      "lon": 6.1294
+    },
+    {
+      "id": "colmar",
+      "name_ko": "콜마르",
+      "name_en": "Colmar",
+      "country": "프랑스",
+      "lat": 48.0794,
+      "lon": 7.3585
+    },
+    {
+      "id": "avignon",
+      "name_ko": "아비뇽",
+      "name_en": "Avignon",
+      "country": "프랑스",
+      "lat": 43.9493,
+      "lon": 4.8055
+    },
+    {
       "id": "monaco",
       "name_ko": "모나코",
       "name_en": "Monaco",
@@ -135,6 +167,14 @@
       "country": "벨기에",
       "lat": 51.2093,
       "lon": 3.2247
+    },
+    {
+      "id": "ghent",
+      "name_ko": "겐트",
+      "name_en": "Ghent",
+      "country": "벨기에",
+      "lat": 51.0543,
+      "lon": 3.7174
     },
     {
       "id": "luxembourg",
@@ -209,6 +249,30 @@
       "lon": 6.9603
     },
     {
+      "id": "fussen",
+      "name_ko": "퓌센",
+      "name_en": "Füssen",
+      "country": "독일",
+      "lat": 47.5699,
+      "lon": 10.7006
+    },
+    {
+      "id": "rothenburg",
+      "name_ko": "로텐부르크",
+      "name_en": "Rothenburg ob der Tauber",
+      "country": "독일",
+      "lat": 49.3772,
+      "lon": 10.1867
+    },
+    {
+      "id": "nuremberg",
+      "name_ko": "뉘른베르크",
+      "name_en": "Nuremberg",
+      "country": "독일",
+      "lat": 49.4521,
+      "lon": 11.0767
+    },
+    {
       "id": "zurich",
       "name_ko": "취리히",
       "name_en": "Zurich",
@@ -255,6 +319,22 @@
       "country": "스위스",
       "lat": 46.948,
       "lon": 7.4474
+    },
+    {
+      "id": "lausanne",
+      "name_ko": "로잔",
+      "name_en": "Lausanne",
+      "country": "스위스",
+      "lat": 46.5197,
+      "lon": 6.6323
+    },
+    {
+      "id": "grindelwald",
+      "name_ko": "그린델발트",
+      "name_en": "Grindelwald",
+      "country": "스위스",
+      "lat": 46.6242,
+      "lon": 8.0414
     },
     {
       "id": "vienna",
@@ -385,6 +465,38 @@
       "lon": 11.3308
     },
     {
+      "id": "lake_como",
+      "name_ko": "코모 호수",
+      "name_en": "Lake Como",
+      "country": "이탈리아",
+      "lat": 45.987,
+      "lon": 9.2611
+    },
+    {
+      "id": "pisa",
+      "name_ko": "피사",
+      "name_en": "Pisa",
+      "country": "이탈리아",
+      "lat": 43.7228,
+      "lon": 10.4017
+    },
+    {
+      "id": "matera",
+      "name_ko": "마테라",
+      "name_en": "Matera",
+      "country": "이탈리아",
+      "lat": 40.6664,
+      "lon": 16.6043
+    },
+    {
+      "id": "alberobello",
+      "name_ko": "알베로벨로",
+      "name_en": "Alberobello",
+      "country": "이탈리아",
+      "lat": 40.784,
+      "lon": 17.24
+    },
+    {
       "id": "malta",
       "name_ko": "몰타(발레타)",
       "name_en": "Malta (Valletta)",
@@ -489,6 +601,14 @@
       "lon": -2.935
     },
     {
+      "id": "ibiza",
+      "name_ko": "이비자",
+      "name_en": "Ibiza",
+      "country": "스페인",
+      "lat": 38.9067,
+      "lon": 1.4206
+    },
+    {
       "id": "lisbon",
       "name_ko": "리스본",
       "name_en": "Lisbon",
@@ -503,6 +623,22 @@
       "country": "포르투갈",
       "lat": 41.1579,
       "lon": -8.6291
+    },
+    {
+      "id": "sintra",
+      "name_ko": "신트라",
+      "name_en": "Sintra",
+      "country": "포르투갈",
+      "lat": 38.8029,
+      "lon": -9.3817
+    },
+    {
+      "id": "lagos",
+      "name_ko": "라구스",
+      "name_en": "Lagos, Portugal",
+      "country": "포르투갈",
+      "lat": 37.1028,
+      "lon": -8.673
     },
     {
       "id": "prague",
@@ -625,6 +761,14 @@
       "lon": 15.582
     },
     {
+      "id": "zadar",
+      "name_ko": "자다르",
+      "name_en": "Zadar",
+      "country": "크로아티아",
+      "lat": 44.1194,
+      "lon": 15.2314
+    },
+    {
       "id": "sarajevo",
       "name_ko": "사라예보",
       "name_en": "Sarajevo",
@@ -689,6 +833,14 @@
       "lon": 25.1442
     },
     {
+      "id": "meteora",
+      "name_ko": "메테오라",
+      "name_en": "Meteora",
+      "country": "그리스",
+      "lat": 39.7217,
+      "lon": 21.6306
+    },
+    {
       "id": "istanbul",
       "name_ko": "이스탄불",
       "name_en": "Istanbul",
@@ -711,6 +863,14 @@
       "country": "튀르키예",
       "lat": 36.8969,
       "lon": 30.7133
+    },
+    {
+      "id": "pamukkale",
+      "name_ko": "파묵칼레",
+      "name_en": "Pamukkale",
+      "country": "튀르키예",
+      "lat": 37.9137,
+      "lon": 29.1187
     },
     {
       "id": "copenhagen",
@@ -2603,6 +2763,442 @@
       "b": "istanbul",
       "hours": 1.3,
       "mode": "비행기"
+    },
+    {
+      "a": "annecy",
+      "b": "geneva",
+      "hours": 1.0,
+      "mode": "버스"
+    },
+    {
+      "a": "annecy",
+      "b": "lausanne",
+      "hours": 2.0,
+      "mode": "기차",
+      "note": "제네바 환승"
+    },
+    {
+      "a": "annecy",
+      "b": "lyon",
+      "hours": 2.0,
+      "mode": "기차"
+    },
+    {
+      "a": "colmar",
+      "b": "strasbourg",
+      "hours": 0.5,
+      "mode": "기차"
+    },
+    {
+      "a": "colmar",
+      "b": "zurich",
+      "hours": 2.0,
+      "mode": "기차",
+      "note": "바젤 환승"
+    },
+    {
+      "a": "colmar",
+      "b": "bern",
+      "hours": 2.3,
+      "mode": "기차",
+      "note": "바젤 환승"
+    },
+    {
+      "a": "colmar",
+      "b": "heidelberg",
+      "hours": 2.5,
+      "mode": "기차",
+      "note": "환승 1회"
+    },
+    {
+      "a": "avignon",
+      "b": "marseille",
+      "hours": 0.6,
+      "mode": "고속열차"
+    },
+    {
+      "a": "avignon",
+      "b": "lyon",
+      "hours": 1.1,
+      "mode": "고속열차"
+    },
+    {
+      "a": "avignon",
+      "b": "nice",
+      "hours": 3.2,
+      "mode": "기차"
+    },
+    {
+      "a": "avignon",
+      "b": "paris",
+      "hours": 2.7,
+      "mode": "고속열차"
+    },
+    {
+      "a": "lausanne",
+      "b": "geneva",
+      "hours": 0.6,
+      "mode": "기차"
+    },
+    {
+      "a": "lausanne",
+      "b": "bern",
+      "hours": 1.1,
+      "mode": "기차"
+    },
+    {
+      "a": "lausanne",
+      "b": "interlaken",
+      "hours": 2.0,
+      "mode": "기차"
+    },
+    {
+      "a": "lausanne",
+      "b": "zermatt",
+      "hours": 2.4,
+      "mode": "기차",
+      "note": "비스프 환승"
+    },
+    {
+      "a": "lausanne",
+      "b": "lucerne",
+      "hours": 2.2,
+      "mode": "기차"
+    },
+    {
+      "a": "grindelwald",
+      "b": "interlaken",
+      "hours": 0.6,
+      "mode": "기차"
+    },
+    {
+      "a": "grindelwald",
+      "b": "lucerne",
+      "hours": 2.5,
+      "mode": "기차",
+      "note": "인터라켄 환승"
+    },
+    {
+      "a": "grindelwald",
+      "b": "bern",
+      "hours": 1.6,
+      "mode": "기차",
+      "note": "인터라켄 환승"
+    },
+    {
+      "a": "grindelwald",
+      "b": "zurich",
+      "hours": 2.8,
+      "mode": "기차",
+      "note": "환승 1회"
+    },
+    {
+      "a": "grindelwald",
+      "b": "zermatt",
+      "hours": 3.0,
+      "mode": "기차",
+      "note": "환승 2회"
+    },
+    {
+      "a": "fussen",
+      "b": "munich",
+      "hours": 2.1,
+      "mode": "기차"
+    },
+    {
+      "a": "fussen",
+      "b": "innsbruck",
+      "hours": 1.8,
+      "mode": "차"
+    },
+    {
+      "a": "fussen",
+      "b": "salzburg",
+      "hours": 4.0,
+      "mode": "기차",
+      "note": "뮌헨 환승"
+    },
+    {
+      "a": "rothenburg",
+      "b": "nuremberg",
+      "hours": 1.3,
+      "mode": "기차",
+      "note": "환승 1회"
+    },
+    {
+      "a": "rothenburg",
+      "b": "frankfurt",
+      "hours": 2.5,
+      "mode": "기차",
+      "note": "환승 2회"
+    },
+    {
+      "a": "rothenburg",
+      "b": "munich",
+      "hours": 3.0,
+      "mode": "기차",
+      "note": "환승 2회"
+    },
+    {
+      "a": "rothenburg",
+      "b": "heidelberg",
+      "hours": 2.5,
+      "mode": "기차",
+      "note": "환승 2회"
+    },
+    {
+      "a": "nuremberg",
+      "b": "munich",
+      "hours": 1.1,
+      "mode": "고속열차"
+    },
+    {
+      "a": "nuremberg",
+      "b": "frankfurt",
+      "hours": 2.1,
+      "mode": "고속열차"
+    },
+    {
+      "a": "nuremberg",
+      "b": "berlin",
+      "hours": 3.0,
+      "mode": "고속열차"
+    },
+    {
+      "a": "nuremberg",
+      "b": "prague",
+      "hours": 3.7,
+      "mode": "버스"
+    },
+    {
+      "a": "nuremberg",
+      "b": "dresden",
+      "hours": 4.0,
+      "mode": "기차"
+    },
+    {
+      "a": "ghent",
+      "b": "bruges",
+      "hours": 0.4,
+      "mode": "기차"
+    },
+    {
+      "a": "ghent",
+      "b": "brussels",
+      "hours": 0.5,
+      "mode": "기차"
+    },
+    {
+      "a": "ghent",
+      "b": "amsterdam",
+      "hours": 2.8,
+      "mode": "기차",
+      "note": "환승 1회"
+    },
+    {
+      "a": "ghent",
+      "b": "paris",
+      "hours": 2.0,
+      "mode": "고속열차",
+      "note": "릴 환승"
+    },
+    {
+      "a": "cotswolds",
+      "b": "oxford",
+      "hours": 1.0,
+      "mode": "버스"
+    },
+    {
+      "a": "cotswolds",
+      "b": "bath",
+      "hours": 1.3,
+      "mode": "차"
+    },
+    {
+      "a": "cotswolds",
+      "b": "london",
+      "hours": 2.0,
+      "mode": "기차",
+      "note": "모턴인마시 경유"
+    },
+    {
+      "a": "lake_como",
+      "b": "milan",
+      "hours": 0.7,
+      "mode": "기차"
+    },
+    {
+      "a": "lake_como",
+      "b": "lucerne",
+      "hours": 2.5,
+      "mode": "기차"
+    },
+    {
+      "a": "lake_como",
+      "b": "zurich",
+      "hours": 3.0,
+      "mode": "기차"
+    },
+    {
+      "a": "lake_como",
+      "b": "verona",
+      "hours": 2.5,
+      "mode": "기차",
+      "note": "밀라노 환승"
+    },
+    {
+      "a": "pisa",
+      "b": "florence",
+      "hours": 1.0,
+      "mode": "기차"
+    },
+    {
+      "a": "pisa",
+      "b": "cinque_terre",
+      "hours": 1.0,
+      "mode": "기차"
+    },
+    {
+      "a": "pisa",
+      "b": "siena",
+      "hours": 2.0,
+      "mode": "기차",
+      "note": "엠폴리 환승"
+    },
+    {
+      "a": "pisa",
+      "b": "bologna",
+      "hours": 2.0,
+      "mode": "기차",
+      "note": "피렌체 환승"
+    },
+    {
+      "a": "pisa",
+      "b": "milan",
+      "hours": 3.2,
+      "mode": "기차"
+    },
+    {
+      "a": "matera",
+      "b": "alberobello",
+      "hours": 1.0,
+      "mode": "차"
+    },
+    {
+      "a": "matera",
+      "b": "naples",
+      "hours": 4.0,
+      "mode": "버스"
+    },
+    {
+      "a": "matera",
+      "b": "amalfi",
+      "hours": 4.0,
+      "mode": "차"
+    },
+    {
+      "a": "alberobello",
+      "b": "naples",
+      "hours": 4.0,
+      "mode": "기차",
+      "note": "바리 환승"
+    },
+    {
+      "a": "sintra",
+      "b": "lisbon",
+      "hours": 0.7,
+      "mode": "기차"
+    },
+    {
+      "a": "sintra",
+      "b": "porto",
+      "hours": 3.5,
+      "mode": "기차",
+      "note": "리스본 환승"
+    },
+    {
+      "a": "lagos",
+      "b": "lisbon",
+      "hours": 3.5,
+      "mode": "기차·버스"
+    },
+    {
+      "a": "lagos",
+      "b": "seville",
+      "hours": 4.5,
+      "mode": "버스"
+    },
+    {
+      "a": "lagos",
+      "b": "sintra",
+      "hours": 4.0,
+      "mode": "버스",
+      "note": "리스본 환승"
+    },
+    {
+      "a": "ibiza",
+      "b": "barcelona",
+      "hours": 1.0,
+      "mode": "비행기",
+      "note": "페리 8시간"
+    },
+    {
+      "a": "ibiza",
+      "b": "mallorca",
+      "hours": 0.7,
+      "mode": "비행기",
+      "note": "페리 2시간 30분"
+    },
+    {
+      "a": "ibiza",
+      "b": "valencia",
+      "hours": 1.0,
+      "mode": "비행기",
+      "note": "페리 5시간"
+    },
+    {
+      "a": "meteora",
+      "b": "athens",
+      "hours": 4.5,
+      "mode": "기차",
+      "note": "칼람바카 환승"
+    },
+    {
+      "a": "pamukkale",
+      "b": "antalya",
+      "hours": 3.5,
+      "mode": "버스"
+    },
+    {
+      "a": "pamukkale",
+      "b": "istanbul",
+      "hours": 1.2,
+      "mode": "비행기",
+      "note": "데니즐리 공항"
+    },
+    {
+      "a": "zadar",
+      "b": "plitvice",
+      "hours": 2.0,
+      "mode": "버스"
+    },
+    {
+      "a": "zadar",
+      "b": "split",
+      "hours": 2.5,
+      "mode": "버스"
+    },
+    {
+      "a": "zadar",
+      "b": "zagreb",
+      "hours": 3.5,
+      "mode": "버스"
+    },
+    {
+      "a": "zadar",
+      "b": "dubrovnik",
+      "hours": 6.0,
+      "mode": "버스"
     }
   ],
   "nearby": {
