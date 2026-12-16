@@ -96,7 +96,7 @@
   }
 
   // ---------- 내 여행 루트 ----------
-  const trip = { open: false, off: new Set(), on: new Set(), added: [], adding: false, q: "", note: "", days: 8, start: "", order: null, plan: null, line: null };
+  const trip = { open: false, off: new Set(), on: new Set(), added: [], adding: false, q: "", note: "", days: 8, start: "", order: null, plan: null, line: null, day: {}, twice: new Set() };
   // 고를 수 있는 도시: 저장한 도시(기본 선택), 저장한 장소가 있는 도시, 루트에만 추가한 도시
   function tripCities() {
     const ids = saved.filter((s) => cityById(s));
@@ -110,6 +110,13 @@
     if (s.mode === "비행기") return `${esc(from)} → ${esc(to)} 비행기 ${hoursText(s.hours)}${s.stop ? ", 갈아탈 수 있음" : ""} <span>공항 오가는 시간까지 ${hoursText(s.door)}</span>`;
     return `${esc(from)} → ${esc(to)} ${esc(s.mode)} ${hoursText(s.hours)}`;
   }
+  // 한국에서 들어가고 나오는 길: 그 도시에 인천 직항이 있는지, 없으면 어디서 갈아타는지
+  function krText(k, id) {
+    const via = esc(plainName(cityById(k.via)));
+    if (k.direct && k.via === id) return "인천 직항 있음";
+    if (k.direct) return `인천–${via} 직항, ${via}에서 기차·버스로 ${hoursText(k.hours)}`;
+    return k.via === id ? "직항 없음, 한 번 갈아타기" : `직항 없음, ${via} 공항에서 한 번 갈아타기`;
+  }
   const VERDICT = { "여유": "여유 있어요", "빠듯": "빠듯하지만 갈 수 있어요", "일부": "모두 가기는 어려워요", "무리": "날이 너무 짧아요" };
   const gap = (h) => Math.abs(h) < 1 / 12 ? "이동 시간은 추천 순서와 비슷합니다." : `추천 순서보다 이동이 ${hoursText(Math.abs(h))} ${h > 0 ? "더 걸립니다." : "짧습니다."}`;
   function routeResult() {
@@ -118,25 +125,38 @@
     if (trip.line) clearRoute();
     if (picked.length < 2) return `<p class="note">도시를 2곳 이상 골라 주세요.</p>`;
     if (picked.length > RoutePlan.MAX) return `<p class="note">한 번에 ${RoutePlan.MAX}곳까지 계산할 수 있습니다. 몇 곳을 빼 주세요.</p>`;
-    const p = trip.plan = RoutePlan.plan(picked, trip.days, picked.includes(trip.start) ? trip.start : "", state.config, trip.order);
+    const p = trip.plan = RoutePlan.plan(picked, trip.days, picked.includes(trip.start) ? trip.start : "", state.config, trip.order, { day: trip.day, twice: [...trip.twice] });
     if (!p.custom) trip.order = null;   // 도시가 바뀌면 다시 추천 순서로
-    const names = (ids) => ids.map((id) => esc(plainName(cityById(id)))).join(", ");
+    const B = RoutePlan.base, names = (ids) => ids.map((id) => esc(plainName(cityById(id)))).join(", ");
+    const nm = (id) => esc(plainName(cityById(B(id))));
+    const eun = (id) => { const t = plainName(cityById(B(id))), k = t.charCodeAt(t.length - 1) - 0xAC00; return k >= 0 && k < 11172 && k % 28 ? "은" : "는"; };
+    // 당일치기 추천: 이미 당일치기로 바꾼 곳과 그 기준 도시는 빼고
+    const dayTips = RoutePlan.dayOptions(p.order.filter((id) => !id.includes("~")), state.config).filter((o) => !trip.day[o.base]);
     const stops = p.order.map((id, i) => {
-      const c = cityById(id), mine = saved.filter((s) => s.startsWith(`${id}/`)).map((s) => esc(s.slice(id.length + 1))), leg = p.legs[i];
-      return `<li class="r-stop" data-stop="${id}"><button type="button" class="r-city" data-city="${id}"><span class="shot">${cityMedia(id)}</span><span><b>${esc(plainName(c))}</b><small>${p.stay[id]}박${mine.length ? `, 저장한 곳: ${mine.join(", ")}` : ""}</small></span></button>${p.order.length > 1 ? `<span class="r-move"><button type="button" data-route="up" data-id="${id}" aria-label="${esc(plainName(c))} 앞으로 옮기기"${i ? "" : " disabled"}>↑</button><button type="button" data-route="down" data-id="${id}" aria-label="${esc(plainName(c))} 뒤로 옮기기"${leg ? "" : " disabled"}>↓</button></span><span class="r-grip" title="끌어서 순서 바꾸기" aria-hidden="true"></span>` : ""}</li>` +
-        (leg ? `<li class="r-leg"><p>${leg.segs.map(segText).join("<br>")}</p>${leg.hours >= 5 ? `<small>이동에 반나절쯤 씁니다</small>` : ""}<a href="${gmapLeg(c, cityById(p.order[i + 1]))}" target="_blank" rel="noopener">구글 지도에서 확인</a></li>` : "");
+      const c = cityById(B(id)), cid = B(id), mine = saved.filter((s) => s.startsWith(`${cid}/`)).map((s) => esc(s.slice(cid.length + 1))), leg = p.legs[i];
+      const again = p.order.slice(0, i).some((x) => B(x) === cid), days = again ? [] : p.dayTrips.filter((t) => t.base === cid);
+      const ends = i === 0 || i === p.order.length - 1;
+      const inner = `${days.map((t) => `<p>당일치기: <b>${nm(t.id)}</b> (${t.leg ? t.leg.segs.map((x) => esc(x.mode)).join("·") + " " + hoursText(t.leg.hours) + ", 왕복" : "왕복"}) <button type="button" class="link" data-route="unday" data-id="${t.id}">하룻밤 묵기로 바꾸기</button></p>`).join("")}${again
+        ? `<button type="button" class="link" data-route="untwice" data-id="${cid}">다시 들르기 빼기</button>`
+        : !trip.twice.has(cid) && ends && p.order.length > 1 ? `<button type="button" class="link" data-route="twice" data-id="${cid}">${nm(id)}에 한 번 더 들르기</button>` : ""}`;
+      const sub = inner ? `<li class="r-leg r-sub">${inner}</li>` : "";
+      return `<li class="r-stop" data-stop="${id}"><button type="button" class="r-city" data-city="${cid}"><span class="shot">${cityMedia(cid)}</span><span><b>${esc(plainName(c))}${again ? " (다시)" : ""}</b><small>${p.stay[id]}박${days.length ? `, 당일치기 ${days.length}번 포함` : ""}${mine.length && !again ? `, 저장한 곳: ${mine.join(", ")}` : ""}</small></span></button>${p.order.length > 1 ? `<span class="r-move"><button type="button" data-route="up" data-id="${id}" aria-label="${esc(plainName(c))} 앞으로 옮기기"${i ? "" : " disabled"}>↑</button><button type="button" data-route="down" data-id="${id}" aria-label="${esc(plainName(c))} 뒤로 옮기기"${leg ? "" : " disabled"}>↓</button></span><span class="r-grip" title="끌어서 순서 바꾸기" aria-hidden="true"></span>` : ""}</li>` +
+        sub + (leg ? `<li class="r-leg"><p>${leg.segs.map(segText).join("<br>")}</p>${leg.hours >= 5 ? `<small>이동에 반나절쯤 씁니다</small>` : ""}<a href="${gmapLeg(c, cityById(B(p.order[i + 1])))}" target="_blank" rel="noopener">구글 지도에서 확인</a></li>` : "");
     }).join("");
-    const fresh = p.order.filter((id) => !saved.includes(id));
-    const last = p.order[p.order.length - 1], far = p.order.length > 1;
-    return `<div class="r-head"><span class="r-verdict" data-v="${p.verdict}">${VERDICT[p.verdict]}</span><p>${p.order.length}곳, ${trip.days - 1}박 ${trip.days}일${far ? `, 도시 사이 이동 모두 ${hoursText(p.hours)}` : ""}</p></div>
+    const fresh = [...new Set([...p.order.map(B), ...p.dayTrips.map((t) => t.id)])].filter((id) => !saved.includes(id));
+    const last = B(p.order[p.order.length - 1]), first = B(p.order[0]), far = p.order.length > 1;
+    const count = new Set(p.order.map(B)).size + p.dayTrips.length;
+    return `<div class="r-head"><span class="r-verdict" data-v="${p.verdict}">${VERDICT[p.verdict]}</span><p>${count}곳, ${trip.days - 1}박 ${trip.days}일${far ? `, 도시 사이 이동 모두 ${hoursText(p.hours)}` : ""}</p></div>
       ${p.dropped.length ? `<p class="r-drop"><b>${names(p.dropped)}</b> 없이 짰습니다. 모두 가려면 ${p.allDays}일 이상을 추천합니다.</p>` : p.verdict === "무리" ? `<p class="r-drop">${p.allDays}일 이상을 추천합니다.</p>` : ""}
+      ${dayTips.map((o) => `<p class="r-drop"><b>${nm(o.id)}</b>${eun(o.id)} ${nm(o.base)}에서 땅으로 ${hoursText(o.hours)}이라 당일치기로 다녀올 수 있어요. <button type="button" class="link" data-route="day" data-id="${o.id}" data-base="${o.base}">당일치기로 바꾸기</button></p>`).join("")}
       ${p.custom ? `<p class="r-drop">직접 바꾼 순서입니다. ${gap(p.extra)} <button type="button" class="link" data-route="reset">추천 순서로 되돌리기</button></p>` : far ? `<p class="note small r-tipline">오른쪽 손잡이를 끌거나 화살표를 눌러 순서를 바꿀 수 있습니다.</p>` : ""}
       <ol class="r-list">${stops}</ol>
-      ${far ? `<p class="note">${esc(plainName(cityById(p.order[0])))} 도착, ${esc(plainName(cityById(last)))} 출발인 다구간 항공권을 알아보면 되돌아가지 않아도 됩니다.</p>
+      <p class="note r-korea"><b>한국에서 오가기</b> 들어가기: ${esc(plainName(cityById(first)))} (${krText(p.korea.in, first)})${far ? `, 나오기: ${esc(plainName(cityById(last)))} (${krText(p.korea.out, last)})` : ""}</p>
+      ${far ? `<p class="note">${(() => { const i = p.korea.in.direct ? p.korea.in.via : first, o = p.korea.out.direct ? p.korea.out.via : last; return i === o ? `${esc(plainName(cityById(i)))}에서 들어가고 나오니 왕복 항공권으로 충분합니다.` : `${esc(plainName(cityById(i)))} 도착, ${esc(plainName(cityById(o)))} 출발인 다구간 항공권을 알아보면 되돌아가지 않아도 됩니다.`; })()}</p>
       <div class="acct-row"><button type="button" class="btn" data-route="map">지도에서 보기</button>${fresh.length ? `<button type="button" class="btn primary" data-route="save">이 루트의 도시 저장하기</button>` : ""}</div>
       ${fresh.length ? `<p class="note small">루트가 마음에 들면 <b>${names(fresh)}</b>도 '저장한 곳'에 넣어 둘 수 있습니다.</p>` : ""}` : ""}
       <p class="note small" id="route-note" role="status">${esc(trip.note)}</p>
-      <p class="note small">이동 시간은 대략적인 값입니다. 비행기는 거리로 어림한 것이라 직항이 없거나 계절에만 다닐 수 있으니, 예약하기 전에 꼭 확인해 주세요. 한국에서 오가는 날은 빼고 계산했습니다.</p>`;
+      <p class="note small">이동 시간은 대략적인 값입니다. 비행기는 거리로 어림한 것이라 직항이 없거나 계절에만 다닐 수 있으니, 예약하기 전에 꼭 확인해 주세요. 추천 순서는 인천 직항이 있는 도시(정기편 기준, 대략)에서 들어가고 나오기 쉽도록 정했고, 한국에서 오가는 날은 날수에서 뺐습니다.</p>`;
   }
   function renderRoute() {
     const box = $("#route"), { ids, extra, added, picked } = tripCities();
@@ -194,6 +214,13 @@
       moveCity(id, to);
       const x = $(`#route [data-route="${what}"][data-id="${id}"]:not(:disabled)`) || $(`#route .r-move [data-id="${id}"]:not(:disabled)`);
       if (x) x.focus({ preventScroll: true });
+    } else if (what === "day" || what === "unday" || what === "twice" || what === "untwice") {
+      const id = b.dataset.id;
+      if (what === "day") trip.day[id] = b.dataset.base; else if (what === "unday") delete trip.day[id];
+      else if (what === "twice") trip.twice.add(id); else trip.twice.delete(id);
+      trip.order = null;
+      (window.track || (() => {}))(`route/${what}`, "루트 당일치기·다시 들르기");
+      renderRoute();
     } else if (what === "reset") {
       trip.order = null;
       renderRoute();
@@ -209,7 +236,7 @@
       $("#route .r-plus").focus({ preventScroll: true });
     } else if (what === "save") {
       (window.track || (() => {}))("route/save-cities", "루트 도시 저장");
-      const fresh = trip.plan ? trip.plan.order.filter((id) => !saved.includes(id)) : [];
+      const fresh = trip.plan ? [...new Set([...trip.plan.order.map(RoutePlan.base), ...trip.plan.dayTrips.map((t) => t.id)])].filter((id) => !saved.includes(id)) : [];
       for (const id of fresh) {
         trip.off.delete(id);
         toggleSave(id);
@@ -296,7 +323,7 @@
     $("#map").scrollIntoView({ block: "start" });
     if (!map) return;
     setBase("");
-    const cs = trip.plan.order.map(cityById), at = (c) => [c.lat, c.lon], g = L.featureGroup();
+    const cs = trip.plan.order.map((id) => cityById(RoutePlan.base(id))), at = (c) => [c.lat, c.lon], g = L.featureGroup();
     trip.plan.legs.forEach((leg, i) => L.polyline([at(cs[i]), at(cs[i + 1])], { color: "#B5793A", weight: 3, dashArray: leg.segs.some((s) => s.mode === "비행기") ? "3 8" : null }).addTo(g));
     cs.forEach((c, i) => L.tooltip({ permanent: true, direction: "right", offset: [8, -18], className: "r-tip" }).setLatLng(at(c)).setContent(`${i + 1}. ${esc(plainName(c))}`).addTo(g));
     trip.line = g.addTo(map);

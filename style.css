@@ -88,6 +88,9 @@ select, .line-form input { min-height: 46px; border: 1px solid #C3CAC0; border-r
 .r-leg { margin-left: 31px; border-left: 2px dashed #C3CAC0; padding: 6px 0 6px 46px; font-size: 14px; line-height: 1.55; }
 .r-leg p span, .r-leg small { color: var(--muted); display: block; font-size: 13px; }
 .r-leg a { display: inline-flex; align-items: center; min-height: 36px; font-weight: 600; text-underline-offset: 4px; }
+.r-sub { padding-top: 0; padding-bottom: 2px; }
+.r-sub p { margin: 0 0 2px; }
+.r-sub .link { font-size: 13px; }
 #route .r-list + .note { margin-bottom: 12px; }
 #route-legend { margin-top: 4px; font-size: 14px; }
 #route-legend .link { margin-left: 8px; }
