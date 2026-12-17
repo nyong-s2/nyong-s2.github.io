@@ -6,7 +6,8 @@
       "name_en": "London",
       "country": "영국",
       "lat": 51.5074,
-      "lon": -0.1278
+      "lon": -0.1278,
+      "aliases": []
     },
     {
       "id": "oxford",
@@ -14,7 +15,8 @@
       "name_en": "Oxford",
       "country": "영국",
       "lat": 51.752,
-      "lon": -1.2577
+      "lon": -1.2577,
+      "aliases": []
     },
     {
       "id": "bath",
@@ -22,7 +24,10 @@
       "name_en": "Bath",
       "country": "영국",
       "lat": 51.3811,
-      "lon": -2.359
+      "lon": -2.359,
+      "aliases": [
+        "영국 바스"
+      ]
     },
     {
       "id": "liverpool",
@@ -30,7 +35,8 @@
       "name_en": "Liverpool",
       "country": "영국",
       "lat": 53.4084,
-      "lon": -2.9916
+      "lon": -2.9916,
+      "aliases": []
     },
     {
       "id": "edinburgh",
@@ -38,7 +44,10 @@
       "name_en": "Edinburgh",
       "country": "영국",
       "lat": 55.9533,
-      "lon": -3.1883
+      "lon": -3.1883,
+      "aliases": [
+        "에딘버러"
+      ]
     },
     {
       "id": "manchester",
@@ -46,7 +55,8 @@
       "name_en": "Manchester",
       "country": "영국",
       "lat": 53.4808,
-      "lon": -2.2426
+      "lon": -2.2426,
+      "aliases": []
     },
     {
       "id": "cotswolds",
@@ -54,7 +64,8 @@
       "name_en": "Cotswolds",
       "country": "영국",
       "lat": 51.833,
-      "lon": -1.8433
+      "lon": -1.8433,
+      "aliases": []
     },
     {
       "id": "dublin",
@@ -62,7 +73,8 @@
       "name_en": "Dublin",
       "country": "아일랜드",
       "lat": 53.3498,
-      "lon": -6.2603
+      "lon": -6.2603,
+      "aliases": []
     },
     {
       "id": "paris",
@@ -70,7 +82,8 @@
       "name_en": "Paris",
       "country": "프랑스",
       "lat": 48.8566,
-      "lon": 2.3522
+      "lon": 2.3522,
+      "aliases": []
     },
     {
       "id": "lyon",
@@ -78,7 +91,8 @@
       "name_en": "Lyon",
       "country": "프랑스",
       "lat": 45.764,
-      "lon": 4.8357
+      "lon": 4.8357,
+      "aliases": []
     },
     {
       "id": "strasbourg",
@@ -86,7 +100,10 @@
       "name_en": "Strasbourg",
       "country": "프랑스",
       "lat": 48.5734,
-      "lon": 7.7521
+      "lon": 7.7521,
+      "aliases": [
+        "스트라스부르그"
+      ]
     },
     {
       "id": "nice",
@@ -94,7 +111,8 @@
       "name_en": "Nice",
       "country": "프랑스",
       "lat": 43.7102,
-      "lon": 7.262
+      "lon": 7.262,
+      "aliases": []
     },
     {
       "id": "marseille",
@@ -102,7 +120,10 @@
       "name_en": "Marseille",
       "country": "프랑스",
       "lat": 43.2965,
-      "lon": 5.3698
+      "lon": 5.3698,
+      "aliases": [
+        "마르세이유"
+      ]
     },
     {
       "id": "bordeaux",
@@ -110,7 +131,8 @@
       "name_en": "Bordeaux",
       "country": "프랑스",
       "lat": 44.8378,
-      "lon": -0.5792
+      "lon": -0.5792,
+      "aliases": []
     },
     {
       "id": "mont_saint_michel",
@@ -118,7 +140,10 @@
       "name_en": "Mont-Saint-Michel",
       "country": "프랑스",
       "lat": 48.6361,
-      "lon": -1.5115
+      "lon": -1.5115,
+      "aliases": [
+        "몽생미쉘"
+      ]
     },
     {
       "id": "annecy",
@@ -126,7 +151,8 @@
       "name_en": "Annecy",
       "country": "프랑스",
       "lat": 45.8992,
-      "lon": 6.1294
+      "lon": 6.1294,
+      "aliases": []
     },
     {
       "id": "colmar",
@@ -134,7 +160,8 @@
       "name_en": "Colmar",
       "country": "프랑스",
       "lat": 48.0794,
-      "lon": 7.3585
+      "lon": 7.3585,
+      "aliases": []
     },
     {
       "id": "avignon",
@@ -142,7 +169,8 @@
       "name_en": "Avignon",
       "country": "프랑스",
       "lat": 43.9493,
-      "lon": 4.8055
+      "lon": 4.8055,
+      "aliases": []
     },
     {
       "id": "monaco",
@@ -150,7 +178,8 @@
       "name_en": "Monaco",
       "country": "모나코",
       "lat": 43.7384,
-      "lon": 7.4246
+      "lon": 7.4246,
+      "aliases": []
     },
     {
       "id": "brussels",
@@ -158,7 +187,8 @@
       "name_en": "Brussels",
       "country": "벨기에",
       "lat": 50.8503,
-      "lon": 4.3517
+      "lon": 4.3517,
+      "aliases": []
     },
     {
       "id": "bruges",
@@ -166,7 +196,10 @@
       "name_en": "Bruges",
       "country": "벨기에",
       "lat": 51.2093,
-      "lon": 3.2247
+      "lon": 3.2247,
+      "aliases": [
+        "브루게"
+      ]
     },
     {
       "id": "ghent",
@@ -174,7 +207,10 @@
       "name_en": "Ghent",
       "country": "벨기에",
       "lat": 51.0543,
-      "lon": 3.7174
+      "lon": 3.7174,
+      "aliases": [
+        "헨트"
+      ]
     },
     {
       "id": "luxembourg",
@@ -182,7 +218,8 @@
       "name_en": "Luxembourg",
       "country": "룩셈부르크",
       "lat": 49.6116,
-      "lon": 6.1319
+      "lon": 6.1319,
+      "aliases": []
     },
     {
       "id": "amsterdam",
@@ -190,7 +227,8 @@
       "name_en": "Amsterdam",
       "country": "네덜란드",
       "lat": 52.3676,
-      "lon": 4.9041
+      "lon": 4.9041,
+      "aliases": []
     },
     {
       "id": "berlin",
@@ -198,7 +236,8 @@
       "name_en": "Berlin",
       "country": "독일",
       "lat": 52.52,
-      "lon": 13.405
+      "lon": 13.405,
+      "aliases": []
     },
     {
       "id": "munich",
@@ -206,7 +245,8 @@
       "name_en": "Munich",
       "country": "독일",
       "lat": 48.1351,
-      "lon": 11.582
+      "lon": 11.582,
+      "aliases": []
     },
     {
       "id": "heidelberg",
@@ -214,7 +254,8 @@
       "name_en": "Heidelberg",
       "country": "독일",
       "lat": 49.3988,
-      "lon": 8.6724
+      "lon": 8.6724,
+      "aliases": []
     },
     {
       "id": "frankfurt",
@@ -222,7 +263,8 @@
       "name_en": "Frankfurt",
       "country": "독일",
       "lat": 50.1109,
-      "lon": 8.6821
+      "lon": 8.6821,
+      "aliases": []
     },
     {
       "id": "hamburg",
@@ -230,7 +272,8 @@
       "name_en": "Hamburg",
       "country": "독일",
       "lat": 53.5511,
-      "lon": 9.9937
+      "lon": 9.9937,
+      "aliases": []
     },
     {
       "id": "dresden",
@@ -238,7 +281,8 @@
       "name_en": "Dresden",
       "country": "독일",
       "lat": 51.0504,
-      "lon": 13.7373
+      "lon": 13.7373,
+      "aliases": []
     },
     {
       "id": "cologne",
@@ -246,7 +290,8 @@
       "name_en": "Cologne",
       "country": "독일",
       "lat": 50.9375,
-      "lon": 6.9603
+      "lon": 6.9603,
+      "aliases": []
     },
     {
       "id": "fussen",
@@ -254,7 +299,10 @@
       "name_en": "Füssen",
       "country": "독일",
       "lat": 47.5699,
-      "lon": 10.7006
+      "lon": 10.7006,
+      "aliases": [
+        "노이슈반슈타인"
+      ]
     },
     {
       "id": "rothenburg",
@@ -262,7 +310,8 @@
       "name_en": "Rothenburg ob der Tauber",
       "country": "독일",
       "lat": 49.3772,
-      "lon": 10.1867
+      "lon": 10.1867,
+      "aliases": []
     },
     {
       "id": "nuremberg",
@@ -270,7 +319,8 @@
       "name_en": "Nuremberg",
       "country": "독일",
       "lat": 49.4521,
-      "lon": 11.0767
+      "lon": 11.0767,
+      "aliases": []
     },
     {
       "id": "zurich",
@@ -278,7 +328,8 @@
       "name_en": "Zurich",
       "country": "스위스",
       "lat": 47.3769,
-      "lon": 8.5417
+      "lon": 8.5417,
+      "aliases": []
     },
     {
       "id": "lucerne",
@@ -286,7 +337,8 @@
       "name_en": "Lucerne",
       "country": "스위스",
       "lat": 47.0502,
-      "lon": 8.3093
+      "lon": 8.3093,
+      "aliases": []
     },
     {
       "id": "interlaken",
@@ -294,7 +346,8 @@
       "name_en": "Interlaken",
       "country": "스위스",
       "lat": 46.6863,
-      "lon": 7.8632
+      "lon": 7.8632,
+      "aliases": []
     },
     {
       "id": "zermatt",
@@ -302,7 +355,8 @@
       "name_en": "Zermatt",
       "country": "스위스",
       "lat": 46.0207,
-      "lon": 7.7491
+      "lon": 7.7491,
+      "aliases": []
     },
     {
       "id": "geneva",
@@ -310,7 +364,8 @@
       "name_en": "Geneva",
       "country": "스위스",
       "lat": 46.2044,
-      "lon": 6.1432
+      "lon": 6.1432,
+      "aliases": []
     },
     {
       "id": "bern",
@@ -318,7 +373,10 @@
       "name_en": "Bern",
       "country": "스위스",
       "lat": 46.948,
-      "lon": 7.4474
+      "lon": 7.4474,
+      "aliases": [
+        "스위스 베른"
+      ]
     },
     {
       "id": "lausanne",
@@ -326,7 +384,8 @@
       "name_en": "Lausanne",
       "country": "스위스",
       "lat": 46.5197,
-      "lon": 6.6323
+      "lon": 6.6323,
+      "aliases": []
     },
     {
       "id": "grindelwald",
@@ -334,7 +393,8 @@
       "name_en": "Grindelwald",
       "country": "스위스",
       "lat": 46.6242,
-      "lon": 8.0414
+      "lon": 8.0414,
+      "aliases": []
     },
     {
       "id": "vienna",
@@ -342,7 +402,10 @@
       "name_en": "Vienna",
       "country": "오스트리아",
       "lat": 48.2082,
-      "lon": 16.3738
+      "lon": 16.3738,
+      "aliases": [
+        "비엔나"
+      ]
     },
     {
       "id": "salzburg",
@@ -350,7 +413,8 @@
       "name_en": "Salzburg",
       "country": "오스트리아",
       "lat": 47.8095,
-      "lon": 13.055
+      "lon": 13.055,
+      "aliases": []
     },
     {
       "id": "hallstatt",
@@ -358,7 +422,8 @@
       "name_en": "Hallstatt",
       "country": "오스트리아",
       "lat": 47.5622,
-      "lon": 13.6493
+      "lon": 13.6493,
+      "aliases": []
     },
     {
       "id": "innsbruck",
@@ -366,7 +431,8 @@
       "name_en": "Innsbruck",
       "country": "오스트리아",
       "lat": 47.2692,
-      "lon": 11.4041
+      "lon": 11.4041,
+      "aliases": []
     },
     {
       "id": "rome",
@@ -374,7 +440,8 @@
       "name_en": "Rome",
       "country": "이탈리아",
       "lat": 41.9028,
-      "lon": 12.4964
+      "lon": 12.4964,
+      "aliases": []
     },
     {
       "id": "florence",
@@ -382,7 +449,8 @@
       "name_en": "Florence",
       "country": "이탈리아",
       "lat": 43.7696,
-      "lon": 11.2558
+      "lon": 11.2558,
+      "aliases": []
     },
     {
       "id": "venice",
@@ -390,7 +458,10 @@
       "name_en": "Venice",
       "country": "이탈리아",
       "lat": 45.4408,
-      "lon": 12.3155
+      "lon": 12.3155,
+      "aliases": [
+        "베니스"
+      ]
     },
     {
       "id": "milan",
@@ -398,7 +469,8 @@
       "name_en": "Milan",
       "country": "이탈리아",
       "lat": 45.4642,
-      "lon": 9.19
+      "lon": 9.19,
+      "aliases": []
     },
     {
       "id": "cinque_terre",
@@ -406,7 +478,8 @@
       "name_en": "Cinque Terre",
       "country": "이탈리아",
       "lat": 44.128,
-      "lon": 9.718
+      "lon": 9.718,
+      "aliases": []
     },
     {
       "id": "naples",
@@ -414,7 +487,8 @@
       "name_en": "Naples",
       "country": "이탈리아",
       "lat": 40.8518,
-      "lon": 14.2681
+      "lon": 14.2681,
+      "aliases": []
     },
     {
       "id": "verona",
@@ -422,7 +496,8 @@
       "name_en": "Verona",
       "country": "이탈리아",
       "lat": 45.4384,
-      "lon": 10.9916
+      "lon": 10.9916,
+      "aliases": []
     },
     {
       "id": "bologna",
@@ -430,7 +505,8 @@
       "name_en": "Bologna",
       "country": "이탈리아",
       "lat": 44.4949,
-      "lon": 11.3426
+      "lon": 11.3426,
+      "aliases": []
     },
     {
       "id": "sicily",
@@ -438,7 +514,11 @@
       "name_en": "Sicily (Palermo)",
       "country": "이탈리아",
       "lat": 38.1157,
-      "lon": 13.3615
+      "lon": 13.3615,
+      "aliases": [
+        "시칠리아",
+        "팔레르모"
+      ]
     },
     {
       "id": "dolomites",
@@ -446,7 +526,8 @@
       "name_en": "Dolomites",
       "country": "이탈리아",
       "lat": 46.5747,
-      "lon": 11.6722
+      "lon": 11.6722,
+      "aliases": []
     },
     {
       "id": "amalfi",
@@ -454,7 +535,11 @@
       "name_en": "Amalfi Coast",
       "country": "이탈리아",
       "lat": 40.628,
-      "lon": 14.485
+      "lon": 14.485,
+      "aliases": [
+        "아말피",
+        "포지타노"
+      ]
     },
     {
       "id": "siena",
@@ -462,7 +547,8 @@
       "name_en": "Siena",
       "country": "이탈리아",
       "lat": 43.3188,
-      "lon": 11.3308
+      "lon": 11.3308,
+      "aliases": []
     },
     {
       "id": "lake_como",
@@ -470,7 +556,10 @@
       "name_en": "Lake Como",
       "country": "이탈리아",
       "lat": 45.987,
-      "lon": 9.2611
+      "lon": 9.2611,
+      "aliases": [
+        "코모호수"
+      ]
     },
     {
       "id": "pisa",
@@ -478,7 +567,8 @@
       "name_en": "Pisa",
       "country": "이탈리아",
       "lat": 43.7228,
-      "lon": 10.4017
+      "lon": 10.4017,
+      "aliases": []
     },
     {
       "id": "matera",
@@ -486,7 +576,8 @@
       "name_en": "Matera",
       "country": "이탈리아",
       "lat": 40.6664,
-      "lon": 16.6043
+      "lon": 16.6043,
+      "aliases": []
     },
     {
       "id": "alberobello",
@@ -494,7 +585,8 @@
       "name_en": "Alberobello",
       "country": "이탈리아",
       "lat": 40.784,
-      "lon": 17.24
+      "lon": 17.24,
+      "aliases": []
     },
     {
       "id": "malta",
@@ -502,7 +594,10 @@
       "name_en": "Malta (Valletta)",
       "country": "몰타",
       "lat": 35.8989,
-      "lon": 14.5146
+      "lon": 14.5146,
+      "aliases": [
+        "몰타"
+      ]
     },
     {
       "id": "barcelona",
@@ -510,7 +605,8 @@
       "name_en": "Barcelona",
       "country": "스페인",
       "lat": 41.3874,
-      "lon": 2.1686
+      "lon": 2.1686,
+      "aliases": []
     },
     {
       "id": "madrid",
@@ -518,7 +614,8 @@
       "name_en": "Madrid",
       "country": "스페인",
       "lat": 40.4168,
-      "lon": -3.7038
+      "lon": -3.7038,
+      "aliases": []
     },
     {
       "id": "seville",
@@ -526,7 +623,8 @@
       "name_en": "Seville",
       "country": "스페인",
       "lat": 37.3891,
-      "lon": -5.9845
+      "lon": -5.9845,
+      "aliases": []
     },
     {
       "id": "granada",
@@ -534,7 +632,8 @@
       "name_en": "Granada",
       "country": "스페인",
       "lat": 37.1773,
-      "lon": -3.5986
+      "lon": -3.5986,
+      "aliases": []
     },
     {
       "id": "malaga",
@@ -542,7 +641,8 @@
       "name_en": "Málaga",
       "country": "스페인",
       "lat": 36.7213,
-      "lon": -4.4214
+      "lon": -4.4214,
+      "aliases": []
     },
     {
       "id": "valencia",
@@ -550,7 +650,8 @@
       "name_en": "Valencia",
       "country": "스페인",
       "lat": 39.4699,
-      "lon": -0.3763
+      "lon": -0.3763,
+      "aliases": []
     },
     {
       "id": "toledo",
@@ -558,7 +659,8 @@
       "name_en": "Toledo",
       "country": "스페인",
       "lat": 39.8628,
-      "lon": -4.0273
+      "lon": -4.0273,
+      "aliases": []
     },
     {
       "id": "cordoba",
@@ -566,7 +668,8 @@
       "name_en": "Córdoba",
       "country": "스페인",
       "lat": 37.8882,
-      "lon": -4.7794
+      "lon": -4.7794,
+      "aliases": []
     },
     {
       "id": "san_sebastian",
@@ -574,7 +677,8 @@
       "name_en": "San Sebastián",
       "country": "스페인",
       "lat": 43.3183,
-      "lon": -1.9812
+      "lon": -1.9812,
+      "aliases": []
     },
     {
       "id": "mallorca",
@@ -582,7 +686,8 @@
       "name_en": "Mallorca",
       "country": "스페인",
       "lat": 39.5696,
-      "lon": 2.6502
+      "lon": 2.6502,
+      "aliases": []
     },
     {
       "id": "ronda",
@@ -590,7 +695,8 @@
       "name_en": "Ronda",
       "country": "스페인",
       "lat": 36.7462,
-      "lon": -5.1612
+      "lon": -5.1612,
+      "aliases": []
     },
     {
       "id": "bilbao",
@@ -598,7 +704,8 @@
       "name_en": "Bilbao",
       "country": "스페인",
       "lat": 43.263,
-      "lon": -2.935
+      "lon": -2.935,
+      "aliases": []
     },
     {
       "id": "ibiza",
@@ -606,7 +713,8 @@
       "name_en": "Ibiza",
       "country": "스페인",
       "lat": 38.9067,
-      "lon": 1.4206
+      "lon": 1.4206,
+      "aliases": []
     },
     {
       "id": "lisbon",
@@ -614,7 +722,8 @@
       "name_en": "Lisbon",
       "country": "포르투갈",
       "lat": 38.7223,
-      "lon": -9.1393
+      "lon": -9.1393,
+      "aliases": []
     },
     {
       "id": "porto",
@@ -622,7 +731,8 @@
       "name_en": "Porto",
       "country": "포르투갈",
       "lat": 41.1579,
-      "lon": -8.6291
+      "lon": -8.6291,
+      "aliases": []
     },
     {
       "id": "sintra",
@@ -630,7 +740,8 @@
       "name_en": "Sintra",
       "country": "포르투갈",
       "lat": 38.8029,
-      "lon": -9.3817
+      "lon": -9.3817,
+      "aliases": []
     },
     {
       "id": "lagos",
@@ -638,7 +749,8 @@
       "name_en": "Lagos, Portugal",
       "country": "포르투갈",
       "lat": 37.1028,
-      "lon": -8.673
+      "lon": -8.673,
+      "aliases": []
     },
     {
       "id": "prague",
@@ -646,7 +758,8 @@
       "name_en": "Prague",
       "country": "체코",
       "lat": 50.0755,
-      "lon": 14.4378
+      "lon": 14.4378,
+      "aliases": []
     },
     {
       "id": "cesky_krumlov",
@@ -654,7 +767,10 @@
       "name_en": "Český Krumlov",
       "country": "체코",
       "lat": 48.8127,
-      "lon": 14.3175
+      "lon": 14.3175,
+      "aliases": [
+        "체스키 크룸로프"
+      ]
     },
     {
       "id": "budapest",
@@ -662,7 +778,8 @@
       "name_en": "Budapest",
       "country": "헝가리",
       "lat": 47.4979,
-      "lon": 19.0402
+      "lon": 19.0402,
+      "aliases": []
     },
     {
       "id": "sofia",
@@ -670,7 +787,10 @@
       "name_en": "Sofia",
       "country": "불가리아",
       "lat": 42.6977,
-      "lon": 23.3219
+      "lon": 23.3219,
+      "aliases": [
+        "불가리아 소피아"
+      ]
     },
     {
       "id": "bucharest",
@@ -678,7 +798,8 @@
       "name_en": "Bucharest",
       "country": "루마니아",
       "lat": 44.4268,
-      "lon": 26.1025
+      "lon": 26.1025,
+      "aliases": []
     },
     {
       "id": "bratislava",
@@ -686,7 +807,8 @@
       "name_en": "Bratislava",
       "country": "슬로바키아",
       "lat": 48.1486,
-      "lon": 17.1077
+      "lon": 17.1077,
+      "aliases": []
     },
     {
       "id": "krakow",
@@ -694,7 +816,8 @@
       "name_en": "Kraków",
       "country": "폴란드",
       "lat": 50.0647,
-      "lon": 19.945
+      "lon": 19.945,
+      "aliases": []
     },
     {
       "id": "warsaw",
@@ -702,7 +825,8 @@
       "name_en": "Warsaw",
       "country": "폴란드",
       "lat": 52.2297,
-      "lon": 21.0122
+      "lon": 21.0122,
+      "aliases": []
     },
     {
       "id": "gdansk",
@@ -710,7 +834,8 @@
       "name_en": "Gdańsk",
       "country": "폴란드",
       "lat": 54.352,
-      "lon": 18.6466
+      "lon": 18.6466,
+      "aliases": []
     },
     {
       "id": "ljubljana",
@@ -718,7 +843,8 @@
       "name_en": "Ljubljana",
       "country": "슬로베니아",
       "lat": 46.0569,
-      "lon": 14.5058
+      "lon": 14.5058,
+      "aliases": []
     },
     {
       "id": "bled",
@@ -726,7 +852,10 @@
       "name_en": "Bled",
       "country": "슬로베니아",
       "lat": 46.3683,
-      "lon": 14.1146
+      "lon": 14.1146,
+      "aliases": [
+        "블레드 호수"
+      ]
     },
     {
       "id": "zagreb",
@@ -734,7 +863,8 @@
       "name_en": "Zagreb",
       "country": "크로아티아",
       "lat": 45.815,
-      "lon": 15.9819
+      "lon": 15.9819,
+      "aliases": []
     },
     {
       "id": "split",
@@ -742,7 +872,8 @@
       "name_en": "Split",
       "country": "크로아티아",
       "lat": 43.5081,
-      "lon": 16.4402
+      "lon": 16.4402,
+      "aliases": []
     },
     {
       "id": "dubrovnik",
@@ -750,7 +881,8 @@
       "name_en": "Dubrovnik",
       "country": "크로아티아",
       "lat": 42.6507,
-      "lon": 18.0944
+      "lon": 18.0944,
+      "aliases": []
     },
     {
       "id": "plitvice",
@@ -758,7 +890,8 @@
       "name_en": "Plitvice Lakes",
       "country": "크로아티아",
       "lat": 44.8654,
-      "lon": 15.582
+      "lon": 15.582,
+      "aliases": []
     },
     {
       "id": "zadar",
@@ -766,7 +899,8 @@
       "name_en": "Zadar",
       "country": "크로아티아",
       "lat": 44.1194,
-      "lon": 15.2314
+      "lon": 15.2314,
+      "aliases": []
     },
     {
       "id": "sarajevo",
@@ -774,7 +908,8 @@
       "name_en": "Sarajevo",
       "country": "보스니아 헤르체고비나",
       "lat": 43.8563,
-      "lon": 18.4131
+      "lon": 18.4131,
+      "aliases": []
     },
     {
       "id": "mostar",
@@ -782,7 +917,8 @@
       "name_en": "Mostar",
       "country": "보스니아 헤르체고비나",
       "lat": 43.3438,
-      "lon": 17.8078
+      "lon": 17.8078,
+      "aliases": []
     },
     {
       "id": "belgrade",
@@ -790,7 +926,8 @@
       "name_en": "Belgrade",
       "country": "세르비아",
       "lat": 44.7866,
-      "lon": 20.4489
+      "lon": 20.4489,
+      "aliases": []
     },
     {
       "id": "kotor",
@@ -798,7 +935,8 @@
       "name_en": "Kotor",
       "country": "몬테네그로",
       "lat": 42.4247,
-      "lon": 18.7712
+      "lon": 18.7712,
+      "aliases": []
     },
     {
       "id": "athens",
@@ -806,7 +944,8 @@
       "name_en": "Athens",
       "country": "그리스",
       "lat": 37.9838,
-      "lon": 23.7275
+      "lon": 23.7275,
+      "aliases": []
     },
     {
       "id": "santorini",
@@ -814,7 +953,8 @@
       "name_en": "Santorini",
       "country": "그리스",
       "lat": 36.3932,
-      "lon": 25.4615
+      "lon": 25.4615,
+      "aliases": []
     },
     {
       "id": "mykonos",
@@ -822,7 +962,8 @@
       "name_en": "Mykonos",
       "country": "그리스",
       "lat": 37.4467,
-      "lon": 25.3289
+      "lon": 25.3289,
+      "aliases": []
     },
     {
       "id": "crete",
@@ -830,7 +971,8 @@
       "name_en": "Crete",
       "country": "그리스",
       "lat": 35.3387,
-      "lon": 25.1442
+      "lon": 25.1442,
+      "aliases": []
     },
     {
       "id": "meteora",
@@ -838,7 +980,8 @@
       "name_en": "Meteora",
       "country": "그리스",
       "lat": 39.7217,
-      "lon": 21.6306
+      "lon": 21.6306,
+      "aliases": []
     },
     {
       "id": "istanbul",
@@ -846,7 +989,8 @@
       "name_en": "Istanbul",
       "country": "튀르키예",
       "lat": 41.0082,
-      "lon": 28.9784
+      "lon": 28.9784,
+      "aliases": []
     },
     {
       "id": "cappadocia",
@@ -854,7 +998,8 @@
       "name_en": "Cappadocia",
       "country": "튀르키예",
       "lat": 38.6431,
-      "lon": 34.8289
+      "lon": 34.8289,
+      "aliases": []
     },
     {
       "id": "antalya",
@@ -862,7 +1007,8 @@
       "name_en": "Antalya",
       "country": "튀르키예",
       "lat": 36.8969,
-      "lon": 30.7133
+      "lon": 30.7133,
+      "aliases": []
     },
     {
       "id": "pamukkale",
@@ -870,7 +1016,8 @@
       "name_en": "Pamukkale",
       "country": "튀르키예",
       "lat": 37.9137,
-      "lon": 29.1187
+      "lon": 29.1187,
+      "aliases": []
     },
     {
       "id": "copenhagen",
@@ -878,7 +1025,8 @@
       "name_en": "Copenhagen",
       "country": "덴마크",
       "lat": 55.6761,
-      "lon": 12.5683
+      "lon": 12.5683,
+      "aliases": []
     },
     {
       "id": "stockholm",
@@ -886,7 +1034,8 @@
       "name_en": "Stockholm",
       "country": "스웨덴",
       "lat": 59.3293,
-      "lon": 18.0686
+      "lon": 18.0686,
+      "aliases": []
     },
     {
       "id": "oslo",
@@ -894,7 +1043,8 @@
       "name_en": "Oslo",
       "country": "노르웨이",
       "lat": 59.9139,
-      "lon": 10.7522
+      "lon": 10.7522,
+      "aliases": []
     },
     {
       "id": "bergen",
@@ -902,7 +1052,8 @@
       "name_en": "Bergen",
       "country": "노르웨이",
       "lat": 60.3913,
-      "lon": 5.3221
+      "lon": 5.3221,
+      "aliases": []
     },
     {
       "id": "tromso",
@@ -910,7 +1061,10 @@
       "name_en": "Tromsø",
       "country": "노르웨이",
       "lat": 69.6492,
-      "lon": 18.9553
+      "lon": 18.9553,
+      "aliases": [
+        "트롬소"
+      ]
     },
     {
       "id": "helsinki",
@@ -918,7 +1072,8 @@
       "name_en": "Helsinki",
       "country": "핀란드",
       "lat": 60.1699,
-      "lon": 24.9384
+      "lon": 24.9384,
+      "aliases": []
     },
     {
       "id": "rovaniemi",
@@ -926,7 +1081,8 @@
       "name_en": "Rovaniemi",
       "country": "핀란드",
       "lat": 66.5039,
-      "lon": 25.7294
+      "lon": 25.7294,
+      "aliases": []
     },
     {
       "id": "tallinn",
@@ -934,7 +1090,8 @@
       "name_en": "Tallinn",
       "country": "에스토니아",
       "lat": 59.437,
-      "lon": 24.7536
+      "lon": 24.7536,
+      "aliases": []
     },
     {
       "id": "riga",
@@ -942,7 +1099,8 @@
       "name_en": "Riga",
       "country": "라트비아",
       "lat": 56.9496,
-      "lon": 24.1052
+      "lon": 24.1052,
+      "aliases": []
     },
     {
       "id": "vilnius",
@@ -950,7 +1108,8 @@
       "name_en": "Vilnius",
       "country": "리투아니아",
       "lat": 54.6872,
-      "lon": 25.2797
+      "lon": 25.2797,
+      "aliases": []
     },
     {
       "id": "iceland",
@@ -958,7 +1117,10 @@
       "name_en": "Iceland",
       "country": "아이슬란드",
       "lat": 64.1466,
-      "lon": -21.9426
+      "lon": -21.9426,
+      "aliases": [
+        "레이캬비크"
+      ]
     }
   ],
   "travel_times": [

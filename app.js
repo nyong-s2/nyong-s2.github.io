@@ -903,10 +903,13 @@
   function findCity(text, partial) {
     const t = squash(text);
     if (!t) return null;
-    const names = (c) => [c.name_ko, plainName(c), c.name_en].map(squash);
+    const names = (c) => [c.name_ko, plainName(c), c.name_en, ...(c.aliases || [])].map(squash);
     return state.config.cities.find((c) => names(c).includes(t))
       || (partial && t.length > 1 && state.config.cities.find((c) => names(c).some((n) => n.includes(t)))) || null;
   }
+  // 검색어에서 여행 관련 군말을 뺀 핵심어: "스페인 관광" → "스페인", "로마 여행 코스 추천" → "로마"
+  const FILLER = /(자유여행|신혼여행|배낭여행|유럽여행|해외여행|여행지|여행|관광지|관광|가볼만한곳|가볼곳|갈만한곳|볼거리|명소|투어|추천|코스|일정|근교|도시|나라|지역|어디|정보|후기|꿀팁|브이로그|vlog|패키지|유럽|해외|가고싶다|가고싶어|가고싶은곳|좋은곳|곳)/g;
+  const cleanQuery = (text) => squash(text).replace(FILLER, "");
   // 나라 이름으로 찾기
   const COUNTRY_ALIASES = {
     "영국": "uk england britain greatbritain unitedkingdom 잉글랜드 스코틀랜드 유케이", "아일랜드": "ireland", "프랑스": "france 불란서", "벨기에": "belgium",
@@ -964,17 +967,28 @@
     if (!text) return;
     $("#hero-msg").textContent = "";
     $("#country").hidden = true;
-    const exact = findCity(text, false), land = findCountry(text);
-    if (exact) location.hash = `city=${exact.id}`;
-    else if (land) showCountry(land);
-    else if (findTrips(text, false).length) showTrips(findTrips(text, false), text);
-    else if (matchTags(text).length) pickTaste(text);
-    else {
-      const c = findCity(text, true);
-      if (c) location.hash = `city=${c.id}`;
-      else if (findTrips(text, true).length) showTrips(findTrips(text, true), text);
-      else { if (window.trackText) window.trackText("search-miss", text); $("#hero-msg").textContent = "찾지 못했습니다. 도시나 나라 이름, 오로라나 바다 같은 활동을 적어 보세요."; }
+    // 1) 적은 그대로 2) "여행·관광·추천" 같은 말을 뺀 핵심어 3) 띄어 쓴 낱말 하나씩 순서로 찾아봄
+    const tries = [text, cleanQuery(text), ...text.split(/\s+/).map(cleanQuery)].filter((q, i, a) => q && a.indexOf(q) === i);
+    const city = tries.map((q) => findCity(q, false)).find(Boolean);   // 도시 이름이 하나라도 있으면 나라보다 먼저 ("체코 프라하" → 프라하)
+    if (city) { location.hash = `city=${city.id}`; return; }
+    for (const q of tries) {
+      const land = findCountry(q), trips = findTrips(q, false);
+      if (land) { showCountry(land); return; }
+      if (trips.length) { showTrips(trips, q); return; }
+      if (matchTags(q).length) { pickTaste(q); return; }
     }
+    for (const q of tries) {
+      const c = findCity(q, true), trips = findTrips(q, true);
+      if (c) { location.hash = `city=${c.id}`; return; }
+      if (trips.length) { showTrips(trips, q); return; }
+    }
+    // 못 찾으면: "여행", "유럽 여행"처럼 넓은 말이면 뜨는 도시를, 아니면 안내와 함께 뜨는 도시를 보여 줌
+    const broad = !cleanQuery(text);
+    if (!broad && window.trackText) window.trackText("search-miss", text);
+    const top = state.config.cities.filter((c) => state.rank[c.id] && state.rank[c.id].rank).sort((a, b) => state.rank[a.id].rank - state.rank[b.id].rank).slice(0, 12);
+    if (!top.length) { $("#hero-msg").textContent = "찾지 못했습니다. 도시나 나라 이름, 오로라나 바다 같은 활동을 적어 보세요."; return; }
+    showList(broad ? "지금 뜨는 도시" : `'${text}'에 맞는 곳은 아직 없어요`, broad ? "도시나 나라 이름, 오로라나 바다 같은 활동을 적으면 더 좁혀 볼 수 있어요" : "대신 지금 뜨는 도시를 보여 드려요. 도시나 나라 이름, 오로라나 바다 같은 활동으로 찾아보세요",
+      top.map((c) => cityCard(c, `${state.rank[c.id].rank}위`, country(c))));
   });
 
   // ---------- 누르기 ----------
