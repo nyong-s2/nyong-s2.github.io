@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T23:34:09+09:00",
+  "generated_at": "2026-12-17T20:00:42+09:00",
   "blogs_fetched_at": "2026-12-11T01:28:27+09:00",
   "months": [
     "2026-09",
@@ -32,8 +32,8 @@
       "blog": 181
     },
     "cotswolds": {
-      "youtube": 0,
-      "blog": 0
+      "youtube": 4,
+      "blog": 140
     },
     "dublin": {
       "youtube": 15,
@@ -68,16 +68,16 @@
       "blog": 130
     },
     "annecy": {
-      "youtube": 0,
-      "blog": 0
+      "youtube": 19,
+      "blog": 136
     },
     "colmar": {
-      "youtube": 0,
-      "blog": 0
+      "youtube": 14,
+      "blog": 150
     },
     "avignon": {
-      "youtube": 0,
-      "blog": 0
+      "youtube": 7,
+      "blog": 171
     },
     "monaco": {
       "youtube": 43,
@@ -92,8 +92,8 @@
       "blog": 163
     },
     "ghent": {
-      "youtube": 0,
-      "blog": 0
+      "youtube": 6,
+      "blog": 200
     },
     "luxembourg": {
       "youtube": 20,
@@ -132,16 +132,16 @@
       "blog": 146
     },
     "fussen": {
-      "youtube": 0,
-      "blog": 0
+      "youtube": 6,
+      "blog": 200
     },
     "rothenburg": {
-      "youtube": 0,
-      "blog": 0
+      "youtube": 9,
+      "blog": 140
     },
     "nuremberg": {
-      "youtube": 0,
-      "blog": 0
+      "youtube": 10,
+      "blog": 174
     },
     "zurich": {
       "youtube": 45,
@@ -168,12 +168,12 @@
       "blog": 145
     },
     "lausanne": {
-      "youtube": 0,
-      "blog": 0
+      "youtube": 3,
+      "blog": 200
     },
     "grindelwald": {
-      "youtube": 0,
-      "blog": 0
+      "youtube": 51,
+      "blog": 130
     },
     "vienna": {
       "youtube": 224,
@@ -240,20 +240,20 @@
       "blog": 139
     },
     "lake_como": {
-      "youtube": 0,
-      "blog": 0
+      "youtube": 15,
+      "blog": 147
     },
     "pisa": {
-      "youtube": 0,
-      "blog": 0
+      "youtube": 12,
+      "blog": 136
     },
     "matera": {
-      "youtube": 0,
-      "blog": 0
+      "youtube": 9,
+      "blog": 145
     },
     "alberobello": {
       "youtube": 0,
-      "blog": 0
+      "blog": 200
     },
     "malta": {
       "youtube": 109,
@@ -308,8 +308,8 @@
       "blog": 183
     },
     "ibiza": {
-      "youtube": 0,
-      "blog": 0
+      "youtube": 13,
+      "blog": 200
     },
     "lisbon": {
       "youtube": 256,
@@ -320,12 +320,12 @@
       "blog": 130
     },
     "sintra": {
-      "youtube": 0,
-      "blog": 0
+      "youtube": 22,
+      "blog": 132
     },
     "lagos": {
       "youtube": 0,
-      "blog": 0
+      "blog": 200
     },
     "prague": {
       "youtube": 260,
@@ -388,8 +388,8 @@
       "blog": 173
     },
     "zadar": {
-      "youtube": 0,
-      "blog": 0
+      "youtube": 6,
+      "blog": 200
     },
     "sarajevo": {
       "youtube": 8,
@@ -424,8 +424,8 @@
       "blog": 133
     },
     "meteora": {
-      "youtube": 0,
-      "blog": 0
+      "youtube": 17,
+      "blog": 156
     },
     "istanbul": {
       "youtube": 226,
@@ -440,8 +440,8 @@
       "blog": 132
     },
     "pamukkale": {
-      "youtube": 0,
-      "blog": 0
+      "youtube": 40,
+      "blog": 133
     },
     "copenhagen": {
       "youtube": 131,
@@ -607,6 +607,14 @@
           "youtube": 8,
           "blog": 38
         },
+        "annecy": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "colmar": {
+          "youtube": 1,
+          "blog": 30
+        },
         "monaco": {
           "youtube": 0,
           "blog": 1
@@ -618,6 +626,10 @@
         "bruges": {
           "youtube": 1,
           "blog": 5
+        },
+        "ghent": {
+          "youtube": 0,
+          "blog": 10
         },
         "luxembourg": {
           "youtube": 1,
@@ -655,6 +667,18 @@
           "youtube": 2,
           "blog": 15
         },
+        "fussen": {
+          "youtube": 0,
+          "blog": 4
+        },
+        "rothenburg": {
+          "youtube": 1,
+          "blog": 18
+        },
+        "nuremberg": {
+          "youtube": 0,
+          "blog": 49
+        },
         "zurich": {
           "youtube": 0,
           "blog": 3
@@ -670,6 +694,14 @@
         "bern": {
           "youtube": 0,
           "blog": 1
+        },
+        "lausanne": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "grindelwald": {
+          "youtube": 1,
+          "blog": 0
         },
         "vienna": {
           "youtube": 17,
@@ -735,6 +767,18 @@
           "youtube": 0,
           "blog": 1
         },
+        "pisa": {
+          "youtube": 0,
+          "blog": 3
+        },
+        "matera": {
+          "youtube": 0,
+          "blog": 3
+        },
+        "alberobello": {
+          "youtube": 0,
+          "blog": 4
+        },
         "malta": {
           "youtube": 0,
           "blog": 3
@@ -779,12 +823,20 @@
           "youtube": 1,
           "blog": 0
         },
+        "ibiza": {
+          "youtube": 0,
+          "blog": 2
+        },
         "lisbon": {
           "youtube": 10,
           "blog": 6
         },
         "porto": {
           "youtube": 5,
+          "blog": 1
+        },
+        "sintra": {
+          "youtube": 0,
           "blog": 1
         },
         "prague": {
@@ -920,6 +972,10 @@
           "youtube": 0,
           "blog": 1
         },
+        "ghent": {
+          "youtube": 0,
+          "blog": 1
+        },
         "luxembourg": {
           "youtube": 0,
           "blog": 1
@@ -936,6 +992,10 @@
           "youtube": 0,
           "blog": 1
         },
+        "fussen": {
+          "youtube": 0,
+          "blog": 1
+        },
         "lucerne": {
           "youtube": 0,
           "blog": 1
@@ -949,6 +1009,10 @@
           "blog": 3
         },
         "geneva": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "grindelwald": {
           "youtube": 0,
           "blog": 1
         },
@@ -971,6 +1035,14 @@
         "dolomites": {
           "youtube": 2,
           "blog": 3
+        },
+        "lake_como": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "matera": {
+          "youtube": 0,
+          "blog": 1
         },
         "malta": {
           "youtube": 0,
@@ -1011,6 +1083,10 @@
         "gdansk": {
           "youtube": 0,
           "blog": 2
+        },
+        "zadar": {
+          "youtube": 0,
+          "blog": 1
         },
         "sarajevo": {
           "youtube": 0,
@@ -1114,6 +1190,10 @@
           "youtube": 0,
           "blog": 2
         },
+        "cotswolds": {
+          "youtube": 0,
+          "blog": 2
+        },
         "dublin": {
           "youtube": 0,
           "blog": 2
@@ -1126,9 +1206,17 @@
           "youtube": 0,
           "blog": 3
         },
+        "annecy": {
+          "youtube": 0,
+          "blog": 2
+        },
         "luxembourg": {
           "youtube": 0,
           "blog": 2
+        },
+        "fussen": {
+          "youtube": 0,
+          "blog": 1
         },
         "lucerne": {
           "youtube": 1,
@@ -1141,6 +1229,14 @@
         "zermatt": {
           "youtube": 10,
           "blog": 13
+        },
+        "lausanne": {
+          "youtube": 1,
+          "blog": 3
+        },
+        "grindelwald": {
+          "youtube": 4,
+          "blog": 8
         },
         "salzburg": {
           "youtube": 0,
@@ -1178,6 +1274,14 @@
           "youtube": 0,
           "blog": 1
         },
+        "lake_como": {
+          "youtube": 0,
+          "blog": 3
+        },
+        "matera": {
+          "youtube": 0,
+          "blog": 9
+        },
         "malta": {
           "youtube": 1,
           "blog": 0
@@ -1193,6 +1297,14 @@
         "ronda": {
           "youtube": 0,
           "blog": 2
+        },
+        "ibiza": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "lagos": {
+          "youtube": 0,
+          "blog": 4
         },
         "prague": {
           "youtube": 0,
@@ -1226,6 +1338,10 @@
           "youtube": 0,
           "blog": 8
         },
+        "zadar": {
+          "youtube": 0,
+          "blog": 1
+        },
         "belgrade": {
           "youtube": 0,
           "blog": 1
@@ -1241,6 +1357,10 @@
         "crete": {
           "youtube": 1,
           "blog": 5
+        },
+        "meteora": {
+          "youtube": 0,
+          "blog": 1
         },
         "cappadocia": {
           "youtube": 1,
@@ -1354,9 +1474,25 @@
           "youtube": 0,
           "blog": 1
         },
+        "annecy": {
+          "youtube": 5,
+          "blog": 66
+        },
+        "colmar": {
+          "youtube": 0,
+          "blog": 3
+        },
+        "avignon": {
+          "youtube": 0,
+          "blog": 1
+        },
         "bruges": {
           "youtube": 0,
           "blog": 4
+        },
+        "ghent": {
+          "youtube": 0,
+          "blog": 2
         },
         "munich": {
           "youtube": 7,
@@ -1371,6 +1507,14 @@
           "blog": 6
         },
         "dresden": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "fussen": {
+          "youtube": 1,
+          "blog": 29
+        },
+        "rothenburg": {
           "youtube": 0,
           "blog": 1
         },
@@ -1397,6 +1541,14 @@
         "bern": {
           "youtube": 0,
           "blog": 18
+        },
+        "lausanne": {
+          "youtube": 1,
+          "blog": 37
+        },
+        "grindelwald": {
+          "youtube": 16,
+          "blog": 46
         },
         "vienna": {
           "youtube": 3,
@@ -1454,6 +1606,14 @@
           "youtube": 0,
           "blog": 1
         },
+        "lake_como": {
+          "youtube": 15,
+          "blog": 147
+        },
+        "matera": {
+          "youtube": 0,
+          "blog": 2
+        },
         "barcelona": {
           "youtube": 1,
           "blog": 0
@@ -1473,6 +1633,10 @@
         "bilbao": {
           "youtube": 0,
           "blog": 1
+        },
+        "ibiza": {
+          "youtube": 0,
+          "blog": 2
         },
         "prague": {
           "youtube": 2,
@@ -1530,6 +1694,10 @@
           "youtube": 16,
           "blog": 53
         },
+        "zadar": {
+          "youtube": 1,
+          "blog": 7
+        },
         "sarajevo": {
           "youtube": 0,
           "blog": 3
@@ -1554,12 +1722,20 @@
           "youtube": 0,
           "blog": 5
         },
+        "meteora": {
+          "youtube": 0,
+          "blog": 2
+        },
         "cappadocia": {
           "youtube": 0,
           "blog": 2
         },
         "antalya": {
           "youtube": 1,
+          "blog": 9
+        },
+        "pamukkale": {
+          "youtube": 0,
           "blog": 9
         },
         "copenhagen": {
@@ -1662,6 +1838,10 @@
           "youtube": 0,
           "blog": 1
         },
+        "cotswolds": {
+          "youtube": 0,
+          "blog": 2
+        },
         "dublin": {
           "youtube": 0,
           "blog": 2
@@ -1686,6 +1866,14 @@
           "youtube": 1,
           "blog": 19
         },
+        "annecy": {
+          "youtube": 0,
+          "blog": 3
+        },
+        "avignon": {
+          "youtube": 0,
+          "blog": 7
+        },
         "monaco": {
           "youtube": 5,
           "blog": 31
@@ -1702,6 +1890,14 @@
           "youtube": 2,
           "blog": 7
         },
+        "fussen": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "rothenburg": {
+          "youtube": 0,
+          "blog": 1
+        },
         "zurich": {
           "youtube": 0,
           "blog": 1
@@ -1717,6 +1913,10 @@
         "geneva": {
           "youtube": 0,
           "blog": 2
+        },
+        "lausanne": {
+          "youtube": 0,
+          "blog": 5
         },
         "hallstatt": {
           "youtube": 0,
@@ -1766,6 +1966,22 @@
           "youtube": 0,
           "blog": 2
         },
+        "lake_como": {
+          "youtube": 0,
+          "blog": 11
+        },
+        "pisa": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "matera": {
+          "youtube": 0,
+          "blog": 6
+        },
+        "alberobello": {
+          "youtube": 0,
+          "blog": 8
+        },
         "malta": {
           "youtube": 15,
           "blog": 47
@@ -1814,6 +2030,10 @@
           "youtube": 0,
           "blog": 5
         },
+        "ibiza": {
+          "youtube": 2,
+          "blog": 58
+        },
         "lisbon": {
           "youtube": 3,
           "blog": 3
@@ -1821,6 +2041,14 @@
         "porto": {
           "youtube": 4,
           "blog": 3
+        },
+        "sintra": {
+          "youtube": 0,
+          "blog": 9
+        },
+        "lagos": {
+          "youtube": 0,
+          "blog": 68
         },
         "prague": {
           "youtube": 0,
@@ -1874,6 +2102,10 @@
           "youtube": 2,
           "blog": 11
         },
+        "zadar": {
+          "youtube": 2,
+          "blog": 91
+        },
         "sarajevo": {
           "youtube": 0,
           "blog": 5
@@ -1906,6 +2138,10 @@
           "youtube": 2,
           "blog": 49
         },
+        "meteora": {
+          "youtube": 0,
+          "blog": 13
+        },
         "istanbul": {
           "youtube": 5,
           "blog": 8
@@ -1917,6 +2153,10 @@
         "antalya": {
           "youtube": 10,
           "blog": 59
+        },
+        "pamukkale": {
+          "youtube": 1,
+          "blog": 11
         },
         "copenhagen": {
           "youtube": 1,
@@ -1990,7 +2230,15 @@
           "youtube": 0,
           "blog": 2
         },
+        "annecy": {
+          "youtube": 1,
+          "blog": 4
+        },
         "monaco": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "fussen": {
           "youtube": 0,
           "blog": 1
         },
@@ -2009,6 +2257,14 @@
         "geneva": {
           "youtube": 0,
           "blog": 3
+        },
+        "lausanne": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "grindelwald": {
+          "youtube": 4,
+          "blog": 18
         },
         "florence": {
           "youtube": 0,
@@ -2033,6 +2289,14 @@
         "bilbao": {
           "youtube": 0,
           "blog": 1
+        },
+        "ibiza": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "lagos": {
+          "youtube": 0,
+          "blog": 2
         },
         "zagreb": {
           "youtube": 0,
@@ -2065,6 +2329,10 @@
         "antalya": {
           "youtube": 0,
           "blog": 2
+        },
+        "pamukkale": {
+          "youtube": 1,
+          "blog": 0
         },
         "copenhagen": {
           "youtube": 1,
@@ -2109,6 +2377,10 @@
         "iceland"
       ],
       "counts": {
+        "annecy": {
+          "youtube": 0,
+          "blog": 1
+        },
         "bern": {
           "youtube": 0,
           "blog": 1
@@ -2117,9 +2389,17 @@
           "youtube": 2,
           "blog": 0
         },
+        "ibiza": {
+          "youtube": 0,
+          "blog": 1
+        },
         "split": {
           "youtube": 1,
           "blog": 0
+        },
+        "zadar": {
+          "youtube": 0,
+          "blog": 1
         },
         "mostar": {
           "youtube": 0,
@@ -2165,6 +2445,10 @@
         "valencia": {
           "youtube": 0,
           "blog": 1
+        },
+        "lagos": {
+          "youtube": 0,
+          "blog": 2
         },
         "stockholm": {
           "youtube": 0,
@@ -2228,6 +2512,14 @@
           "youtube": 0,
           "blog": 1
         },
+        "annecy": {
+          "youtube": 1,
+          "blog": 11
+        },
+        "ghent": {
+          "youtube": 0,
+          "blog": 1
+        },
         "munich": {
           "youtube": 1,
           "blog": 0
@@ -2236,11 +2528,23 @@
           "youtube": 0,
           "blog": 1
         },
+        "fussen": {
+          "youtube": 0,
+          "blog": 1
+        },
         "lucerne": {
           "youtube": 0,
           "blog": 2
         },
         "zermatt": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "lausanne": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "grindelwald": {
           "youtube": 0,
           "blog": 1
         },
@@ -2264,7 +2568,15 @@
           "youtube": 0,
           "blog": 1
         },
+        "lake_como": {
+          "youtube": 0,
+          "blog": 1
+        },
         "valencia": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "ibiza": {
           "youtube": 0,
           "blog": 1
         },
@@ -2304,9 +2616,17 @@
           "youtube": 0,
           "blog": 1
         },
+        "meteora": {
+          "youtube": 0,
+          "blog": 1
+        },
         "antalya": {
           "youtube": 0,
           "blog": 3
+        },
+        "pamukkale": {
+          "youtube": 5,
+          "blog": 39
         },
         "copenhagen": {
           "youtube": 1,
@@ -2405,6 +2725,10 @@
           "youtube": 0,
           "blog": 1
         },
+        "avignon": {
+          "youtube": 0,
+          "blog": 1
+        },
         "monaco": {
           "youtube": 1,
           "blog": 0
@@ -2437,11 +2761,19 @@
           "youtube": 0,
           "blog": 1
         },
+        "fussen": {
+          "youtube": 0,
+          "blog": 2
+        },
         "zurich": {
           "youtube": 0,
           "blog": 1
         },
         "zermatt": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "lausanne": {
           "youtube": 0,
           "blog": 1
         },
@@ -2452,6 +2784,10 @@
         "verona": {
           "youtube": 0,
           "blog": 1
+        },
+        "lake_como": {
+          "youtube": 0,
+          "blog": 6
         },
         "barcelona": {
           "youtube": 4,
@@ -2514,6 +2850,10 @@
           "blog": 1
         },
         "antalya": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "pamukkale": {
           "youtube": 0,
           "blog": 1
         },
@@ -2587,6 +2927,10 @@
           "youtube": 2,
           "blog": 9
         },
+        "cotswolds": {
+          "youtube": 0,
+          "blog": 7
+        },
         "dublin": {
           "youtube": 1,
           "blog": 6
@@ -2619,6 +2963,18 @@
           "youtube": 0,
           "blog": 11
         },
+        "annecy": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "colmar": {
+          "youtube": 0,
+          "blog": 5
+        },
+        "avignon": {
+          "youtube": 1,
+          "blog": 17
+        },
         "monaco": {
           "youtube": 0,
           "blog": 6
@@ -2628,6 +2984,10 @@
           "blog": 19
         },
         "bruges": {
+          "youtube": 1,
+          "blog": 8
+        },
+        "ghent": {
           "youtube": 1,
           "blog": 8
         },
@@ -2667,6 +3027,18 @@
           "youtube": 1,
           "blog": 8
         },
+        "fussen": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "rothenburg": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "nuremberg": {
+          "youtube": 0,
+          "blog": 5
+        },
         "zurich": {
           "youtube": 3,
           "blog": 6
@@ -2686,6 +3058,10 @@
         "bern": {
           "youtube": 0,
           "blog": 5
+        },
+        "lausanne": {
+          "youtube": 0,
+          "blog": 13
         },
         "vienna": {
           "youtube": 10,
@@ -2743,6 +3119,18 @@
           "youtube": 0,
           "blog": 3
         },
+        "lake_como": {
+          "youtube": 0,
+          "blog": 3
+        },
+        "pisa": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "alberobello": {
+          "youtube": 0,
+          "blog": 1
+        },
         "malta": {
           "youtube": 0,
           "blog": 1
@@ -2797,6 +3185,10 @@
         },
         "porto": {
           "youtube": 2,
+          "blog": 1
+        },
+        "lagos": {
+          "youtube": 0,
           "blog": 1
         },
         "prague": {
@@ -2859,6 +3251,10 @@
           "youtube": 0,
           "blog": 1
         },
+        "zadar": {
+          "youtube": 0,
+          "blog": 2
+        },
         "sarajevo": {
           "youtube": 0,
           "blog": 7
@@ -2886,6 +3282,10 @@
         "crete": {
           "youtube": 0,
           "blog": 5
+        },
+        "meteora": {
+          "youtube": 0,
+          "blog": 1
         },
         "istanbul": {
           "youtube": 8,
@@ -2990,6 +3390,10 @@
           "youtube": 0,
           "blog": 5
         },
+        "cotswolds": {
+          "youtube": 0,
+          "blog": 2
+        },
         "dublin": {
           "youtube": 0,
           "blog": 6
@@ -3014,6 +3418,10 @@
           "youtube": 0,
           "blog": 1
         },
+        "avignon": {
+          "youtube": 0,
+          "blog": 3
+        },
         "monaco": {
           "youtube": 0,
           "blog": 2
@@ -3025,6 +3433,10 @@
         "bruges": {
           "youtube": 0,
           "blog": 1
+        },
+        "ghent": {
+          "youtube": 0,
+          "blog": 2
         },
         "luxembourg": {
           "youtube": 1,
@@ -3058,6 +3470,10 @@
           "youtube": 0,
           "blog": 2
         },
+        "nuremberg": {
+          "youtube": 0,
+          "blog": 2
+        },
         "zurich": {
           "youtube": 4,
           "blog": 4
@@ -3067,6 +3483,10 @@
           "blog": 0
         },
         "geneva": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "lausanne": {
           "youtube": 0,
           "blog": 1
         },
@@ -3130,6 +3550,10 @@
           "youtube": 0,
           "blog": 1
         },
+        "lake_como": {
+          "youtube": 2,
+          "blog": 3
+        },
         "malta": {
           "youtube": 3,
           "blog": 0
@@ -3174,6 +3598,10 @@
           "youtube": 0,
           "blog": 1
         },
+        "ibiza": {
+          "youtube": 0,
+          "blog": 2
+        },
         "lisbon": {
           "youtube": 5,
           "blog": 3
@@ -3181,6 +3609,10 @@
         "porto": {
           "youtube": 2,
           "blog": 2
+        },
+        "lagos": {
+          "youtube": 0,
+          "blog": 1
         },
         "prague": {
           "youtube": 5,
@@ -3234,6 +3666,10 @@
           "youtube": 1,
           "blog": 2
         },
+        "zadar": {
+          "youtube": 0,
+          "blog": 5
+        },
         "mostar": {
           "youtube": 0,
           "blog": 1
@@ -3258,6 +3694,10 @@
           "youtube": 0,
           "blog": 1
         },
+        "meteora": {
+          "youtube": 1,
+          "blog": 0
+        },
         "cappadocia": {
           "youtube": 0,
           "blog": 1
@@ -3265,6 +3705,10 @@
         "antalya": {
           "youtube": 1,
           "blog": 1
+        },
+        "pamukkale": {
+          "youtube": 0,
+          "blog": 2
         },
         "copenhagen": {
           "youtube": 2,
@@ -3366,6 +3810,10 @@
           "youtube": 0,
           "blog": 3
         },
+        "cotswolds": {
+          "youtube": 0,
+          "blog": 1
+        },
         "lyon": {
           "youtube": 0,
           "blog": 6
@@ -3386,6 +3834,14 @@
           "youtube": 0,
           "blog": 1
         },
+        "annecy": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "avignon": {
+          "youtube": 0,
+          "blog": 5
+        },
         "brussels": {
           "youtube": 1,
           "blog": 1
@@ -3393,6 +3849,10 @@
         "bruges": {
           "youtube": 0,
           "blog": 5
+        },
+        "ghent": {
+          "youtube": 0,
+          "blog": 3
         },
         "luxembourg": {
           "youtube": 0,
@@ -3422,6 +3882,10 @@
           "youtube": 0,
           "blog": 10
         },
+        "rothenburg": {
+          "youtube": 0,
+          "blog": 2
+        },
         "zurich": {
           "youtube": 0,
           "blog": 1
@@ -3437,6 +3901,10 @@
         "bern": {
           "youtube": 0,
           "blog": 12
+        },
+        "lausanne": {
+          "youtube": 0,
+          "blog": 1
         },
         "vienna": {
           "youtube": 0,
@@ -3490,6 +3958,22 @@
           "youtube": 0,
           "blog": 2
         },
+        "lake_como": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "pisa": {
+          "youtube": 1,
+          "blog": 5
+        },
+        "matera": {
+          "youtube": 1,
+          "blog": 15
+        },
+        "alberobello": {
+          "youtube": 0,
+          "blog": 11
+        },
         "malta": {
           "youtube": 2,
           "blog": 7
@@ -3542,6 +4026,10 @@
           "youtube": 1,
           "blog": 1
         },
+        "ibiza": {
+          "youtube": 0,
+          "blog": 2
+        },
         "lisbon": {
           "youtube": 1,
           "blog": 2
@@ -3549,6 +4037,14 @@
         "porto": {
           "youtube": 1,
           "blog": 0
+        },
+        "sintra": {
+          "youtube": 0,
+          "blog": 4
+        },
+        "lagos": {
+          "youtube": 0,
+          "blog": 1
         },
         "cesky_krumlov": {
           "youtube": 0,
@@ -3586,6 +4082,10 @@
           "youtube": 0,
           "blog": 2
         },
+        "zadar": {
+          "youtube": 0,
+          "blog": 10
+        },
         "sarajevo": {
           "youtube": 0,
           "blog": 3
@@ -3618,6 +4118,10 @@
           "youtube": 0,
           "blog": 5
         },
+        "meteora": {
+          "youtube": 0,
+          "blog": 11
+        },
         "istanbul": {
           "youtube": 0,
           "blog": 1
@@ -3629,6 +4133,10 @@
         "antalya": {
           "youtube": 0,
           "blog": 7
+        },
+        "pamukkale": {
+          "youtube": 3,
+          "blog": 22
         },
         "copenhagen": {
           "youtube": 0,
@@ -3720,6 +4228,10 @@
           "youtube": 0,
           "blog": 4
         },
+        "cotswolds": {
+          "youtube": 1,
+          "blog": 21
+        },
         "dublin": {
           "youtube": 0,
           "blog": 3
@@ -3752,6 +4264,18 @@
           "youtube": 0,
           "blog": 12
         },
+        "annecy": {
+          "youtube": 2,
+          "blog": 38
+        },
+        "colmar": {
+          "youtube": 4,
+          "blog": 59
+        },
+        "avignon": {
+          "youtube": 0,
+          "blog": 37
+        },
         "monaco": {
           "youtube": 1,
           "blog": 11
@@ -3763,6 +4287,10 @@
         "bruges": {
           "youtube": 0,
           "blog": 44
+        },
+        "ghent": {
+          "youtube": 0,
+          "blog": 50
         },
         "luxembourg": {
           "youtube": 2,
@@ -3800,6 +4328,18 @@
           "youtube": 0,
           "blog": 5
         },
+        "fussen": {
+          "youtube": 0,
+          "blog": 52
+        },
+        "rothenburg": {
+          "youtube": 3,
+          "blog": 76
+        },
+        "nuremberg": {
+          "youtube": 3,
+          "blog": 58
+        },
         "zurich": {
           "youtube": 3,
           "blog": 21
@@ -3823,6 +4363,14 @@
         "bern": {
           "youtube": 2,
           "blog": 51
+        },
+        "lausanne": {
+          "youtube": 0,
+          "blog": 15
+        },
+        "grindelwald": {
+          "youtube": 2,
+          "blog": 3
         },
         "vienna": {
           "youtube": 1,
@@ -3888,6 +4436,22 @@
           "youtube": 3,
           "blog": 41
         },
+        "lake_como": {
+          "youtube": 0,
+          "blog": 7
+        },
+        "pisa": {
+          "youtube": 0,
+          "blog": 9
+        },
+        "matera": {
+          "youtube": 0,
+          "blog": 19
+        },
+        "alberobello": {
+          "youtube": 0,
+          "blog": 58
+        },
         "malta": {
           "youtube": 1,
           "blog": 6
@@ -3940,6 +4504,10 @@
           "youtube": 0,
           "blog": 15
         },
+        "ibiza": {
+          "youtube": 0,
+          "blog": 12
+        },
         "lisbon": {
           "youtube": 6,
           "blog": 9
@@ -3947,6 +4515,14 @@
         "porto": {
           "youtube": 4,
           "blog": 6
+        },
+        "sintra": {
+          "youtube": 3,
+          "blog": 16
+        },
+        "lagos": {
+          "youtube": 0,
+          "blog": 9
         },
         "prague": {
           "youtube": 13,
@@ -4008,6 +4584,10 @@
           "youtube": 0,
           "blog": 6
         },
+        "zadar": {
+          "youtube": 1,
+          "blog": 49
+        },
         "sarajevo": {
           "youtube": 0,
           "blog": 30
@@ -4051,6 +4631,10 @@
         "antalya": {
           "youtube": 4,
           "blog": 25
+        },
+        "pamukkale": {
+          "youtube": 0,
+          "blog": 1
         },
         "copenhagen": {
           "youtube": 5,
@@ -4152,6 +4736,10 @@
           "youtube": 0,
           "blog": 9
         },
+        "cotswolds": {
+          "youtube": 0,
+          "blog": 4
+        },
         "dublin": {
           "youtube": 0,
           "blog": 10
@@ -4184,6 +4772,18 @@
           "youtube": 0,
           "blog": 14
         },
+        "annecy": {
+          "youtube": 0,
+          "blog": 3
+        },
+        "colmar": {
+          "youtube": 0,
+          "blog": 5
+        },
+        "avignon": {
+          "youtube": 0,
+          "blog": 15
+        },
         "monaco": {
           "youtube": 1,
           "blog": 10
@@ -4195,6 +4795,10 @@
         "bruges": {
           "youtube": 0,
           "blog": 15
+        },
+        "ghent": {
+          "youtube": 1,
+          "blog": 34
         },
         "luxembourg": {
           "youtube": 0,
@@ -4232,6 +4836,18 @@
           "youtube": 9,
           "blog": 90
         },
+        "fussen": {
+          "youtube": 0,
+          "blog": 12
+        },
+        "rothenburg": {
+          "youtube": 0,
+          "blog": 7
+        },
+        "nuremberg": {
+          "youtube": 0,
+          "blog": 9
+        },
         "zurich": {
           "youtube": 0,
           "blog": 5
@@ -4247,6 +4863,10 @@
         "bern": {
           "youtube": 1,
           "blog": 20
+        },
+        "lausanne": {
+          "youtube": 0,
+          "blog": 33
         },
         "vienna": {
           "youtube": 33,
@@ -4312,6 +4932,22 @@
           "youtube": 2,
           "blog": 27
         },
+        "lake_como": {
+          "youtube": 0,
+          "blog": 9
+        },
+        "pisa": {
+          "youtube": 0,
+          "blog": 25
+        },
+        "matera": {
+          "youtube": 0,
+          "blog": 5
+        },
+        "alberobello": {
+          "youtube": 0,
+          "blog": 7
+        },
         "malta": {
           "youtube": 2,
           "blog": 11
@@ -4364,6 +5000,10 @@
           "youtube": 1,
           "blog": 19
         },
+        "ibiza": {
+          "youtube": 0,
+          "blog": 2
+        },
         "lisbon": {
           "youtube": 9,
           "blog": 12
@@ -4371,6 +5011,14 @@
         "porto": {
           "youtube": 11,
           "blog": 15
+        },
+        "sintra": {
+          "youtube": 7,
+          "blog": 49
+        },
+        "lagos": {
+          "youtube": 0,
+          "blog": 5
         },
         "prague": {
           "youtube": 7,
@@ -4432,6 +5080,10 @@
           "youtube": 0,
           "blog": 5
         },
+        "zadar": {
+          "youtube": 0,
+          "blog": 22
+        },
         "sarajevo": {
           "youtube": 0,
           "blog": 11
@@ -4464,6 +5116,10 @@
           "youtube": 2,
           "blog": 12
         },
+        "meteora": {
+          "youtube": 0,
+          "blog": 4
+        },
         "istanbul": {
           "youtube": 23,
           "blog": 30
@@ -4475,6 +5131,10 @@
         "antalya": {
           "youtube": 1,
           "blog": 2
+        },
+        "pamukkale": {
+          "youtube": 0,
+          "blog": 3
         },
         "copenhagen": {
           "youtube": 4,
@@ -4592,6 +5252,18 @@
           "youtube": 1,
           "blog": 16
         },
+        "annecy": {
+          "youtube": 0,
+          "blog": 3
+        },
+        "colmar": {
+          "youtube": 0,
+          "blog": 4
+        },
+        "avignon": {
+          "youtube": 0,
+          "blog": 7
+        },
         "monaco": {
           "youtube": 0,
           "blog": 4
@@ -4603,6 +5275,10 @@
         "bruges": {
           "youtube": 0,
           "blog": 5
+        },
+        "ghent": {
+          "youtube": 0,
+          "blog": 17
         },
         "luxembourg": {
           "youtube": 0,
@@ -4640,6 +5316,14 @@
           "youtube": 1,
           "blog": 11
         },
+        "rothenburg": {
+          "youtube": 0,
+          "blog": 4
+        },
+        "nuremberg": {
+          "youtube": 0,
+          "blog": 2
+        },
         "zurich": {
           "youtube": 3,
           "blog": 6
@@ -4663,6 +5347,14 @@
         "bern": {
           "youtube": 0,
           "blog": 2
+        },
+        "lausanne": {
+          "youtube": 0,
+          "blog": 3
+        },
+        "grindelwald": {
+          "youtube": 1,
+          "blog": 1
         },
         "vienna": {
           "youtube": 7,
@@ -4728,6 +5420,22 @@
           "youtube": 0,
           "blog": 7
         },
+        "lake_como": {
+          "youtube": 1,
+          "blog": 2
+        },
+        "pisa": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "matera": {
+          "youtube": 0,
+          "blog": 21
+        },
+        "alberobello": {
+          "youtube": 0,
+          "blog": 7
+        },
         "malta": {
           "youtube": 1,
           "blog": 3
@@ -4780,6 +5488,10 @@
           "youtube": 0,
           "blog": 5
         },
+        "ibiza": {
+          "youtube": 0,
+          "blog": 7
+        },
         "lisbon": {
           "youtube": 19,
           "blog": 15
@@ -4787,6 +5499,14 @@
         "porto": {
           "youtube": 19,
           "blog": 19
+        },
+        "sintra": {
+          "youtube": 0,
+          "blog": 3
+        },
+        "lagos": {
+          "youtube": 0,
+          "blog": 9
         },
         "prague": {
           "youtube": 20,
@@ -4848,6 +5568,10 @@
           "youtube": 0,
           "blog": 4
         },
+        "zadar": {
+          "youtube": 1,
+          "blog": 33
+        },
         "sarajevo": {
           "youtube": 0,
           "blog": 2
@@ -4876,6 +5600,10 @@
           "youtube": 0,
           "blog": 14
         },
+        "meteora": {
+          "youtube": 0,
+          "blog": 6
+        },
         "istanbul": {
           "youtube": 7,
           "blog": 9
@@ -4887,6 +5615,10 @@
         "antalya": {
           "youtube": 1,
           "blog": 5
+        },
+        "pamukkale": {
+          "youtube": 0,
+          "blog": 3
         },
         "copenhagen": {
           "youtube": 0,
@@ -4991,6 +5723,10 @@
           "youtube": 0,
           "blog": 9
         },
+        "cotswolds": {
+          "youtube": 0,
+          "blog": 6
+        },
         "dublin": {
           "youtube": 0,
           "blog": 10
@@ -5023,6 +5759,18 @@
           "youtube": 0,
           "blog": 5
         },
+        "annecy": {
+          "youtube": 2,
+          "blog": 17
+        },
+        "colmar": {
+          "youtube": 1,
+          "blog": 10
+        },
+        "avignon": {
+          "youtube": 0,
+          "blog": 16
+        },
         "monaco": {
           "youtube": 1,
           "blog": 8
@@ -5034,6 +5782,10 @@
         "bruges": {
           "youtube": 0,
           "blog": 10
+        },
+        "ghent": {
+          "youtube": 1,
+          "blog": 9
         },
         "luxembourg": {
           "youtube": 0,
@@ -5071,6 +5823,18 @@
           "youtube": 1,
           "blog": 9
         },
+        "fussen": {
+          "youtube": 0,
+          "blog": 6
+        },
+        "rothenburg": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "nuremberg": {
+          "youtube": 0,
+          "blog": 21
+        },
         "zurich": {
           "youtube": 2,
           "blog": 10
@@ -5094,6 +5858,14 @@
         "bern": {
           "youtube": 1,
           "blog": 10
+        },
+        "lausanne": {
+          "youtube": 0,
+          "blog": 11
+        },
+        "grindelwald": {
+          "youtube": 1,
+          "blog": 6
         },
         "vienna": {
           "youtube": 12,
@@ -5159,6 +5931,22 @@
           "youtube": 0,
           "blog": 13
         },
+        "lake_como": {
+          "youtube": 0,
+          "blog": 8
+        },
+        "pisa": {
+          "youtube": 0,
+          "blog": 8
+        },
+        "matera": {
+          "youtube": 0,
+          "blog": 19
+        },
+        "alberobello": {
+          "youtube": 0,
+          "blog": 8
+        },
         "malta": {
           "youtube": 2,
           "blog": 13
@@ -5211,6 +5999,10 @@
           "youtube": 3,
           "blog": 30
         },
+        "ibiza": {
+          "youtube": 1,
+          "blog": 15
+        },
         "lisbon": {
           "youtube": 22,
           "blog": 15
@@ -5218,6 +6010,14 @@
         "porto": {
           "youtube": 30,
           "blog": 14
+        },
+        "sintra": {
+          "youtube": 0,
+          "blog": 6
+        },
+        "lagos": {
+          "youtube": 0,
+          "blog": 10
         },
         "prague": {
           "youtube": 20,
@@ -5279,6 +6079,10 @@
           "youtube": 1,
           "blog": 7
         },
+        "zadar": {
+          "youtube": 0,
+          "blog": 26
+        },
         "sarajevo": {
           "youtube": 0,
           "blog": 6
@@ -5311,6 +6115,10 @@
           "youtube": 0,
           "blog": 7
         },
+        "meteora": {
+          "youtube": 1,
+          "blog": 4
+        },
         "istanbul": {
           "youtube": 22,
           "blog": 12
@@ -5322,6 +6130,10 @@
         "antalya": {
           "youtube": 2,
           "blog": 16
+        },
+        "pamukkale": {
+          "youtube": 1,
+          "blog": 4
         },
         "copenhagen": {
           "youtube": 10,
@@ -5415,6 +6227,18 @@
           "youtube": 4,
           "blog": 99
         },
+        "annecy": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "colmar": {
+          "youtube": 0,
+          "blog": 8
+        },
+        "avignon": {
+          "youtube": 0,
+          "blog": 13
+        },
         "monaco": {
           "youtube": 0,
           "blog": 1
@@ -5439,6 +6263,14 @@
           "youtube": 0,
           "blog": 1
         },
+        "rothenburg": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "nuremberg": {
+          "youtube": 0,
+          "blog": 2
+        },
         "zurich": {
           "youtube": 1,
           "blog": 0
@@ -5462,6 +6294,14 @@
         "bern": {
           "youtube": 0,
           "blog": 1
+        },
+        "lausanne": {
+          "youtube": 0,
+          "blog": 6
+        },
+        "grindelwald": {
+          "youtube": 0,
+          "blog": 2
         },
         "vienna": {
           "youtube": 0,
@@ -5523,6 +6363,18 @@
           "youtube": 0,
           "blog": 8
         },
+        "lake_como": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "pisa": {
+          "youtube": 1,
+          "blog": 3
+        },
+        "matera": {
+          "youtube": 0,
+          "blog": 3
+        },
         "malta": {
           "youtube": 1,
           "blog": 0
@@ -5559,6 +6411,10 @@
           "youtube": 0,
           "blog": 7
         },
+        "ibiza": {
+          "youtube": 0,
+          "blog": 3
+        },
         "lisbon": {
           "youtube": 1,
           "blog": 4
@@ -5566,6 +6422,14 @@
         "porto": {
           "youtube": 13,
           "blog": 19
+        },
+        "sintra": {
+          "youtube": 1,
+          "blog": 1
+        },
+        "lagos": {
+          "youtube": 0,
+          "blog": 1
         },
         "prague": {
           "youtube": 0,
@@ -5611,6 +6475,10 @@
           "youtube": 0,
           "blog": 2
         },
+        "zadar": {
+          "youtube": 0,
+          "blog": 1
+        },
         "mostar": {
           "youtube": 0,
           "blog": 1
@@ -5634,6 +6502,10 @@
         "crete": {
           "youtube": 1,
           "blog": 5
+        },
+        "meteora": {
+          "youtube": 0,
+          "blog": 2
         },
         "oslo": {
           "youtube": 0,
@@ -5699,6 +6571,10 @@
           "youtube": 0,
           "blog": 4
         },
+        "cotswolds": {
+          "youtube": 0,
+          "blog": 1
+        },
         "dublin": {
           "youtube": 3,
           "blog": 42
@@ -5711,6 +6587,14 @@
           "youtube": 0,
           "blog": 2
         },
+        "annecy": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "avignon": {
+          "youtube": 0,
+          "blog": 2
+        },
         "brussels": {
           "youtube": 5,
           "blog": 9
@@ -5718,6 +6602,10 @@
         "bruges": {
           "youtube": 0,
           "blog": 14
+        },
+        "ghent": {
+          "youtube": 0,
+          "blog": 5
         },
         "luxembourg": {
           "youtube": 0,
@@ -5755,11 +6643,27 @@
           "youtube": 0,
           "blog": 8
         },
+        "fussen": {
+          "youtube": 0,
+          "blog": 10
+        },
+        "nuremberg": {
+          "youtube": 0,
+          "blog": 5
+        },
         "zurich": {
           "youtube": 2,
           "blog": 0
         },
         "bern": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "lausanne": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "grindelwald": {
           "youtube": 0,
           "blog": 1
         },
@@ -5799,6 +6703,14 @@
           "youtube": 0,
           "blog": 1
         },
+        "lake_como": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "alberobello": {
+          "youtube": 0,
+          "blog": 1
+        },
         "malta": {
           "youtube": 2,
           "blog": 1
@@ -5823,12 +6735,20 @@
           "youtube": 0,
           "blog": 2
         },
+        "ibiza": {
+          "youtube": 0,
+          "blog": 1
+        },
         "lisbon": {
           "youtube": 0,
           "blog": 1
         },
         "porto": {
           "youtube": 1,
+          "blog": 1
+        },
+        "lagos": {
+          "youtube": 0,
           "blog": 1
         },
         "prague": {
@@ -5879,6 +6799,10 @@
           "youtube": 0,
           "blog": 1
         },
+        "zadar": {
+          "youtube": 0,
+          "blog": 3
+        },
         "sarajevo": {
           "youtube": 0,
           "blog": 1
@@ -5904,6 +6828,10 @@
           "blog": 3
         },
         "crete": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "meteora": {
           "youtube": 0,
           "blog": 1
         },
@@ -5963,6 +6891,10 @@
           "youtube": 1,
           "blog": 4
         },
+        "lake_como": {
+          "youtube": 0,
+          "blog": 1
+        },
         "seville": {
           "youtube": 1,
           "blog": 0
@@ -6017,6 +6949,10 @@
           "youtube": 0,
           "blog": 10
         },
+        "cotswolds": {
+          "youtube": 0,
+          "blog": 4
+        },
         "dublin": {
           "youtube": 0,
           "blog": 5
@@ -6045,6 +6981,18 @@
           "youtube": 0,
           "blog": 10
         },
+        "annecy": {
+          "youtube": 0,
+          "blog": 8
+        },
+        "colmar": {
+          "youtube": 2,
+          "blog": 6
+        },
+        "avignon": {
+          "youtube": 0,
+          "blog": 9
+        },
         "monaco": {
           "youtube": 0,
           "blog": 4
@@ -6056,6 +7004,10 @@
         "bruges": {
           "youtube": 0,
           "blog": 22
+        },
+        "ghent": {
+          "youtube": 0,
+          "blog": 18
         },
         "luxembourg": {
           "youtube": 0,
@@ -6093,6 +7045,18 @@
           "youtube": 1,
           "blog": 8
         },
+        "fussen": {
+          "youtube": 1,
+          "blog": 3
+        },
+        "rothenburg": {
+          "youtube": 0,
+          "blog": 5
+        },
+        "nuremberg": {
+          "youtube": 0,
+          "blog": 6
+        },
         "zurich": {
           "youtube": 2,
           "blog": 9
@@ -6112,6 +7076,14 @@
         "bern": {
           "youtube": 0,
           "blog": 7
+        },
+        "lausanne": {
+          "youtube": 0,
+          "blog": 8
+        },
+        "grindelwald": {
+          "youtube": 2,
+          "blog": 1
         },
         "vienna": {
           "youtube": 21,
@@ -6177,6 +7149,22 @@
           "youtube": 0,
           "blog": 14
         },
+        "lake_como": {
+          "youtube": 1,
+          "blog": 4
+        },
+        "pisa": {
+          "youtube": 0,
+          "blog": 5
+        },
+        "matera": {
+          "youtube": 0,
+          "blog": 9
+        },
+        "alberobello": {
+          "youtube": 0,
+          "blog": 11
+        },
         "malta": {
           "youtube": 1,
           "blog": 9
@@ -6229,6 +7217,10 @@
           "youtube": 0,
           "blog": 9
         },
+        "ibiza": {
+          "youtube": 0,
+          "blog": 13
+        },
         "lisbon": {
           "youtube": 18,
           "blog": 16
@@ -6236,6 +7228,14 @@
         "porto": {
           "youtube": 14,
           "blog": 11
+        },
+        "sintra": {
+          "youtube": 0,
+          "blog": 7
+        },
+        "lagos": {
+          "youtube": 0,
+          "blog": 9
         },
         "prague": {
           "youtube": 8,
@@ -6297,6 +7297,10 @@
           "youtube": 1,
           "blog": 7
         },
+        "zadar": {
+          "youtube": 0,
+          "blog": 8
+        },
         "sarajevo": {
           "youtube": 1,
           "blog": 17
@@ -6329,6 +7333,10 @@
           "youtube": 0,
           "blog": 7
         },
+        "meteora": {
+          "youtube": 0,
+          "blog": 2
+        },
         "istanbul": {
           "youtube": 8,
           "blog": 4
@@ -6340,6 +7348,10 @@
         "antalya": {
           "youtube": 1,
           "blog": 3
+        },
+        "pamukkale": {
+          "youtube": 0,
+          "blog": 2
         },
         "copenhagen": {
           "youtube": 17,
@@ -6433,6 +7445,10 @@
           "youtube": 0,
           "blog": 11
         },
+        "cotswolds": {
+          "youtube": 0,
+          "blog": 1
+        },
         "dublin": {
           "youtube": 0,
           "blog": 4
@@ -6465,6 +7481,14 @@
           "youtube": 0,
           "blog": 1
         },
+        "colmar": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "avignon": {
+          "youtube": 0,
+          "blog": 7
+        },
         "monaco": {
           "youtube": 0,
           "blog": 5
@@ -6472,6 +7496,10 @@
         "brussels": {
           "youtube": 2,
           "blog": 5
+        },
+        "ghent": {
+          "youtube": 0,
+          "blog": 3
         },
         "luxembourg": {
           "youtube": 0,
@@ -6509,6 +7537,18 @@
           "youtube": 0,
           "blog": 5
         },
+        "fussen": {
+          "youtube": 0,
+          "blog": 6
+        },
+        "rothenburg": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "nuremberg": {
+          "youtube": 0,
+          "blog": 8
+        },
         "zurich": {
           "youtube": 0,
           "blog": 1
@@ -6532,6 +7572,14 @@
         "bern": {
           "youtube": 0,
           "blog": 2
+        },
+        "lausanne": {
+          "youtube": 0,
+          "blog": 5
+        },
+        "grindelwald": {
+          "youtube": 0,
+          "blog": 3
         },
         "vienna": {
           "youtube": 1,
@@ -6593,6 +7641,18 @@
           "youtube": 0,
           "blog": 3
         },
+        "lake_como": {
+          "youtube": 0,
+          "blog": 7
+        },
+        "pisa": {
+          "youtube": 0,
+          "blog": 5
+        },
+        "alberobello": {
+          "youtube": 0,
+          "blog": 1
+        },
         "malta": {
           "youtube": 0,
           "blog": 1
@@ -6645,6 +7705,10 @@
           "youtube": 0,
           "blog": 2
         },
+        "ibiza": {
+          "youtube": 0,
+          "blog": 6
+        },
         "lisbon": {
           "youtube": 2,
           "blog": 7
@@ -6652,6 +7716,14 @@
         "porto": {
           "youtube": 9,
           "blog": 6
+        },
+        "sintra": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "lagos": {
+          "youtube": 0,
+          "blog": 2
         },
         "prague": {
           "youtube": 2,
@@ -6741,6 +7813,10 @@
           "youtube": 0,
           "blog": 2
         },
+        "meteora": {
+          "youtube": 0,
+          "blog": 5
+        },
         "istanbul": {
           "youtube": 2,
           "blog": 8
@@ -6752,6 +7828,10 @@
         "antalya": {
           "youtube": 1,
           "blog": 2
+        },
+        "pamukkale": {
+          "youtube": 1,
+          "blog": 8
         },
         "copenhagen": {
           "youtube": 9,
@@ -6828,6 +7908,10 @@
           "youtube": 0,
           "blog": 2
         },
+        "cotswolds": {
+          "youtube": 0,
+          "blog": 1
+        },
         "paris": {
           "youtube": 1,
           "blog": 0
@@ -6835,6 +7919,14 @@
         "bordeaux": {
           "youtube": 0,
           "blog": 3
+        },
+        "annecy": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "colmar": {
+          "youtube": 0,
+          "blog": 1
         },
         "monaco": {
           "youtube": 0,
@@ -6847,6 +7939,10 @@
         "bruges": {
           "youtube": 0,
           "blog": 1
+        },
+        "ghent": {
+          "youtube": 0,
+          "blog": 2
         },
         "amsterdam": {
           "youtube": 1,
@@ -6868,9 +7964,17 @@
           "youtube": 0,
           "blog": 2
         },
+        "fussen": {
+          "youtube": 0,
+          "blog": 1
+        },
         "zurich": {
           "youtube": 1,
           "blog": 3
+        },
+        "lausanne": {
+          "youtube": 0,
+          "blog": 1
         },
         "milan": {
           "youtube": 2,
@@ -6885,6 +7989,10 @@
           "blog": 1
         },
         "amalfi": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "alberobello": {
           "youtube": 0,
           "blog": 1
         },
@@ -6904,8 +8012,16 @@
           "youtube": 0,
           "blog": 4
         },
+        "ibiza": {
+          "youtube": 0,
+          "blog": 1
+        },
         "porto": {
           "youtube": 2,
+          "blog": 1
+        },
+        "sintra": {
+          "youtube": 0,
           "blog": 1
         },
         "cesky_krumlov": {
@@ -7032,6 +8148,14 @@
           "youtube": 0,
           "blog": 1
         },
+        "annecy": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "avignon": {
+          "youtube": 0,
+          "blog": 9
+        },
         "monaco": {
           "youtube": 1,
           "blog": 4
@@ -7043,6 +8167,10 @@
         "bruges": {
           "youtube": 0,
           "blog": 3
+        },
+        "ghent": {
+          "youtube": 0,
+          "blog": 6
         },
         "luxembourg": {
           "youtube": 2,
@@ -7080,6 +8208,18 @@
           "youtube": 0,
           "blog": 3
         },
+        "fussen": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "rothenburg": {
+          "youtube": 0,
+          "blog": 3
+        },
+        "nuremberg": {
+          "youtube": 0,
+          "blog": 2
+        },
         "lucerne": {
           "youtube": 2,
           "blog": 0
@@ -7087,6 +8227,14 @@
         "geneva": {
           "youtube": 0,
           "blog": 1
+        },
+        "lausanne": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "grindelwald": {
+          "youtube": 1,
+          "blog": 4
         },
         "vienna": {
           "youtube": 3,
@@ -7140,6 +8288,10 @@
           "youtube": 0,
           "blog": 1
         },
+        "alberobello": {
+          "youtube": 0,
+          "blog": 2
+        },
         "malta": {
           "youtube": 3,
           "blog": 1
@@ -7184,6 +8336,10 @@
           "youtube": 0,
           "blog": 4
         },
+        "ibiza": {
+          "youtube": 4,
+          "blog": 57
+        },
         "lisbon": {
           "youtube": 3,
           "blog": 5
@@ -7191,6 +8347,14 @@
         "porto": {
           "youtube": 2,
           "blog": 1
+        },
+        "sintra": {
+          "youtube": 1,
+          "blog": 1
+        },
+        "lagos": {
+          "youtube": 0,
+          "blog": 4
         },
         "prague": {
           "youtube": 2,
@@ -7224,6 +8388,10 @@
           "youtube": 0,
           "blog": 1
         },
+        "zadar": {
+          "youtube": 0,
+          "blog": 2
+        },
         "sarajevo": {
           "youtube": 0,
           "blog": 1
@@ -7249,6 +8417,10 @@
           "blog": 7
         },
         "crete": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "meteora": {
           "youtube": 0,
           "blog": 2
         },
@@ -7327,13 +8499,25 @@
           "youtube": 1,
           "blog": 2
         },
+        "cotswolds": {
+          "youtube": 0,
+          "blog": 10
+        },
         "dublin": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "colmar": {
           "youtube": 0,
           "blog": 1
         },
         "monaco": {
           "youtube": 0,
           "blog": 1
+        },
+        "ghent": {
+          "youtube": 1,
+          "blog": 0
         },
         "amsterdam": {
           "youtube": 1,
@@ -7359,6 +8543,10 @@
           "youtube": 0,
           "blog": 1
         },
+        "rothenburg": {
+          "youtube": 0,
+          "blog": 1
+        },
         "zurich": {
           "youtube": 1,
           "blog": 1
@@ -7368,6 +8556,10 @@
           "blog": 2
         },
         "interlaken": {
+          "youtube": 1,
+          "blog": 0
+        },
+        "grindelwald": {
           "youtube": 1,
           "blog": 0
         },
@@ -7402,6 +8594,14 @@
         "siena": {
           "youtube": 2,
           "blog": 7
+        },
+        "matera": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "alberobello": {
+          "youtube": 0,
+          "blog": 1
         },
         "malta": {
           "youtube": 1,
@@ -7456,6 +8656,10 @@
           "blog": 1
         },
         "mykonos": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "meteora": {
           "youtube": 0,
           "blog": 1
         },
@@ -7534,6 +8738,10 @@
           "youtube": 0,
           "blog": 10
         },
+        "cotswolds": {
+          "youtube": 0,
+          "blog": 7
+        },
         "dublin": {
           "youtube": 0,
           "blog": 1
@@ -7566,6 +8774,18 @@
           "youtube": 1,
           "blog": 5
         },
+        "annecy": {
+          "youtube": 0,
+          "blog": 20
+        },
+        "colmar": {
+          "youtube": 0,
+          "blog": 13
+        },
+        "avignon": {
+          "youtube": 0,
+          "blog": 8
+        },
         "monaco": {
           "youtube": 1,
           "blog": 16
@@ -7577,6 +8797,10 @@
         "bruges": {
           "youtube": 0,
           "blog": 4
+        },
+        "ghent": {
+          "youtube": 0,
+          "blog": 3
         },
         "luxembourg": {
           "youtube": 0,
@@ -7614,6 +8838,18 @@
           "youtube": 0,
           "blog": 4
         },
+        "fussen": {
+          "youtube": 0,
+          "blog": 15
+        },
+        "rothenburg": {
+          "youtube": 3,
+          "blog": 20
+        },
+        "nuremberg": {
+          "youtube": 0,
+          "blog": 6
+        },
         "zurich": {
           "youtube": 3,
           "blog": 17
@@ -7637,6 +8873,14 @@
         "bern": {
           "youtube": 0,
           "blog": 24
+        },
+        "lausanne": {
+          "youtube": 0,
+          "blog": 7
+        },
+        "grindelwald": {
+          "youtube": 10,
+          "blog": 47
         },
         "vienna": {
           "youtube": 4,
@@ -7702,6 +8946,22 @@
           "youtube": 0,
           "blog": 13
         },
+        "lake_como": {
+          "youtube": 1,
+          "blog": 8
+        },
+        "pisa": {
+          "youtube": 0,
+          "blog": 20
+        },
+        "matera": {
+          "youtube": 0,
+          "blog": 26
+        },
+        "alberobello": {
+          "youtube": 0,
+          "blog": 25
+        },
         "malta": {
           "youtube": 0,
           "blog": 31
@@ -7754,6 +9014,10 @@
           "youtube": 0,
           "blog": 2
         },
+        "ibiza": {
+          "youtube": 0,
+          "blog": 15
+        },
         "lisbon": {
           "youtube": 12,
           "blog": 16
@@ -7761,6 +9025,14 @@
         "porto": {
           "youtube": 18,
           "blog": 27
+        },
+        "sintra": {
+          "youtube": 1,
+          "blog": 16
+        },
+        "lagos": {
+          "youtube": 0,
+          "blog": 5
         },
         "prague": {
           "youtube": 7,
@@ -7818,6 +9090,10 @@
           "youtube": 0,
           "blog": 15
         },
+        "zadar": {
+          "youtube": 0,
+          "blog": 14
+        },
         "sarajevo": {
           "youtube": 0,
           "blog": 1
@@ -7850,6 +9126,10 @@
           "youtube": 1,
           "blog": 22
         },
+        "meteora": {
+          "youtube": 0,
+          "blog": 11
+        },
         "istanbul": {
           "youtube": 2,
           "blog": 9
@@ -7861,6 +9141,10 @@
         "antalya": {
           "youtube": 1,
           "blog": 22
+        },
+        "pamukkale": {
+          "youtube": 0,
+          "blog": 4
         },
         "copenhagen": {
           "youtube": 3,
@@ -7942,6 +9226,10 @@
           "youtube": 0,
           "blog": 12
         },
+        "cotswolds": {
+          "youtube": 0,
+          "blog": 8
+        },
         "dublin": {
           "youtube": 0,
           "blog": 10
@@ -7974,6 +9262,18 @@
           "youtube": 2,
           "blog": 7
         },
+        "annecy": {
+          "youtube": 2,
+          "blog": 24
+        },
+        "colmar": {
+          "youtube": 0,
+          "blog": 12
+        },
+        "avignon": {
+          "youtube": 0,
+          "blog": 14
+        },
         "monaco": {
           "youtube": 2,
           "blog": 17
@@ -7985,6 +9285,10 @@
         "bruges": {
           "youtube": 0,
           "blog": 5
+        },
+        "ghent": {
+          "youtube": 0,
+          "blog": 11
         },
         "luxembourg": {
           "youtube": 0,
@@ -8022,6 +9326,18 @@
           "youtube": 0,
           "blog": 11
         },
+        "fussen": {
+          "youtube": 0,
+          "blog": 8
+        },
+        "rothenburg": {
+          "youtube": 0,
+          "blog": 3
+        },
+        "nuremberg": {
+          "youtube": 0,
+          "blog": 9
+        },
         "zurich": {
           "youtube": 4,
           "blog": 21
@@ -8045,6 +9361,14 @@
         "bern": {
           "youtube": 0,
           "blog": 26
+        },
+        "lausanne": {
+          "youtube": 0,
+          "blog": 15
+        },
+        "grindelwald": {
+          "youtube": 9,
+          "blog": 51
         },
         "vienna": {
           "youtube": 7,
@@ -8110,6 +9434,22 @@
           "youtube": 0,
           "blog": 14
         },
+        "lake_como": {
+          "youtube": 1,
+          "blog": 10
+        },
+        "pisa": {
+          "youtube": 1,
+          "blog": 23
+        },
+        "matera": {
+          "youtube": 0,
+          "blog": 29
+        },
+        "alberobello": {
+          "youtube": 0,
+          "blog": 24
+        },
         "malta": {
           "youtube": 3,
           "blog": 31
@@ -8162,6 +9502,10 @@
           "youtube": 0,
           "blog": 5
         },
+        "ibiza": {
+          "youtube": 0,
+          "blog": 17
+        },
         "lisbon": {
           "youtube": 16,
           "blog": 23
@@ -8169,6 +9513,14 @@
         "porto": {
           "youtube": 30,
           "blog": 33
+        },
+        "sintra": {
+          "youtube": 0,
+          "blog": 14
+        },
+        "lagos": {
+          "youtube": 0,
+          "blog": 12
         },
         "prague": {
           "youtube": 15,
@@ -8230,6 +9582,10 @@
           "youtube": 0,
           "blog": 18
         },
+        "zadar": {
+          "youtube": 0,
+          "blog": 25
+        },
         "sarajevo": {
           "youtube": 0,
           "blog": 8
@@ -8262,6 +9618,10 @@
           "youtube": 1,
           "blog": 23
         },
+        "meteora": {
+          "youtube": 0,
+          "blog": 15
+        },
         "istanbul": {
           "youtube": 9,
           "blog": 10
@@ -8273,6 +9633,10 @@
         "antalya": {
           "youtube": 3,
           "blog": 24
+        },
+        "pamukkale": {
+          "youtube": 0,
+          "blog": 6
         },
         "copenhagen": {
           "youtube": 4,
@@ -8368,6 +9732,10 @@
           "youtube": 0,
           "blog": 2
         },
+        "cotswolds": {
+          "youtube": 0,
+          "blog": 12
+        },
         "dublin": {
           "youtube": 0,
           "blog": 3
@@ -8400,6 +9768,18 @@
           "youtube": 0,
           "blog": 5
         },
+        "annecy": {
+          "youtube": 2,
+          "blog": 17
+        },
+        "colmar": {
+          "youtube": 0,
+          "blog": 8
+        },
+        "avignon": {
+          "youtube": 0,
+          "blog": 6
+        },
         "monaco": {
           "youtube": 0,
           "blog": 6
@@ -8411,6 +9791,10 @@
         "bruges": {
           "youtube": 0,
           "blog": 8
+        },
+        "ghent": {
+          "youtube": 0,
+          "blog": 6
         },
         "luxembourg": {
           "youtube": 1,
@@ -8448,6 +9832,18 @@
           "youtube": 0,
           "blog": 4
         },
+        "fussen": {
+          "youtube": 1,
+          "blog": 6
+        },
+        "rothenburg": {
+          "youtube": 0,
+          "blog": 11
+        },
+        "nuremberg": {
+          "youtube": 0,
+          "blog": 13
+        },
         "zurich": {
           "youtube": 0,
           "blog": 9
@@ -8471,6 +9867,14 @@
         "bern": {
           "youtube": 2,
           "blog": 17
+        },
+        "lausanne": {
+          "youtube": 0,
+          "blog": 33
+        },
+        "grindelwald": {
+          "youtube": 7,
+          "blog": 9
         },
         "vienna": {
           "youtube": 3,
@@ -8536,6 +9940,22 @@
           "youtube": 1,
           "blog": 20
         },
+        "lake_como": {
+          "youtube": 1,
+          "blog": 7
+        },
+        "pisa": {
+          "youtube": 1,
+          "blog": 8
+        },
+        "matera": {
+          "youtube": 0,
+          "blog": 3
+        },
+        "alberobello": {
+          "youtube": 0,
+          "blog": 4
+        },
         "malta": {
           "youtube": 4,
           "blog": 5
@@ -8588,6 +10008,10 @@
           "youtube": 0,
           "blog": 12
         },
+        "ibiza": {
+          "youtube": 1,
+          "blog": 12
+        },
         "lisbon": {
           "youtube": 2,
           "blog": 4
@@ -8595,6 +10019,14 @@
         "porto": {
           "youtube": 4,
           "blog": 3
+        },
+        "sintra": {
+          "youtube": 1,
+          "blog": 3
+        },
+        "lagos": {
+          "youtube": 0,
+          "blog": 9
         },
         "prague": {
           "youtube": 7,
@@ -8656,6 +10088,10 @@
           "youtube": 1,
           "blog": 6
         },
+        "zadar": {
+          "youtube": 0,
+          "blog": 1
+        },
         "sarajevo": {
           "youtube": 0,
           "blog": 1
@@ -8688,6 +10124,10 @@
           "youtube": 2,
           "blog": 2
         },
+        "meteora": {
+          "youtube": 0,
+          "blog": 7
+        },
         "istanbul": {
           "youtube": 2,
           "blog": 8
@@ -8699,6 +10139,10 @@
         "antalya": {
           "youtube": 1,
           "blog": 7
+        },
+        "pamukkale": {
+          "youtube": 2,
+          "blog": 6
         },
         "copenhagen": {
           "youtube": 2,
@@ -8796,6 +10240,10 @@
           "youtube": 0,
           "blog": 7
         },
+        "cotswolds": {
+          "youtube": 0,
+          "blog": 1
+        },
         "dublin": {
           "youtube": 0,
           "blog": 3
@@ -8828,6 +10276,14 @@
           "youtube": 0,
           "blog": 1
         },
+        "annecy": {
+          "youtube": 1,
+          "blog": 4
+        },
+        "colmar": {
+          "youtube": 0,
+          "blog": 1
+        },
         "monaco": {
           "youtube": 0,
           "blog": 2
@@ -8837,6 +10293,10 @@
           "blog": 6
         },
         "bruges": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "ghent": {
           "youtube": 0,
           "blog": 1
         },
@@ -8876,6 +10336,18 @@
           "youtube": 0,
           "blog": 3
         },
+        "fussen": {
+          "youtube": 0,
+          "blog": 3
+        },
+        "rothenburg": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "nuremberg": {
+          "youtube": 0,
+          "blog": 3
+        },
         "zurich": {
           "youtube": 1,
           "blog": 0
@@ -8899,6 +10371,14 @@
         "bern": {
           "youtube": 0,
           "blog": 2
+        },
+        "lausanne": {
+          "youtube": 0,
+          "blog": 10
+        },
+        "grindelwald": {
+          "youtube": 1,
+          "blog": 3
         },
         "vienna": {
           "youtube": 0,
@@ -8960,6 +10440,22 @@
           "youtube": 0,
           "blog": 1
         },
+        "lake_como": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "pisa": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "matera": {
+          "youtube": 0,
+          "blog": 5
+        },
+        "alberobello": {
+          "youtube": 0,
+          "blog": 1
+        },
         "malta": {
           "youtube": 0,
           "blog": 6
@@ -9012,6 +10508,10 @@
           "youtube": 0,
           "blog": 2
         },
+        "ibiza": {
+          "youtube": 0,
+          "blog": 5
+        },
         "lisbon": {
           "youtube": 1,
           "blog": 6
@@ -9019,6 +10519,14 @@
         "porto": {
           "youtube": 3,
           "blog": 2
+        },
+        "sintra": {
+          "youtube": 0,
+          "blog": 3
+        },
+        "lagos": {
+          "youtube": 0,
+          "blog": 3
         },
         "prague": {
           "youtube": 0,
@@ -9076,6 +10584,10 @@
           "youtube": 0,
           "blog": 2
         },
+        "zadar": {
+          "youtube": 0,
+          "blog": 2
+        },
         "sarajevo": {
           "youtube": 0,
           "blog": 5
@@ -9108,6 +10620,10 @@
           "youtube": 1,
           "blog": 3
         },
+        "meteora": {
+          "youtube": 0,
+          "blog": 1
+        },
         "istanbul": {
           "youtube": 2,
           "blog": 6
@@ -9115,6 +10631,10 @@
         "cappadocia": {
           "youtube": 1,
           "blog": 4
+        },
+        "pamukkale": {
+          "youtube": 0,
+          "blog": 1
         },
         "copenhagen": {
           "youtube": 2,
@@ -9210,6 +10730,10 @@
           "youtube": 0,
           "blog": 3
         },
+        "cotswolds": {
+          "youtube": 0,
+          "blog": 4
+        },
         "dublin": {
           "youtube": 0,
           "blog": 1
@@ -9238,6 +10762,18 @@
           "youtube": 0,
           "blog": 8
         },
+        "annecy": {
+          "youtube": 0,
+          "blog": 4
+        },
+        "colmar": {
+          "youtube": 1,
+          "blog": 0
+        },
+        "avignon": {
+          "youtube": 0,
+          "blog": 3
+        },
         "monaco": {
           "youtube": 0,
           "blog": 1
@@ -9249,6 +10785,10 @@
         "bruges": {
           "youtube": 0,
           "blog": 2
+        },
+        "ghent": {
+          "youtube": 0,
+          "blog": 3
         },
         "luxembourg": {
           "youtube": 0,
@@ -9282,6 +10822,18 @@
           "youtube": 0,
           "blog": 1
         },
+        "fussen": {
+          "youtube": 0,
+          "blog": 3
+        },
+        "rothenburg": {
+          "youtube": 0,
+          "blog": 3
+        },
+        "nuremberg": {
+          "youtube": 0,
+          "blog": 2
+        },
         "zurich": {
           "youtube": 1,
           "blog": 1
@@ -9305,6 +10857,14 @@
         "bern": {
           "youtube": 0,
           "blog": 2
+        },
+        "lausanne": {
+          "youtube": 0,
+          "blog": 12
+        },
+        "grindelwald": {
+          "youtube": 2,
+          "blog": 1
         },
         "vienna": {
           "youtube": 2,
@@ -9366,6 +10926,22 @@
           "youtube": 0,
           "blog": 2
         },
+        "lake_como": {
+          "youtube": 0,
+          "blog": 10
+        },
+        "pisa": {
+          "youtube": 0,
+          "blog": 4
+        },
+        "matera": {
+          "youtube": 0,
+          "blog": 5
+        },
+        "alberobello": {
+          "youtube": 0,
+          "blog": 5
+        },
         "malta": {
           "youtube": 2,
           "blog": 4
@@ -9410,6 +10986,10 @@
           "youtube": 0,
           "blog": 2
         },
+        "ibiza": {
+          "youtube": 1,
+          "blog": 6
+        },
         "lisbon": {
           "youtube": 0,
           "blog": 2
@@ -9417,6 +10997,14 @@
         "porto": {
           "youtube": 1,
           "blog": 2
+        },
+        "sintra": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "lagos": {
+          "youtube": 0,
+          "blog": 4
         },
         "prague": {
           "youtube": 2,
@@ -9478,6 +11066,10 @@
           "youtube": 0,
           "blog": 1
         },
+        "zadar": {
+          "youtube": 0,
+          "blog": 5
+        },
         "sarajevo": {
           "youtube": 0,
           "blog": 6
@@ -9509,6 +11101,10 @@
         "crete": {
           "youtube": 0,
           "blog": 1
+        },
+        "meteora": {
+          "youtube": 0,
+          "blog": 2
         },
         "istanbul": {
           "youtube": 0,
@@ -9623,11 +11219,23 @@
           "youtube": 0,
           "blog": 3
         },
+        "colmar": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "avignon": {
+          "youtube": 0,
+          "blog": 3
+        },
         "monaco": {
           "youtube": 0,
           "blog": 2
         },
         "bruges": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "ghent": {
           "youtube": 0,
           "blog": 1
         },
@@ -9663,6 +11271,10 @@
           "youtube": 0,
           "blog": 2
         },
+        "nuremberg": {
+          "youtube": 0,
+          "blog": 6
+        },
         "zurich": {
           "youtube": 1,
           "blog": 1
@@ -9686,6 +11298,14 @@
         "bern": {
           "youtube": 0,
           "blog": 4
+        },
+        "lausanne": {
+          "youtube": 0,
+          "blog": 9
+        },
+        "grindelwald": {
+          "youtube": 2,
+          "blog": 2
         },
         "innsbruck": {
           "youtube": 0,
@@ -9723,6 +11343,18 @@
           "youtube": 0,
           "blog": 1
         },
+        "lake_como": {
+          "youtube": 0,
+          "blog": 4
+        },
+        "pisa": {
+          "youtube": 0,
+          "blog": 6
+        },
+        "matera": {
+          "youtube": 0,
+          "blog": 1
+        },
         "madrid": {
           "youtube": 0,
           "blog": 1
@@ -9750,6 +11382,10 @@
         "porto": {
           "youtube": 1,
           "blog": 0
+        },
+        "lagos": {
+          "youtube": 0,
+          "blog": 1
         },
         "prague": {
           "youtube": 1,
@@ -9795,6 +11431,10 @@
           "youtube": 0,
           "blog": 1
         },
+        "zadar": {
+          "youtube": 0,
+          "blog": 1
+        },
         "sarajevo": {
           "youtube": 0,
           "blog": 1
@@ -9811,6 +11451,10 @@
           "youtube": 0,
           "blog": 1
         },
+        "meteora": {
+          "youtube": 0,
+          "blog": 1
+        },
         "istanbul": {
           "youtube": 0,
           "blog": 1
@@ -9818,6 +11462,10 @@
         "cappadocia": {
           "youtube": 0,
           "blog": 2
+        },
+        "pamukkale": {
+          "youtube": 0,
+          "blog": 1
         },
         "copenhagen": {
           "youtube": 0,
@@ -9900,6 +11548,10 @@
           "youtube": 0,
           "blog": 4
         },
+        "cotswolds": {
+          "youtube": 0,
+          "blog": 1
+        },
         "paris": {
           "youtube": 3,
           "blog": 3
@@ -9928,6 +11580,18 @@
           "youtube": 0,
           "blog": 1
         },
+        "annecy": {
+          "youtube": 0,
+          "blog": 13
+        },
+        "colmar": {
+          "youtube": 0,
+          "blog": 15
+        },
+        "avignon": {
+          "youtube": 0,
+          "blog": 2
+        },
         "monaco": {
           "youtube": 0,
           "blog": 1
@@ -9939,6 +11603,10 @@
         "bruges": {
           "youtube": 0,
           "blog": 48
+        },
+        "ghent": {
+          "youtube": 0,
+          "blog": 33
         },
         "luxembourg": {
           "youtube": 0,
@@ -9964,6 +11632,14 @@
           "youtube": 0,
           "blog": 2
         },
+        "fussen": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "nuremberg": {
+          "youtube": 0,
+          "blog": 1
+        },
         "zurich": {
           "youtube": 0,
           "blog": 1
@@ -9987,6 +11663,14 @@
         "bern": {
           "youtube": 0,
           "blog": 1
+        },
+        "lausanne": {
+          "youtube": 0,
+          "blog": 8
+        },
+        "grindelwald": {
+          "youtube": 1,
+          "blog": 17
         },
         "vienna": {
           "youtube": 1,
@@ -10044,6 +11728,18 @@
           "youtube": 0,
           "blog": 8
         },
+        "lake_como": {
+          "youtube": 0,
+          "blog": 13
+        },
+        "pisa": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "alberobello": {
+          "youtube": 0,
+          "blog": 1
+        },
         "malta": {
           "youtube": 3,
           "blog": 7
@@ -10076,9 +11772,17 @@
           "youtube": 1,
           "blog": 1
         },
+        "ibiza": {
+          "youtube": 1,
+          "blog": 15
+        },
         "porto": {
           "youtube": 1,
           "blog": 3
+        },
+        "lagos": {
+          "youtube": 0,
+          "blog": 11
         },
         "prague": {
           "youtube": 1,
@@ -10124,6 +11828,10 @@
           "youtube": 0,
           "blog": 2
         },
+        "zadar": {
+          "youtube": 0,
+          "blog": 2
+        },
         "sarajevo": {
           "youtube": 0,
           "blog": 3
@@ -10163,6 +11871,10 @@
         "antalya": {
           "youtube": 1,
           "blog": 10
+        },
+        "pamukkale": {
+          "youtube": 1,
+          "blog": 1
         },
         "copenhagen": {
           "youtube": 8,
@@ -10267,6 +11979,10 @@
           "youtube": 0,
           "blog": 1
         },
+        "cotswolds": {
+          "youtube": 0,
+          "blog": 2
+        },
         "paris": {
           "youtube": 5,
           "blog": 7
@@ -10284,6 +12000,18 @@
           "blog": 1
         },
         "mont_saint_michel": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "annecy": {
+          "youtube": 0,
+          "blog": 3
+        },
+        "colmar": {
+          "youtube": 0,
+          "blog": 4
+        },
+        "avignon": {
           "youtube": 0,
           "blog": 1
         },
@@ -10315,6 +12043,18 @@
           "youtube": 0,
           "blog": 5
         },
+        "fussen": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "rothenburg": {
+          "youtube": 0,
+          "blog": 3
+        },
+        "nuremberg": {
+          "youtube": 0,
+          "blog": 4
+        },
         "zurich": {
           "youtube": 0,
           "blog": 2
@@ -10334,6 +12074,14 @@
         "bern": {
           "youtube": 0,
           "blog": 1
+        },
+        "lausanne": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "grindelwald": {
+          "youtube": 0,
+          "blog": 2
         },
         "salzburg": {
           "youtube": 0,
@@ -10379,6 +12127,22 @@
           "youtube": 0,
           "blog": 2
         },
+        "lake_como": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "pisa": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "matera": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "alberobello": {
+          "youtube": 0,
+          "blog": 3
+        },
         "malta": {
           "youtube": 0,
           "blog": 2
@@ -10422,6 +12186,10 @@
         "porto": {
           "youtube": 9,
           "blog": 5
+        },
+        "sintra": {
+          "youtube": 0,
+          "blog": 2
         },
         "prague": {
           "youtube": 1,
@@ -10479,6 +12247,10 @@
           "youtube": 0,
           "blog": 1
         },
+        "pamukkale": {
+          "youtube": 0,
+          "blog": 2
+        },
         "helsinki": {
           "youtube": 0,
           "blog": 1
@@ -10535,9 +12307,21 @@
           "youtube": 0,
           "blog": 2
         },
+        "annecy": {
+          "youtube": 1,
+          "blog": 10
+        },
+        "avignon": {
+          "youtube": 0,
+          "blog": 1
+        },
         "bruges": {
           "youtube": 0,
           "blog": 3
+        },
+        "ghent": {
+          "youtube": 0,
+          "blog": 5
         },
         "luxembourg": {
           "youtube": 0,
@@ -10559,6 +12343,10 @@
           "youtube": 1,
           "blog": 0
         },
+        "fussen": {
+          "youtube": 0,
+          "blog": 1
+        },
         "zurich": {
           "youtube": 1,
           "blog": 0
@@ -10578,6 +12366,10 @@
         "geneva": {
           "youtube": 0,
           "blog": 3
+        },
+        "grindelwald": {
+          "youtube": 2,
+          "blog": 4
         },
         "vienna": {
           "youtube": 0,
@@ -10603,6 +12395,10 @@
           "youtube": 0,
           "blog": 1
         },
+        "lake_como": {
+          "youtube": 0,
+          "blog": 2
+        },
         "seville": {
           "youtube": 0,
           "blog": 3
@@ -10619,11 +12415,19 @@
           "youtube": 2,
           "blog": 1
         },
+        "lagos": {
+          "youtube": 0,
+          "blog": 1
+        },
         "bucharest": {
           "youtube": 0,
           "blog": 1
         },
         "bled": {
+          "youtube": 0,
+          "blog": 1
+        },
+        "zadar": {
           "youtube": 0,
           "blog": 1
         },
@@ -10634,6 +12438,14 @@
         "belgrade": {
           "youtube": 0,
           "blog": 1
+        },
+        "meteora": {
+          "youtube": 0,
+          "blog": 2
+        },
+        "pamukkale": {
+          "youtube": 1,
+          "blog": 0
         },
         "copenhagen": {
           "youtube": 5,
